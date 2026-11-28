@@ -1,0 +1,900 @@
+<title>Twenty Lights</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="How twenty AI leaders' public concern about AI endangering humanity changed from 2016 to 2026, told with 117 dated, sourced quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..800&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&display=swap">
+<style>
+/* Layout: a 1920x1080 stage, letterboxed and scaled to the window. Canvas paints the world; DOM layers carry all text. One committed night look (template slides excepted). */
+:root{
+  --bg:#020306; --ink:#e9edf5; --mute:#97a1b6; --dim:#5d6679; --line:rgba(190,205,235,.16);
+  --cool:#8cb6ff; --amber:#ffb347; --hot:#ff5a36; --gold:#ffd678; --panel:#0b0e15; --panel2:#121725;
+  --f-display:'Archivo','Helvetica Neue',Arial,sans-serif;
+  --f-quote:'Spectral',Georgia,'Times New Roman',serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  --f-office:Arial,'Helvetica Neue',Helvetica,sans-serif;
+  color-scheme:dark;
+}
+html,body{height:100%}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);overflow:hidden;box-sizing:border-box;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  font-family:var(--f-display);-webkit-font-smoothing:antialiased}
+#app{position:relative;width:100%;height:100%;display:grid;place-items:center}
+#stage{position:relative;overflow:hidden;background:#000;touch-action:pan-y;cursor:default;max-width:100%}
+#cv{position:absolute;left:0;top:0;display:block}
+#layers{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;pointer-events:none}
+body.idle #stage{cursor:none}
+
+/* scenes and beats */
+.sc{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .55s ease,visibility 0s linear .55s}
+.sc.live{opacity:1;visibility:visible;transition:opacity .55s ease var(--sd,0s),visibility 0s}
+[data-b]{opacity:0;transform:translateY(18px);transition:opacity .8s ease calc(var(--d,0s) + var(--sd,0s)),transform 1.1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + var(--sd,0s))}
+[data-b].on{opacity:1;transform:none}
+[data-b]:not(.on),[data-b]:not(.on) *{pointer-events:none!important}
+.sc a,.sc button,.hit{pointer-events:auto}
+.at{position:absolute}
+
+/* type roles */
+.h{position:absolute;left:100px;top:76px;width:1180px;margin:0;font-weight:260;font-size:78px;line-height:1.04;font-stretch:120%;letter-spacing:-.012em;text-wrap:balance;
+  text-shadow:0 0 28px rgba(0,0,0,.9),0 0 70px rgba(0,0,0,.7)}
+.h b{font-weight:600}
+.sub{margin:0;font-weight:380;font-size:30px;line-height:1.38;font-stretch:100%;color:var(--mute);text-wrap:pretty;text-shadow:0 0 18px rgba(0,0,0,.95)}
+.q{margin:0;font-family:var(--f-quote);font-style:italic;font-weight:300;font-size:48px;line-height:1.2;color:#f5f1ea;text-wrap:pretty;
+  text-shadow:0 0 24px rgba(0,0,0,.95),0 0 60px rgba(0,0,0,.8)}
+.q.s{font-size:36px}
+.q.xl{font-size:64px;line-height:1.14}
+.cite{margin:14px 0 0;font-family:var(--f-mono);font-weight:500;font-size:19px;line-height:1.45;letter-spacing:.02em;color:var(--mute);text-shadow:0 0 14px #000}
+.cite a{color:inherit;text-decoration:underline;text-decoration-color:rgba(151,161,182,.45);text-underline-offset:4px}
+.cite a:hover,.cite a:focus-visible{color:var(--ink);text-decoration-color:currentColor}
+.who{font-family:var(--f-mono);font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.score{display:inline-block;font-family:var(--f-mono);font-weight:500;font-size:17px;padding:1px 10px;border-radius:999px;border:1px solid currentColor;margin-left:10px;vertical-align:2px}
+.warn{color:var(--amber)}
+.scrim{background:radial-gradient(ellipse at 30% 50%,rgba(2,3,6,.78),rgba(2,3,6,.45) 55%,transparent 75%);padding:28px 34px;margin:-28px -34px}
+.big{font-family:var(--f-display);font-weight:700;font-stretch:70%;line-height:.9}
+.names{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:18px;max-width:900px}
+.chip{font-family:var(--f-mono);font-size:20px;padding:5px 14px 5px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:inline-flex;align-items:center;gap:9px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block;box-shadow:0 0 10px currentColor;background:currentColor}
+.ground{position:absolute;left:100px;right:100px;top:938px;font-family:var(--f-mono);font-size:21px;line-height:1.45;color:var(--mute)}
+.legend{display:flex;justify-content:space-between;gap:18px}
+.legend span{display:flex;align-items:center;gap:10px}
+.legend i{width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 12px currentColor;flex:none}
+.legend b{color:var(--ink);font-weight:500}
+.card3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.card3 > div{min-width:0}
+.counter{position:absolute;top:930px;width:300px;margin-left:-150px;text-align:center}
+.counter .big{font-size:96px;color:var(--ink)}
+.counter .big small{font-size:34px;color:var(--mute);font-weight:400;font-stretch:100%}
+.type::after{content:'';display:inline-block;width:3px;height:.9em;background:var(--gold);margin-left:6px;vertical-align:-.08em;animation:blink 1s steps(1) infinite}
+.type.done::after{display:none}
+@keyframes blink{50%{opacity:0}}
+.lesson{font-family:var(--f-display);font-weight:500;font-size:44px;line-height:1.16;font-stretch:108%;color:var(--ink);text-wrap:balance;text-shadow:0 0 24px #000}
+.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.qs > div{border-top:1px solid rgba(255,255,255,.25);padding-top:22px;min-width:0}
+.qs h3{margin:0 0 12px;font-weight:600;font-size:52px;font-stretch:112%}
+.qs p{margin:0;font-size:28px;line-height:1.4;color:var(--mute)}
+.wq{position:absolute;top:588px;width:270px;margin-left:-135px;text-align:left}
+.wq .q{font-size:27px}
+.wq .cite{font-size:16px;margin-top:8px}
+#you-near{color:var(--ink)}
+.stopbtn{position:absolute;left:1110px;top:420px;width:280px;height:280px;border-radius:50%;border:0;background:transparent;cursor:pointer}
+.stopbtn:focus-visible{outline:3px solid var(--gold);outline-offset:6px}
+.toastmsg{font-family:var(--f-mono);font-size:24px;color:var(--gold)}
+
+/* corporate template (memo + questions): deliberately plain */
+.tpl{font-family:var(--f-office);color:#262626}
+.tpl .bar{position:absolute;left:0;right:0;top:0;height:64px;background:#1f3864;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 100px;font-size:22px}
+.tpl h1{position:absolute;left:100px;top:132px;margin:0;font-size:58px;font-weight:700;color:#1f3864}
+.tpl ul{position:absolute;left:100px;top:262px;width:820px;margin:0;padding-left:34px;font-size:34px;line-height:1.5}
+.tpl li{margin-bottom:18px}
+.tpl .ct{position:absolute;left:1120px;top:262px;font-size:28px;font-weight:700;color:#404040}
+.tpl .foot{position:absolute;left:100px;right:100px;bottom:42px;display:flex;justify-content:space-between;font-size:20px;color:#7f7f7f;border-top:1px solid #d9d9d9;padding-top:12px}
+.tpl .ink{position:absolute;left:150px;top:640px;width:960px;font-family:var(--f-quote);font-style:italic;font-size:46px;line-height:1.2;color:#c0262d;transform:rotate(-1.5deg)}
+.tpl .ring{position:absolute;left:104px;top:376px;width:610px;height:104px;overflow:visible}
+.tpl .ring path{fill:none;stroke:#c0262d;stroke-width:4;stroke-linecap:round;stroke-dasharray:1900;stroke-dashoffset:1900;transition:stroke-dashoffset 1.2s ease .2s}
+.tpl .ring.on path{stroke-dashoffset:0}
+.tpl .center{position:absolute;left:0;right:0;top:300px;text-align:center}
+.tpl .center h1{position:static;font-size:96px}
+.tpl .center p{margin:26px 0 0;font-size:46px;color:#595959}
+.tpl .center .q2{font-family:var(--f-quote);font-style:italic;color:#1f3864;font-size:58px}
+.tpl .srcbtn{position:absolute;left:50%;top:760px;transform:translateX(-50%);font:600 24px var(--f-office);color:#1f3864;background:#eef2f8;border:1px solid #b4c3dc;border-radius:6px;padding:14px 28px;cursor:pointer}
+.tpl .srcbtn:focus-visible{outline:3px solid #1f3864;outline-offset:3px}
+.tpl [data-b].on{transform:none}
+
+/* tooltip (virtual coords) */
+#tip{position:absolute;width:540px;padding:22px 26px;background:rgba(8,10,17,.94);border:1px solid rgba(255,255,255,.14);border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);pointer-events:auto;display:none}
+#tip.show{display:block}
+#tip .who{margin-bottom:8px;color:var(--ink)}
+#tip .q{font-size:28px;text-shadow:none}
+#tip .cite{font-size:16px;text-shadow:none}
+#tip .why{margin:12px 0 0;font-size:18px;line-height:1.45;color:var(--mute);font-family:var(--f-display)}
+
+/* HUD + panels (screen coords) */
+#hud{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;align-items:center;
+  background:rgba(10,12,18,.78);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:5px 8px;transition:opacity .4s;z-index:20;backdrop-filter:blur(8px)}
+body.idle #hud{opacity:0}
+#hud button{all:unset;cursor:pointer;color:var(--mute);font:500 13px var(--f-mono);padding:7px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+#hud button:hover,#hud button:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+#hud button[aria-pressed="true"]{color:var(--gold)}
+#hud .pos{font:500 13px var(--f-mono);color:var(--dim);padding:0 6px;font-variant-numeric:tabular-nums}
+#hint{position:fixed;left:50%;bottom:calc(66px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font:500 14px var(--f-mono);color:#7d7d7d;background:rgba(255,255,255,.9);padding:8px 16px;border-radius:999px;transition:opacity .8s;z-index:19;white-space:nowrap}
+#hint.gone{opacity:0;pointer-events:none}
+.panel{position:fixed;z-index:30;background:var(--panel);color:var(--ink);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#notes{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(70px + env(safe-area-inset-bottom,0px));max-width:980px;margin:0 auto;border-radius:14px;padding:22px 26px}
+#notes .nt{font:500 13px var(--f-mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px}
+#notes p{margin:10px 0 0;font-size:19px;line-height:1.5;white-space:pre-line}
+.modal{inset:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));border-radius:16px;display:flex;flex-direction:column;overflow:hidden}
+.modal header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid rgba(255,255,255,.08)}
+.modal header h2{margin:0;font-size:22px;font-weight:500;font-stretch:110%}
+.modal header button{all:unset;cursor:pointer;font:500 14px var(--f-mono);color:var(--mute);padding:8px 12px;border-radius:8px}
+.modal header button:hover,.modal header button:focus-visible{background:rgba(255,255,255,.08);color:var(--ink)}
+.modal .body{overflow:auto;padding:20px 24px;min-height:0}
+#ovgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+#ovgrid button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:8px;border-radius:10px;padding:8px}
+#ovgrid button:hover,#ovgrid button:focus-visible{background:rgba(255,255,255,.06)}
+#ovgrid button[aria-current="true"]{outline:2px solid var(--gold)}
+#ovgrid canvas{width:100%;aspect-ratio:16/9;border-radius:6px;background:#000;display:block}
+#ovgrid span{font:500 14px var(--f-mono);color:var(--mute)}
+#srcbody{columns:2 420px;column-gap:40px}
+#srcbody section{break-inside:avoid;margin:0 0 24px}
+#srcbody h3{margin:0 0 8px;font-size:17px;font-weight:600;font-stretch:110%}
+#srcbody ol{margin:0;padding-left:0;list-style:none}
+#srcbody li{font-size:14px;line-height:1.45;color:var(--mute);margin:0 0 9px;break-inside:avoid}
+#srcbody li a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3)}
+#srcbody .sc0{font:500 12px var(--f-mono);border:1px solid currentColor;border-radius:999px;padding:0 6px;margin-right:6px}
+#srcbody .intro{column-span:all;font-size:15px;line-height:1.55;color:var(--mute);max-width:900px;margin:0 0 22px}
+#help .body dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:0;font-size:17px}
+#help dt{font:500 15px var(--f-mono);color:var(--gold)}
+#help dd{margin:0;color:var(--mute)}
+#rotate{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);font:500 13px var(--f-mono);color:var(--mute);background:rgba(10,12,18,.85);padding:8px 14px;border-radius:999px;z-index:18;display:none;white-space:nowrap}
+@media (orientation:portrait) and (max-width:820px){#rotate{display:block}}
+@media (prefers-reduced-motion:reduce){[data-b]{transition-duration:.01s}.sc,.sc.live{transition-duration:.01s}}
+</style>
+
+<div id="app">
+<div id="stage" aria-roledescription="presentation">
+<canvas id="cv" aria-hidden="true"></canvas>
+<div id="layers">
+
+<!-- 1 memo: the boring slide -->
+<section class="sc tpl" id="sc-memo" aria-label="Executive summary">
+  <div class="bar"><span>AI Risk Sentiment Index</span><span>Board pack · Q4 2026</span></div>
+  <h1>Executive summary</h1>
+  <ul>
+    <li>20 AI leaders tracked, 2016 to 2026</li>
+    <li>Average concern rose from 37 to 57 (out of 100)</li>
+    <li>Key takeaway: opinions vary</li>
+  </ul>
+  <div class="ct">Average concern score</div>
+  <svg class="ring" data-b="1" viewBox="0 0 640 120" preserveAspectRatio="none" aria-hidden="true"><path d="M40 70 C 30 20, 300 8, 560 22 C 640 30, 640 96, 520 104 C 360 116, 60 112, 22 82 C 4 66, 40 40, 110 30"/></svg>
+  <div class="ink" data-b="1">An average of twenty people describes none of them.</div>
+  <div class="foot"><span>Source: AI Risk Sentiment Index, 117 dated statements</span><span>2</span></div>
+</section>
+
+<!-- 2 lights -->
+<section class="sc" id="sc-lights" aria-label="Twenty lights">
+  <h2 class="h" data-b="0" style="width:1500px">Twenty people. Eleven years.<br><b>117 things they said out loud.</b></h2>
+  <div class="at" data-b="0" style="left:100px;top:300px;width:820px;--d:.4s"><p class="sub scrim">Each light is one dated public statement about whether AI could endanger humanity. Hover any light to read it.</p></div>
+  <div class="ground" data-b="1">
+    <div class="legend">
+      <span style="color:#8cb6ff"><i></i><b>0</b> dismisses the danger</span>
+      <span style="color:#cfdcff"><i></i><b>25</b> manageable</span>
+      <span style="color:#ffe0a0"><i></i><b>50</b> serious, needs action</span>
+      <span style="color:#ffb048"><i></i><b>75</b> catastrophe is credible</span>
+      <span style="color:#ff5a36"><i></i><b>100</b> existential, act now</span>
+    </div>
+  </div>
+  <div class="at" style="left:100px;top:420px;width:760px" data-b="2"><p class="sub scrim">Higher means more concern. The score is our reading of their words, not their odds of doom. Dark stretches mean we found nothing dated.<br><br><span style="color:var(--ink)">Let's go back to 2016.</span></p></div>
+</section>
+
+<!-- 3 mars -->
+<section class="sc" id="sc-mars" aria-label="2016">
+  <h2 class="h" data-b="0" data-u="2">In 2016, the danger<br>was on <b>Mars</b>.</h2>
+  <h2 class="h" data-b="2">A few were already<br><b>ringing the bell.</b></h2>
+  <div class="at" data-b="0" data-u="2" style="left:100px;top:330px;width:900px;--d:.5s">
+    <p class="q">“Worrying about killer robots today is like worrying about overpopulation on Mars.”</p>
+    <p class="cite">Andrew Ng · <a href="https://fortune.com/2016/03/09/baidu-robots-ai" target="_blank" rel="noopener">Fortune</a>, 9 Mar 2016 <span class="score" style="color:#9cc0ff">10</span></p>
+  </div>
+  <div class="at" style="left:100px;top:560px;width:900px" data-b="1" data-u="2">
+    <p class="q s">“There are absolutely no reason that intelligent machines will even want to dominate the world and/or threaten humanity.”</p>
+    <p class="cite">Yann LeCun · <a href="https://www.cityam.com/?p=294790" target="_blank" rel="noopener">City AM</a>, 31 Jul 2016 · as printed <span class="score" style="color:#9cc0ff">10</span></p>
+  </div>
+  <div class="at" style="left:100px;top:520px;width:740px" data-b="2" data-u="3">
+    <p class="q">“Our experience with Chernobyl suggests it may be unwise to claim that a powerful technology entails no risks.”</p>
+    <p class="cite">Stuart Russell (with Allan Dafoe) · <a href="https://www.technologyreview.com/s/602776/yes-we-are-worried-about-the-existential-risk-of-artificial-intelligence/" target="_blank" rel="noopener">MIT Technology Review</a>, 2 Nov 2016 <span class="score" style="color:#ffbe5c">65</span></p>
+  </div>
+  <div class="at" style="left:100px;top:540px;width:780px" data-b="3">
+    <p class="q">“Mark my words: A.I. is far more dangerous than nukes”</p>
+    <p class="cite">Elon Musk · <a href="https://www.cnbc.com/2018/03/13/elon-musk-at-sxsw-a-i-is-more-dangerous-than-nuclear-weapons.html" target="_blank" rel="noopener">CNBC</a>, SXSW, 13 Mar 2018 <span class="score" style="color:#ff7a40">85</span> <span class="warn">snippet only</span></p>
+    <p class="q s" style="margin-top:34px">“there will be no fire alarm that is not an actual running AGI”</p>
+    <p class="cite">Eliezer Yudkowsky · <a href="https://intelligence.org/2017/10/13/fire-alarm/" target="_blank" rel="noopener">MIRI</a>, 13 Oct 2017 <span class="score" style="color:#ff8a44">80</span></p>
+  </div>
+</section>
+
+<!-- 4 prize -->
+<section class="sc" id="sc-prize" aria-label="One prize, three names">
+  <h2 class="h" data-b="0">27 March 2019.<br><b>One prize, three names.</b></h2>
+  <div class="at" data-b="0" data-u="1" style="left:100px;top:270px;width:1180px;--d:.4s"><p class="sub scrim">Yoshua Bengio, Geoffrey Hinton and Yann LeCun share the 2018 Turing Award, computing's highest honour, for deep learning. <span class="cite" style="font-size:19px"><a href="https://www.acm.org/media-center/2019/march/turing-award-2018" target="_blank" rel="noopener">ACM</a></span></p></div>
+  <div class="at card3" style="left:100px;top:276px;width:1240px" data-b="1">
+    <div><p class="who">Hinton · 2017</p><p class="q s">“It would be awful to have someone like Hitler in charge of big fleets of small autonomous drones.”</p><p class="cite"><a href="https://bbva.com/en/innovation/geoff-hinton-im-concerned-autonomous-weapons-intelligent-machines" target="_blank" rel="noopener">BBVA</a>, Jan 2017 <span class="score" style="color:#c5d6ff">30</span></p></div>
+    <div><p class="who">Bengio · 2019</p><p class="q s">“The dangers of abuse, especially by authoritarian governments, are very real.”</p><p class="cite"><a href="https://techcrunch.com/2019/04/04/turing-winning-ai-researcher-warns-against-secretive-research-and-fake-self-regulation/amp/" target="_blank" rel="noopener">TechCrunch</a>, 4 Apr 2019 <span class="score" style="color:#e6e8f0">40</span></p></div>
+    <div><p class="who">LeCun · 2019</p><p class="q s">“Existential threats to humanity have to be explicitly designed as such.”</p><p class="cite"><a href="https://www.lesswrong.com/posts/WxW6Gc6f2z3mzmqKs/debate-on-instrumental-convergence-between-lecun-russell" target="_blank" rel="noopener">Public debate</a>, Oct 2019 <span class="score" style="color:#9cc0ff">10</span></p></div>
+  </div>
+  <div class="ground" data-b="2"><span class="lesson" style="font-size:36px">In 2019 they broadly agreed: the danger was people misusing AI. Remember these three lights.</span></div>
+</section>
+
+<!-- 5 quiet -->
+<section class="sc" id="sc-quiet" aria-label="The quiet years">
+  <h2 class="h" data-b="0" data-u="2">2020 to 2022.<br><b>The lights go out.</b></h2>
+  <h2 class="h" data-b="2">30 November 2022.<br><b>OpenAI releases ChatGPT.</b></h2>
+  <div class="at" data-b="0" data-u="1" style="left:100px;top:276px;width:760px;--d:.5s"><p class="sub scrim">For these three years we found dated public statements on AI danger from only a handful of the twenty.</p></div>
+  <div class="counter" data-b="0" style="left:637px;--d:.8s"><div class="big">2 <small>of 20</small></div></div>
+  <div class="counter" data-b="0" style="left:977px;--d:1.1s"><div class="big">4 <small>of 20</small></div></div>
+  <div class="counter" data-b="0" style="left:1317px;--d:1.4s"><div class="big">5 <small>of 20</small></div></div>
+  <div class="at" style="left:100px;top:300px;width:920px" data-b="1" data-u="2">
+    <p class="q">“It's obvious at this point that humanity isn't going to solve the alignment problem, or even try very hard, or even go out with much of a fight.”</p>
+    <p class="cite">Eliezer Yudkowsky · <a href="https://www.greaterwrong.com/posts/j9Q8bRmwCgXRYAgcJ/" target="_blank" rel="noopener">“Death with Dignity”</a>, 2 Apr 2022 <span class="score" style="color:#ff6239">95</span></p>
+  </div>
+  <div class="at" style="left:100px;top:300px;width:760px" data-b="2"><p class="sub scrim">A chatbot anyone could talk to. <span class="cite" style="font-size:19px"><a href="https://openai.com/index/chatgpt/" target="_blank" rel="noopener">openai.com</a></span><br><br><span style="color:var(--ink)">Watch the next five months.</span></p></div>
+</section>
+
+<!-- 6 turn -->
+<section class="sc" id="sc-turn" aria-label="Spring 2023">
+  <h2 class="h" data-b="0" data-u="1">22 March 2023.<br><b>The pause letter.</b></h2>
+  <div class="at" data-b="0" data-u="1" style="left:100px;top:300px;width:860px;--d:.5s">
+    <p class="q">“We call on all AI labs to immediately pause for at least 6 months the training of AI systems more powerful than GPT-4.”</p>
+    <p class="cite"><a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/" target="_blank" rel="noopener">Future of Life Institute</a> · signed by six of our twenty</p>
+    <div class="names" id="pause-names"></div>
+  </div>
+  <h2 class="h" data-b="1" data-u="2">1 May 2023.<br><b>Hinton leaves Google.</b></h2>
+  <div class="at" data-b="1" data-u="2" style="left:100px;top:310px;width:780px;--d:.6s">
+    <p class="q">“I have suddenly switched my views on whether these things are going to be more intelligent than us.”</p>
+    <p class="cite">Geoffrey Hinton · <a href="https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/" target="_blank" rel="noopener">MIT Technology Review</a>, 2 May 2023</p>
+    <p class="q s" style="margin-top:36px;color:var(--mute)">“I console myself with the normal excuse: If I hadn't done it, somebody else would have.”</p>
+    <p class="cite">to the New York Times, <a href="https://fortune.com/2023/05/01/godfather-ai-geoffrey-hinton-quit-google-regrets-lifes-work-bad-actors/" target="_blank" rel="noopener">via Fortune</a>, 1 May 2023</p>
+  </div>
+  <h2 class="h" data-b="2" data-u="3">30 May 2023.</h2>
+  <div class="at" style="left:100px;top:210px;width:1500px" data-b="2" data-u="3">
+    <p class="q xl"><span class="type" id="cais" data-text="“Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.”"></span></p>
+    <p class="cite" id="cais-cite" style="opacity:0;transition:opacity .8s"><a href="https://safe.ai/work/statement-on-ai-risk" target="_blank" rel="noopener">Center for AI Safety</a>, Statement on AI Risk · 22 words · signed by at least nine of our twenty</p>
+    <div class="names" id="cais-names" style="opacity:0;transition:opacity .8s;max-width:1400px"></div>
+  </div>
+  <h2 class="h" data-b="3">2023.<br><b>19 of 20 spoke.</b></h2>
+  <div class="at" data-b="3" style="left:100px;top:276px;width:640px;--d:.8s"><p class="sub scrim">Median concern of every statement from 2016 to 2019: <b style="color:var(--ink)">40</b>. From 2023 to 2026: <b style="color:#ffb347">70</b>.</p></div>
+</section>
+
+<!-- 7 split -->
+<section class="sc" id="sc-split" aria-label="The split">
+  <h2 class="h" data-b="0">Same prize. Same field.<br><b>Opposite conclusions.</b></h2>
+  <div class="at" style="left:100px;top:420px;width:740px" data-b="1" data-u="2">
+    <p class="q s">“it's unreasonable to discard the existential risks or, as I prefer to call them, catastrophic risks.”</p>
+    <p class="cite">Yoshua Bengio · <a href="https://thebulletin.org/2023/10/ai-godfather-yoshua-bengio-we-need-a-humanity-defense-organization/" target="_blank" rel="noopener">Bulletin of the Atomic Scientists</a>, 17 Oct 2023 <span class="score" style="color:#ff7a40">85</span></p>
+  </div>
+  <div class="at" data-b="1" data-u="2" style="left:960px;top:420px;width:720px;--d:.5s">
+    <p class="q s">“Will A.I. take over the world? No, this is a projection of human nature on machines.”</p>
+    <p class="cite">Yann LeCun · <a href="https://fortune.com/europe/2023/06/15/yann-lecun-ai-godfather-destroy-humanity-threat/" target="_blank" rel="noopener">Fortune</a>, 15 Jun 2023 <span class="score" style="color:#93bbff">5</span></p>
+  </div>
+  <div class="at" style="left:100px;top:400px;width:1000px" data-b="2" data-u="3">
+    <p class="q xl">“You could say I feel lost.”</p>
+    <p class="cite">Yoshua Bengio to the BBC, <a href="https://fortune.com/2023/05/31/godfather-of-ai-yoshua-bengio-feels-lost-regulation-calls/" target="_blank" rel="noopener">via Fortune</a>, 31 May 2023</p>
+    <p class="q s" style="margin-top:34px;color:var(--mute)">Months later: “I said something related to that but the nuance was lost.”</p>
+    <p class="cite"><a href="https://thebulletin.org/2023/10/ai-godfather-yoshua-bengio-we-need-a-humanity-defense-organization/" target="_blank" rel="noopener">Bulletin of the Atomic Scientists</a>, Oct 2023</p>
+  </div>
+  <div class="at" style="left:100px;top:420px;width:1060px" data-b="3">
+    <p class="lesson">Being an expert does not settle it. Three founders of the field read the same evidence and reached opposite answers.</p>
+    <p class="cite" style="margin-top:26px;width:1400px">Hinton, Sep 2026: “it may derive subgoals that cause it to want to get rid of people.” <span class="score" style="color:#ff8a44">80</span> <a href="https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/" target="_blank" rel="noopener">Fortune</a></p><p class="cite" style="margin-top:6px;width:1400px">LeCun, Oct 2026: “saying, ‘AI can kill us all’ is incredibly destructive for everybody…” <span class="score" style="color:#93bbff">5</span> <a href="https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/" target="_blank" rel="noopener">Fortune</a></p>
+  </div>
+</section>
+
+<!-- 8 moved -->
+<section class="sc" id="sc-moved" aria-label="Who moved">
+  <h2 class="h" data-b="0">Who changed<br><b>their mind?</b></h2>
+  <div class="at" data-b="0" data-u="1" style="left:100px;top:276px;width:620px;--d:.5s"><p class="sub scrim">Each line joins one person's average score before 2020 with their average after 2022. Sixteen people spoke in both periods.</p></div>
+  <div class="ground" data-b="1" data-u="2"><span style="color:var(--ink)">Biggest risers:</span> Bengio +50 · Hinton +49 · Hassabis +33 · Christiano +32 · Amodei +30. Each of them helped build modern AI.</div>
+  <div class="ground" data-b="2" data-u="3"><span style="color:var(--ink)">The sceptics held:</span> LeCun 10 → 5 · Ng 13 → 8 · Bach 33 → 25. Ng in 2023: big tech is “creating fear of AI leading to human extinction.” <a class="cite" style="font-size:18px" href="https://siliconangle.com/2023/10/31/google-brain-founder-andrew-ng-says-threat-ai-causing-human-extinction-overblown/" target="_blank" rel="noopener">SiliconANGLE</a></div>
+  <div class="ground" data-b="3"><span class="lesson" style="font-size:34px">Concern rose most among the people who worked closest to the machines.</span></div>
+</section>
+
+<!-- 9 odds -->
+<section class="sc" id="sc-odds" aria-label="Russian roulette">
+  <div class="at" style="left:100px;top:110px;width:720px" data-b="0">
+    <p class="q xl">“They are playing Russian roulette with every human being on Earth.”</p>
+    <p class="cite">Stuart Russell on AI company leaders · <a href="https://singjupost.com/stuart-russell-on-the-diary-of-a-ceo-podcast-transcript/" target="_blank" rel="noopener">The Diary of a CEO</a>, Dec 2025</p>
+    <p class="sub" style="margin-top:30px">One chamber in six is a 17% chance.</p>
+  </div>
+  <div class="at" style="left:100px;top:640px;width:700px" data-b="1">
+    <p class="sub"><span style="color:var(--ink)">The numbers some of them said out loud.</span> Each is their own estimate, in their own words.</p>
+  </div>
+  <div class="at" style="left:100px;top:800px;width:700px" data-b="2">
+    <p class="sub">They answer different questions over different spans of time, so don't average them. Only one of the twenty put the risk at zero.</p>
+  </div>
+</section>
+
+<!-- 10 button -->
+<section class="sc" id="sc-button" aria-label="The stop button">
+  <h2 class="h" data-b="0" style="width:820px">Six of the twenty<br><b>build it.</b></h2>
+  <div class="at" data-b="0" data-u="1" style="left:100px;top:290px;width:640px;--d:.5s"><p class="sub scrim">Altman, Amodei, Hassabis, Suleyman, Musk and Sutskever lead or founded companies building advanced AI. Their average concern today: <b style="color:#ffb347">68</b> out of 100.</p></div>
+  <div class="at" style="left:100px;top:300px;width:680px" data-b="1" data-u="2">
+    <p class="q">“perhaps even if there was a stop button, we probably shouldn't press it, because the most likely outcome is incredible abundance for all”</p>
+    <p class="cite">Elon Musk · Economist interview, <a href="https://decrypt.co/374488/elon-musk-humans-lose-control-ai-decade" target="_blank" rel="noopener">via Decrypt</a>, Jul 2026 <span class="score" style="color:#ffd27d">55</span></p>
+  </div>
+  <div class="at" style="left:100px;top:290px;width:680px" data-b="2" data-u="3">
+    <p class="q s">“Until we can prove that it will remain safe, we won't continue to develop a system that has the potential to run away from us.”</p>
+    <p class="cite">Mustafa Suleyman · <a href="https://www.bloomberg.com/news/articles/2025-12-11/microsoft-executive-vows-to-halt-ai-work-if-it-imperils-humanity" target="_blank" rel="noopener">Bloomberg</a>, 11 Dec 2025 <span class="score" style="color:#ffb048">70</span></p>
+    <p class="q s" style="margin-top:30px">“We need to act such that we are not taking any of those numbers of risk, and I believe we can.”</p>
+    <p class="cite">Sam Altman · <a href="https://www.khaleejtimes.com/business/openais-altman-wont-do-ipo-this-year-calls-ai-extinction-risk-unacceptable" target="_blank" rel="noopener">Reuters via Khaleej Times</a>, 13 Sep 2026 <span class="score" style="color:#ffa046">75</span></p>
+  </div>
+  <div class="at" style="left:100px;top:300px;width:680px" data-b="3">
+    <p class="lesson">Worry is not the same as stopping.</p>
+    <p class="q s" style="margin-top:28px">“how do we maintain power, forever, over entities that will eventually become more powerful than us?”</p>
+    <p class="cite">Stuart Russell · <a href="https://humancompatible.ai/blog/2023/09/11/ai-regulation-stuart-russells-opening-statement-at-u-s-senate-hearing/" target="_blank" rel="noopener">US Senate testimony</a>, 25 Jul 2023</p>
+    <p class="toastmsg" id="stopmsg" style="margin-top:30px;min-height:36px" aria-live="polite"></p>
+  </div>
+  <button class="stopbtn hit" id="stopbtn" data-b="3" aria-label="Press the stop button"></button>
+</section>
+
+<!-- 11 words -->
+<section class="sc" id="sc-words" aria-label="Mind or words">
+  <h2 class="h" data-b="0">Did Sam Altman<br><b>change his mind?</b></h2>
+  <div id="altq" data-b="0" data-u="2" style="--d:.6s"></div>
+  <div class="ground" data-b="1" data-u="2" style="top:930px"><span style="color:var(--ink)">Probably not.</span> In 2025 he talked about a different danger: “I worry more about people using AI to do bad things than the AI deciding to do bad things on its own.” A score can fall because the topic moved.</div>
+  <div class="at" style="left:100px;top:300px;width:1720px" data-b="2">
+    <p class="sub" style="margin-bottom:40px;color:var(--ink)">Three questions for the next time a leader talks about AI risk:</p>
+    <div class="qs">
+      <div><h3>Which danger?</h3><p>People misusing it, accidents, or losing control of it.</p></div>
+      <div><h3>How soon?</h3><p>This year, this decade, or someday.</p></div>
+      <div><h3>How sure?</h3><p>A number, a reasoned argument, or a slogan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 now -->
+<section class="sc" id="sc-now" aria-label="Where they stand">
+  <h2 class="h" data-b="0" style="width:640px">Where they<br><b>stand now.</b></h2>
+  <div class="at" data-b="0" style="left:100px;top:276px;width:420px;--d:.5s"><p class="sub" style="font-size:24px">Each person's latest dated statement, from 2025 or 2026.</p></div>
+  <div class="at" style="left:1430px;top:250px;width:400px" data-b="1" data-u="2">
+    <p class="lesson" style="font-size:38px">Four see little or no danger. Sixteen see a serious one.</p>
+    <p class="sub" style="margin-top:24px;font-size:26px">The middle has emptied. The spread between them is wider than in 2016.</p>
+    <p class="cite">Median 40 → 70 · standard deviation 21 (2016) → 29 (2026)</p>
+  </div>
+  <div class="at" style="left:1430px;top:250px;width:400px" data-b="2" data-u="3">
+    <p class="lesson" style="font-size:38px">Where do you stand?</p>
+    <p class="sub" style="margin-top:20px;font-size:26px">Drag your light up or down.</p>
+    <p class="cite" style="font-size:21px" id="you-near" aria-live="polite"></p>
+  </div>
+  <div class="at" style="left:1430px;top:230px;width:420px" data-b="3">
+    <p class="lesson" style="font-size:38px">What would move you?</p>
+    <p class="q s" style="margin-top:22px;font-size:30px">“I have suddenly switched my views…”</p>
+    <p class="cite" style="font-size:17px">Hinton, after seeing what the systems could do · 2023</p>
+    <p class="q s" style="margin-top:18px;font-size:30px">“there will be no fire alarm that is not an actual running AGI”</p>
+    <p class="cite" style="font-size:17px">Yudkowsky · 2017</p>
+    <p class="sub" style="margin-top:22px;font-size:24px;color:var(--ink)">The people who know these systems best disagree. So the question is yours too.</p>
+  </div>
+</section>
+
+<!-- 13 questions -->
+<section class="sc tpl" id="sc-questions" aria-label="Questions">
+  <div class="bar"><span>AI Risk Sentiment Index</span><span>Board pack · Q4 2026</span></div>
+  <div class="center">
+    <h1>Thank you</h1>
+    <p data-b="0" data-u="1">Questions?</p>
+    <p class="q2" data-b="1">What would change your mind?</p>
+  </div>
+  <button class="srcbtn" data-b="1" id="srcbtn2">All 117 quotes and sources</button>
+  <div class="foot"><span>Source: AI Risk Sentiment Index, 117 dated statements · scores are editorial</span><span>13</span></div>
+</section>
+
+<div id="tip" role="dialog" aria-label="Statement"></div>
+</div>
+</div>
+
+<div id="hud" role="toolbar" aria-label="Presentation controls">
+  <button id="b-prev" aria-label="Back">←</button>
+  <span class="pos" id="pos">1 / 13</span>
+  <button id="b-next" aria-label="Next">→</button>
+  <button id="b-snd" aria-pressed="true" title="Sound (M)">sound</button>
+  <button id="b-notes" aria-pressed="false" title="Speaker notes (N)">notes</button>
+  <button id="b-ov" title="All slides (O)">slides</button>
+  <button id="b-src" title="Sources (S)">sources</button>
+  <button id="b-auto" aria-pressed="false" title="Play by itself (A)">auto</button>
+  <button id="b-fs" title="Full screen (F)">full</button>
+  <button id="b-help" title="Keys (?)">?</button>
+</div>
+<div id="hint">Click or press → to begin · sound plays after your first click</div>
+<div id="rotate">Turn your phone sideways for the full picture</div>
+<div id="notes" class="panel" hidden><div class="nt"><span id="n-title"></span><span id="n-meta"></span></div><p id="n-text"></p></div>
+<div id="overview" class="panel modal" hidden role="dialog" aria-label="All slides"><header><h2>All slides</h2><button data-close>Close (Esc)</button></header><div class="body"><div id="ovgrid"></div></div></div>
+<div id="sources" class="panel modal" hidden role="dialog" aria-label="Sources"><header><h2>Every quote and source</h2><button data-close>Close (Esc)</button></header><div class="body"><div id="srcbody"></div></div></div>
+<div id="help" class="panel modal" hidden role="dialog" aria-label="Keys" style="max-width:560px;max-height:560px;margin:auto"><header><h2>Keys</h2><button data-close>Close (Esc)</button></header><div class="body"><dl>
+<dt>→ space click</dt><dd>Next</dd><dt>←</dt><dd>Back</dd><dt>A</dt><dd>Play by itself</dd><dt>M</dt><dd>Sound on or off</dd><dt>N</dt><dd>Speaker notes</dd><dt>O</dt><dd>All slides</dd><dt>S</dt><dd>Every quote and source</dd><dt>F</dt><dd>Full screen</dd><dt>.</dt><dd>Black screen</dd><dt>hover a light</dt><dd>Read the quote; click it to keep it open</dd></dl></div></div>
+
+<script>
+(()=>{
+'use strict';
+const DATA=[{"n": "Andrew Ng", "y": 2016, "d": "2016-03-09", "s": 10, "q": "Worrying about killer robots today is like worrying about overpopulation on Mars.", "t": "Fortune: Baidu robots AI (Structure Data 2016)", "u": "https://fortune.com/2016/03/09/baidu-robots-ai", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Explicitly dismisses killer-robot/existential concerns as premature; concern shifted to job loss. Consistent with his 2015 line, so no change of opinion."}, {"n": "Andrew Ng", "y": 2017, "d": "2017-01-11", "s": 10, "q": "I think that the conversation is distracting governments and society from the real ethical issues facing AI... we shouldn't whitewash these issues by talking about things that could be hundreds of years away.", "t": "TIME: Andrew Ng artificial intelligence 2017", "u": "https://time.com/4631730/andrew-ng-artificial-intelligence-2017/", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Treats long-term AI threats as a distraction from near-term issues (jobs, honesty). Same stance as 2016."}, {"n": "Andrew Ng", "y": 2018, "d": "2018-05-29", "s": 20, "q": "AI tends to concentrate power in hands of fewer individuals.", "t": "Synced: Andrew Ng warns of centralized AI power", "u": "https://syncedreview.com/2018/05/29/andrew-ng-warns-of-centralized-ai-power/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Low-to-modest concern focused on power concentration and bias, not existential threat; slight emphasis shift, not an opinion change."}, {"n": "Andrew Ng", "y": 2023, "d": "2023-10-31", "s": 5, "q": "they're creating fear of AI leading to human extinction.", "t": "SiliconANGLE: Google Brain founder Andrew Ng says threat of AI causing human extinction is overblown", "u": "https://siliconangle.com/2023/10/31/google-brain-founder-andrew-ng-says-threat-ai-causing-human-extinction-overblown/", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Explicitly dismisses extinction risk and accuses big tech of stoking fear; consistent with earlier dismissiveness, now more forceful."}, {"n": "Andrew Ng", "y": 2025, "d": "2025-12-27", "s": 15, "q": "the benefit is so much greater than the harm.", "t": "NBC News: An AI pioneer says the technology is 'limited' and won't replace humans anytime soon", "u": "https://www.nbcnews.com/tech/innovation/andrew-ng-says-ai-limited-wont-replace-humans-anytime-soon-rcna246074", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "Low concern; stresses AI limits and benefits exceeding harms. Not explicitly about catastrophic risk."}, {"n": "Andrew Ng", "y": 2026, "d": "2026-09-17", "s": 5, "q": "much more science fiction than science", "t": "Stocktwits: Google Brain Co-founder Calls AI Extinction Warnings 'More Science Fiction Than Science' As Debate Heats Up", "u": "https://stocktwits.com/news-articles/markets/equity/google-brain-co-founder-calls-ai-extinction-warnings-more-science-fiction-than-science-as-debate-heats-up/cZtuKqERB3T", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "In a Bloomberg TV interview Ng again dismisses extinction warnings as science fiction, says the renewed warnings are PR, and urges focus on practical engineering problems. Same stance as 2023."}, {"n": "Dario Amodei", "y": 2016, "d": "2016-08-31", "s": 30, "q": "having systems that fail unpredictably is not a good thing... If it does something that is not what we intended for it to do, that can be very harmful.", "t": "Concrete Problems in AI Safety: Dario Amodei & Seth Baum (FLI transcript)", "u": "https://futureoflife.org/2016/08/31/transcript-concrete-problems-ai-safety-dario-amodei-seth-baum/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Concern framed as accident/engineering safety problems, not existential threat; serious enough to write a paper on."}, {"n": "Dario Amodei", "y": 2017, "d": "2017-07", "s": 40, "q": "it might be easy for a large amount of harm to be done relatively quickly.", "t": "80,000 Hours Podcast #3: Dario Amodei on OpenAI and how AI will change the world for good and ill", "u": "https://80000hours.org/podcast/episodes/the-world-needs-ai-researchers-heres-how-to-become-one/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Treats AGI as plausible and safety work as important, with serious harm possible; still measured tone. Jeff Kaufman conversation (2017-07-04) adds 'the sooner you think we might have AGI, the more important this work is.'"}, {"n": "Dario Amodei", "y": 2018, "d": "2018-06-04", "s": 45, "q": "as systems do more and more of the high-level tasks that humans do, I think the danger will just go up... the amount of damage to society could... eventually be very high.", "t": "Software Engineering Daily #600: OpenAI: Compute and Safety with Dario Amodei (transcript PDF)", "u": "https://softwareengineeringdaily.com/wp-content/uploads/2018/06/SED600-AI-and-Compute.pdf", "c": "medium", "v": "page_checked", "k": "primary", "j": "Substantial concern about accidents and malicious use, with potential for very high societal damage if systems are not aligned with human values; also says AI could advance very fast. No existential framing."}, {"n": "Dario Amodei", "y": 2022, "d": "2022-03-04", "s": 60, "q": "this could be some kind of threat to humanity. So I mean, that's an argument with many steps, but it's one that... seems at least potentially legitimate", "t": "Daniela and Dario Amodei on Anthropic (FLI Podcast, transcript)", "u": "https://futureoflife.org/podcast/daniela-and-dario-amodei-on-anthropic/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Treats existential threat as a legitimate if multi-step argument motivating Anthropic's work; also calls smooth scaling plus unpredictability 'a little disquieting'. Hedged, so below 2023-era statements."}, {"n": "Dario Amodei", "y": 2023, "d": "2023-07-25", "s": 65, "q": "what I believe to be extraordinarily grave threats to US national security over the next 2 to 3 years", "t": "Written Testimony of Dario Amodei, Senate Judiciary Subcommittee on Privacy, Technology, and the Law (July 25, 2023)", "u": "https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf", "c": "high", "v": "page_checked", "k": "primary", "j": "In primary testimony he says most of it covers AI risks, including extraordinarily grave national security threats within 2-3 years (bio misuse), and names existential risk ('a threat to humanity as a whole') as the extreme end of long-term autonomy risk."}, {"n": "Dario Amodei", "y": 2024, "d": "2024-10", "s": 55, "q": "Many of the implications of powerful AI are adversarial or dangerous", "t": "Machines of Loving Grace (Dario Amodei essay)", "u": "https://www.darioamodei.com/essay/machines-of-loving-grace", "c": "medium", "v": "page_checked", "k": "primary", "j": "Essay is deliberately optimistic about benefits while acknowledging dangers; emphasis shift from 2023, not clear opinion change."}, {"n": "Dario Amodei", "y": 2025, "d": "2025-09-17", "s": 70, "q": "There's a 25% chance that things go really, really badly", "t": "Axios: Amodei on AI: \"There's a 25% chance that things go really, really badly\"", "u": "https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent", "c": "medium", "v": "snippet_only", "k": "secondary_quoting", "j": "Gives a ~25% chance of a very bad outcome at an Axios event, while saying he dislikes the p(doom) framing; high concern but still expects things probably go well."}, {"n": "Dario Amodei", "y": 2026, "d": "2026-01", "s": 80, "q": "is both plausible and a recipe for existential danger", "t": "The Adolescence of Technology (Dario Amodei essay)", "u": "https://www.darioamodei.com/essay/the-adolescence-of-technology", "c": "medium", "v": "page_checked", "k": "primary", "j": "Essay on autonomy risks calling a scenario a 'recipe for existential danger'; snippets (unverified) quote 'considerably closer to real danger in 2026 than we were in 2023'."}, {"n": "Demis Hassabis", "y": 2018, "d": "2018-03-10", "s": 30, "q": "depends on how we as a society decide to deploy it that will resolve in good or bad outcomes", "t": "DeepMind boss admits 'risks' of AI amidst benefits", "u": "https://tribune.com.pk/story/1656306/entertainment", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Acknowledges risks exist but frames them as dependent on societal deployment; low-to-moderate concern, no existential framing."}, {"n": "Demis Hassabis", "y": 2023, "d": "2023-10-24", "s": 70, "q": "We must take the risks of AI as seriously as other major global challenges, like climate change", "t": "Guardian interview (via Yahoo News: Google AI Boss Says AI Is an Existential Threat to Humankind)", "u": "https://www.yahoo.com/news/google-ai-boss-says-ai-190021155.html", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Compares AI risk to climate change and cites superintelligence going rogue; Jan 2023 Time interview (2023-01-12, time.com/6246119/demis-hassabis-deepmind-interview/) urged 'not moving fast and breaking things' and warned of dangerous material. Credible serious risk, but not urgent-extinction framing."}, {"n": "Demis Hassabis", "y": 2025, "d": "2025-06-04", "s": 60, "q": "A bad actor could repurpose those same technologies for a harmful end.", "t": "Google's DeepMind CEO says there are bigger risks to worry about than AI taking our jobs (CNN via Yahoo)", "u": "https://www.yahoo.com/news/google-deepmind-ceo-two-worries-093003795.html", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Names misuse by bad actors and loss of control as important, challenging risks; moderate-to-high concern with emphasis on governance."}, {"n": "Demis Hassabis", "y": 2026, "d": "2026-02-19", "s": 60, "q": "There has to be some element of international cooperation", "t": "DeepMind CEO Warns of AI Risks, Calls for Global Cooperation", "u": "https://www.deccanchronicle.com/technology/google-deepmind-ceo-warns-of-ai-risks-calls-for-global-cooperation-1938364", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Says more autonomous systems carry more risk of unintended actions and need international cooperation; consistent with 2025, moderate-high."}, {"n": "Eliezer Yudkowsky", "y": 2016, "d": "2016-12-28", "s": 75, "q": "Maybe you end up tiling all the galaxies within reach with tiny molecular smiley faces.", "t": "AI Alignment: Why It's Hard, and Where to Start (MIRI write-up of May 2016 Stanford talk)", "u": "https://intelligence.org/2016/12/28/ai-alignment-why-its-hard-and-where-to-start/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Talk lays out why alignment is hard and misaligned superintelligence could be catastrophic; technical framing, less explicit extinction language than later years."}, {"n": "Eliezer Yudkowsky", "y": 2017, "d": "2017-10-13", "s": 80, "q": "there will be no fire alarm that is not an actual running AGI", "t": "There's No Fire Alarm for Artificial General Intelligence (MIRI)", "u": "https://intelligence.org/2017/10/13/fire-alarm/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Argues AGI risk is real and urgent but society will lack a clear warning signal, so delaying action is dangerous."}, {"n": "Eliezer Yudkowsky", "y": 2018, "d": "2018-02-28", "s": 75, "q": "I'm not concerned that alignment is impossible. I'm concerned that it's difficult.", "t": "Sam Harris and Eliezer Yudkowsky on \"AI: Racing Toward the Brink\" (MIRI transcript)", "u": "https://intelligence.org/2018/02/28/sam-harris-and-eliezer-yudkowsky/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Extended podcast discussion treating misaligned superintelligence as a serious catastrophic risk, stressing alignment difficulty and race dynamics."}, {"n": "Eliezer Yudkowsky", "y": 2021, "d": "2021-11-11", "s": 90, "q": "I consider the present gameboard to look incredibly grim, and I don't actually see a way out through hard work alone.", "t": "Discussion with Eliezer Yudkowsky on AGI interventions (MIRI)", "u": "https://intelligence.org/?p=20534", "c": "high", "v": "page_checked", "k": "primary", "j": "Pessimistic about AGI outcomes and coordination; sees little chance without extraordinary measures."}, {"n": "Eliezer Yudkowsky", "y": 2022, "d": "2022-04-02", "s": 95, "q": "It's obvious at this point that humanity isn't going to solve the alignment problem, or even try very hard, or even go out with much of a fight.", "t": "MIRI announces new \"Death With Dignity\" strategy (LessWrong, via GreaterWrong mirror)", "u": "https://www.greaterwrong.com/posts/j9Q8bRmwCgXRYAgcJ/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Declares survival very unlikely and reframes goal as dying with dignity; extreme pessimism consistent with 2021."}, {"n": "Eliezer Yudkowsky", "y": 2023, "d": "2023-03-29", "s": 100, "q": "The likely result of humanity facing down an opposed superhuman intelligence is a total loss.", "t": "Pausing AI Developments Isn't Enough. We Need to Shut it All Down (TIME)", "u": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/", "c": "high", "v": "page_checked", "k": "primary", "j": "Calls for indefinite international shutdown of large AI training; extinction-level risk needing urgent intervention."}, {"n": "Eliezer Yudkowsky", "y": 2024, "d": "2024-02-18", "s": 100, "q": "We have a shred of a chance that humanity survives.", "t": "AI May Destroy Humankind in Just Two Years, Expert Says (Yahoo, via Guardian interview)", "u": "https://sg.news.yahoo.com/ai-may-destroy-humankind-just-130015078.html", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Says timeline is short and survival chances slim; extreme concern consistent with 2023."}, {"n": "Eliezer Yudkowsky", "y": 2025, "d": "2025", "s": 100, "q": "the first monkey to taste the poisoned banana", "t": "\"If Anyone Builds It, Everyone Dies\" (Scott Aaronson blog)", "u": "https://scottaaronson.blog/?p=8901", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Co-authored book arguing superintelligence race ends in human extinction; blog relays his view that AI companies race recklessly."}, {"n": "Elon Musk", "y": 2016, "d": "2016-08-17", "s": 55, "q": "the biggest risk is not that the AI will develop a will of its own, but rather that it will follow the will of people that establish its utility function", "t": "Fortune: Elon Musk AI fear (Werner Herzog 'Lo and Behold' clip)", "u": "https://fortune.com/2016/08/17/elon-musk-ai-fear-werner-herzog/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Warns poorly specified AI utility functions could give 'quite a bad outcome'; moderate-to-significant concern, framed as misuse/misalignment rather than extinction."}, {"n": "Elon Musk", "y": 2017, "d": "2017-07-17", "s": 85, "q": "fundamental risk to the existence of human civilization", "t": "Elon Musk Warns Governors: Artificial Intelligence Poses 'Existential Risk'", "u": "https://www.npr.org/sections/thetwo-way/2017/07/17/537686649/elon-musk-warns-governors-artificial-intelligence-poses-existential-risk", "c": "medium", "v": "snippet_only", "k": "secondary_quoting", "j": "Told US governors (NGA, July 2017) AI is a fundamental civilizational risk and urged proactive regulation."}, {"n": "Elon Musk", "y": 2018, "d": "2018-03-13", "s": 85, "q": "Mark my words: A.I. is far more dangerous than nukes", "t": "Elon Musk at SXSW: A.I. is more dangerous than nuclear weapons", "u": "https://www.cnbc.com/2018/03/13/elon-musk-at-sxsw-a-i-is-more-dangerous-than-nuclear-weapons.html", "c": "medium", "v": "snippet_only", "k": "secondary_quoting", "j": "SXSW 2018: AI more dangerous than nukes; calls for regulatory body; digital superintelligence is a species-level risk."}, {"n": "Elon Musk", "y": 2019, "d": "2019-08-29", "s": 60, "q": "I don't know, man, that's like 'famous last words.'", "t": "Jack Ma and Elon Musk debate good and evil of AI (GeekWire)", "u": "https://www.geekwire.com/2019/billionaires-jack-ma-elon-musk-debate-good-evil-ai-conference-china/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "At WAIC Shanghai, rebutted Ma's dismissal of AI threat, said AI will be 'vastly smarter' and 'I hope they're nice'; concern real but tone less urgent than 2017-18."}, {"n": "Elon Musk", "y": 2020, "d": "2020-07-29", "s": 60, "q": "We are headed toward a situation where AI is vastly smarter than humans.", "t": "AI could pose existential threat to humanity unless developed to connect brains to computers: Musk (ETV Bharat)", "u": "https://etvbharat.com/english/science-and-technology/science-news/ai-could-pose-existential-threat-to-humanity-unless-developed-to-connect-brains-to-computers-musk/na20200729114123278", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "July 2020 NYT interview coverage: AI vastly smarter than humans within <5 years, 'things get unstable or weird'; concern about superintelligence but explicit catastrophe language limited."}, {"n": "Elon Musk", "y": 2023, "d": "2023-04-17", "s": 80, "q": "has the potential of civilizational destruction", "t": "Elon Musk sits down exclusively with Tucker Carlson to discuss dangers of AI (Fox News)", "u": "https://www.foxnews.com/media/elon-musk-develop-truthgpt-warns-civilizational-destruction-ai", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "April 2023 Carlson interview after signing pause letter: AI could cause civilizational destruction, called for regulation before disaster."}, {"n": "Elon Musk", "y": 2024, "d": "2024-04-01", "s": 75, "q": "I probably agree with Geoff Hinton that it's about 10 per cent or 20 per cent or something like that.", "t": "Elon Musk warns of 10-20% chance of AI threat to humanity: Abundance Summit (Hans India)", "u": "https://www.thehansindia.com/tech/elon-musk-warns-of-10-20-chance-of-ai-threat-to-humanity-insights-from-abundance-summit-869303", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Gave 10-20% chance AI ends humanity (Abundance Summit, remarks made 2024-03-19) while arguing to proceed; catastrophic outcomes credible."}, {"n": "Elon Musk", "y": 2025, "d": "2025-12-17", "s": 65, "q": "AI nightmares many days in a row", "t": "Elon Musk's 'AI Nightmares': A Future He Can't Slow Down (eWeek)", "u": "https://www.eweek.com/news/elon-musk-ai-nightmares/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Katie Miller podcast: 'If I could, I would certainly slow down AI and robotics, but I can't'; real worry but resigned, accelerationist posture."}, {"n": "Elon Musk", "y": 2026, "d": "2026-07-27", "s": 55, "q": "perhaps even if there was a stop button, we probably shouldn't press it, because the most likely outcome is incredible abundance for all", "t": "Elon Musk: Humans Will Lose Control of AI Within a Decade (Decrypt)", "u": "https://decrypt.co/374488/elon-musk-humans-lose-control-ai-decade", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "July 2026 Economist interview (via Decrypt): acknowledges existential risk, expects AI to exceed human intelligence in ~5 years, but sees momentum as unstoppable and outcome likely abundance; emphasis shift to optimism/acceptance rather than reduced belief in risk."}, {"n": "Emad Mostaque", "y": 2023, "d": "2023-05-14", "s": 75, "q": "Worst-case scenario is that it proliferates and basically it controls humanity.", "t": "AI controls humanity in worst case scenario but will probably find us boring, says Stability AI CEO Emad Mostaque", "u": "https://fortune.com/2023/05/14/ai-controls-humanity-in-worst-case-scenario-but-will-probably-find-us-boring-says-stability-ai-ceo-emad-mostaque/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Says the labs themselves call AI an existential threat, signed the March 2023 pause letter and CAIS statement (per search summaries), and describes a worst case where AI controls humanity. Catastrophic outcomes credible but he hedges."}, {"n": "Emad Mostaque", "y": 2024, "d": "2024-12-25", "s": 75, "q": "even though I say it might be 50 [p(doom)]... if we don't build it right, we're also in a bad scenario.", "t": "Emad Mostaque on the Intelligent Internet and Universal Basic AI (Cognitive Revolution)", "u": "https://www.cognitiverevolution.ai/emad-mostaque-on-the-intelligent-internet-and-universal-basic-ai/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Gives p(doom) around 50 and says a bad outcome is possible both without AI and if AI is built wrongly. Catastrophe credible; framing is balanced."}, {"n": "Emad Mostaque", "y": 2025, "d": "2025-11-21", "s": 80, "q": "My P doom is 50%. We're 50-50. AI is going to wipe us out.", "t": "We have 900 days left: Emad Mostaque on The Tea with Myriam Francois (Singju Post transcript)", "u": "https://singjupost.com/transcript-we-have-900-days-left-emad-mostaque-on-the-tea-with-myriam-francois/", "c": "medium", "v": "page_checked", "k": "primary", "j": "States p(doom) 50% and urgent decision window (~900 days). High concern, urgency framing."}, {"n": "Emad Mostaque", "y": 2026, "d": "2026-07-10", "s": 75, "q": "P doom is 50%; even 15% or 20% would be unacceptably high (Spanish report, translated).", "t": "Emad Mostaque advierte que la democracia podria desaparecer ante el avance de la IA (Diario Bitcoin)", "u": "https://www.diariobitcoin.com/tecnologia/emad-mostaque-advierte-que-la-democracia-podria-desaparecer-ante-el-avance-de-la-ia/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Reiterates 50% p(doom), calls 15-20% unacceptable, warns democracy ends within a decade or two. Consistent with 2025; no change of opinion."}, {"n": "Gary Marcus", "y": 2017, "d": "2017-04-10", "s": 35, "q": "it's not really about how intelligent the machines are; it's about how much power they have ... There's some risk even if they're not that intelligent.", "t": "Technical.ly Brooklyn: NYU's Gary Marcus, artificial intelligence contrarian", "u": "https://technical.ly/brooklyn/2017/04/10/nyu-gary-marcus-artificial-intelligence-contrarian/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Acknowledges real risk from over-empowered machines (control, infrastructure) but not superintelligence/existential framing; moderate-low concern."}, {"n": "Gary Marcus", "y": 2019, "d": "2019-10-21", "s": 25, "q": "The fact that people are putting so much emphasis on worrying about unlikely scenarios (like robots taking over the world)", "t": "Forget the Robot Apocalypse, Focus on Building More Useful AI: A Q&A with Gary Marcus", "u": "https://behavioralscientist.org/forget-the-robot-apocalypse-focus-on-building-more-useful-ai-a-qa-with-gary-marcus/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Says robot-takeover worry is misplaced; concern is unreliable AI. Low concern about existential risk."}, {"n": "Gary Marcus", "y": 2021, "d": "2021-11-03", "s": 30, "q": "I don't know if the net contribution from AI so far has been positive.", "t": "Time for an Honest Scientific Discourse on AI & Deep Learning, with Gary Marcus (Carnegie Council)", "u": "https://carnegiecouncil.org/media/series/aiei/20211103-honest-scientific-discourse-ai-deep-learning-gary-marcus", "c": "low", "v": "page_checked", "k": "primary", "j": "Concern about present social harms from inadequate AI; no existential framing."}, {"n": "Gary Marcus", "y": 2022, "d": "2022-11-08", "s": 35, "q": "the cost of that is really going to be devastating to the democratic process", "t": "Generative A.I. is fun, but don't assume it will lead to AGI (Fortune)", "u": "https://www.fortune.com/2022/11/08/generative-a-i-fun-but-dont-assume-will-lead-to-agi", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Warns misinformation at troll-farm scale could devastate democracy; societal harm, not existential."}, {"n": "Gary Marcus", "y": 2023, "d": "2023-03-28", "s": 55, "q": "Is AI going to kill us all? I don't know, and you don't either ... But it's not 0%. Many, many people could die; civilization could be utterly disrupted.", "t": "Gary Marcus Substack: AI risk ≠ AGI risk", "u": "https://garymarcus.substack.com/p/ai-risk-agi-risk", "c": "medium", "v": "page_checked", "k": "primary", "j": "Says catastrophic outcomes are non-zero and serious, focuses on control and unreliable widely deployed AI ('MAI risk') rather than AGI takeover. Emphasis on near-term misuse; this year found via fetch of a URL surfaced in a 2017 query, not a 2023 query."}, {"n": "Gary Marcus", "y": 2024, "d": "2024-09-22", "s": 45, "q": "the damage to democracy from Generative AI–produced misinformation", "t": "Gary Marcus Wants to Tame Silicon Valley (Tech Policy Press)", "u": "https://techpolicy.press/gary-marcus-wants-to-tame-silicon-valley", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Lists deepfake fraud, discrimination, democracy damage as present harms; calls doomsday framings a distraction. Serious societal concern, not existential."}, {"n": "Gary Marcus", "y": 2026, "d": "2026-09-29", "s": 50, "q": "So extinction is not likely, but catastrophe might be likely.", "t": "Self-regulation not enough for AI safety, Gary Marcus says (PBS NewsHour)", "u": "https://www.pbs.org/newshour/show/self-regulation-not-enough-for-ai-safety-gary-marcus-says", "c": "medium", "v": "page_checked", "k": "primary", "j": "Catastrophe judged plausible and external regulation needed; extinction deemed unlikely."}, {"n": "Geoffrey Hinton", "y": 2017, "d": "2017-01-30", "s": 30, "q": "It would be awful to have someone like Hitler in charge of big fleets of small autonomous drones.", "t": "Geoff Hinton: \"I'm more concerned about autonomous weapons than about intelligent machines\" (BBVA)", "u": "https://bbva.com/en/innovation/geoff-hinton-im-concerned-autonomous-weapons-intelligent-machines", "c": "medium", "v": "page_checked", "k": "primary", "j": "Calls autonomous weapons a real danger needing Geneva-style limits, but says worry about machines smarter than us is a long way off; concern about misuse, not existential takeover."}, {"n": "Geoffrey Hinton", "y": 2023, "d": "2023-05-05", "s": 80, "q": "I want to talk about a different risk, which is the risk of super intelligent A.I. taking over control from people.", "t": "PBS NewsHour: 'Godfather of AI' discusses dangers the developing technologies pose to society", "u": "https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society", "c": "high", "v": "page_checked", "k": "primary", "j": "Explicit post-Google-exit warning about loss of control to superintelligence; catastrophic outcomes credible."}, {"n": "Geoffrey Hinton", "y": 2024, "d": "2024-06-14", "s": 75, "q": "I think there's a 50-50 chance it will get more intelligent than us in the next 20 years.", "t": "'50-50 chance' that AI outsmarts humanity, Geoffrey Hinton says (BNN Bloomberg)", "u": "https://www.bnnbloomberg.ca/business/economics/2024/06/14/50-50-chance-that-ai-outsmarts-humanity-geoffrey-hinton-says/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Continued high concern with a concrete timeline; quote is about surpassing intelligence, not directly extinction, so slightly lower score."}, {"n": "Geoffrey Hinton", "y": 2025, "d": "2025-04-28", "s": 80, "q": "Unless you can be very sure that it's not gonna want to kill you when it's grown up, you should worry.", "t": "'Godfather of AI' says AI is like a cute tiger cub (Fortune)", "u": "https://fortune.com/article/geoffrey-hinton-ai-godfather-tiger-cub/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Stresses need to be sure AI will not harm humans; continued high concern."}, {"n": "Geoffrey Hinton", "y": 2026, "d": "2026-09-26", "s": 80, "q": "Even if it's not a bad actor, it may derive subgoals that cause it to want to get rid of people.", "t": "'Godfather of AI' explains how humanity could end (Fortune, on Atlantic podcast interview)", "u": "https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Explicitly describes AI subgoals leading it to want to eliminate people; continued high existential concern, consistent with 2023-2025."}, {"n": "Ilya Sutskever", "y": 2017, "d": "2017-10-18", "s": 60, "q": "How do you create AI that doesn't pose a threat to humanity?", "t": "Protecting Against AI's Existential Threat (WSJ op-ed by Sutskever and Dario Amodei, 2017-10-18; republished excerpt, original https://www.wsj.com/amp/articles/protecting-against-ais-existential-threat-1508332313)", "u": "https://www.geneticsandsociety.org/article/protecting-against-ais-existential-threat", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "Co-authored op-ed frames AI as a potential existential/nightmare-scenario threat to humanity and argues for human-feedback training as mitigation; moderate-high concern, only excerpt seen."}, {"n": "Ilya Sutskever", "y": 2018, "d": "2018-11-09", "s": 50, "q": "With continued growth in computing power, near-term AGI should be considered a serious possibility and risks should be proactively addressed.", "t": "Ilya Sutskever at AI Frontiers: Progress towards the OpenAI mission (slides)", "u": "https://es.slideshare.net/AIFrontiers/ilya-sutskever-at-ai-frontiers-progress-towards-the-openai-mission", "c": "low", "v": "snippet_only", "k": "primary", "j": "Moderate concern: near-term AGI plausible and risks need proactive handling; no catastrophic language seen."}, {"n": "Ilya Sutskever", "y": 2019, "d": "2019", "s": 55, "q": "The future is going to be good for the AIs regardless. It would be nice if it would be good for humans as well.", "t": "Truthdig (Emile P. Torres, 2024-03-14) quoting Sutskever's 2019 remark", "u": "https://www.truthdig.com/?p=293715", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "Implies humans' fate under advanced AI is not assured; moderate concern, casual tone, no explicit catastrophe language."}, {"n": "Ilya Sutskever", "y": 2023, "d": "2023-10-26", "s": 75, "q": "It's obviously important that any superintelligence anyone builds does not go rogue. Obviously.", "t": "Exclusive: Ilya Sutskever, OpenAI's chief scientist, on his hopes and fears for the future of AI", "u": "https://www.technologyreview.com/2023/10/26/1082398/exclusive-ilya-sutskever-openais-chief-scientist-on-his-hopes-and-fears-for-the-future-of-ai/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Co-led Superalignment; says rogue superintelligence is a central concern. Catastrophic outcomes treated as credible."}, {"n": "Ilya Sutskever", "y": 2024, "d": "2024-12-13", "s": 65, "q": "It's not a bad end result if you have AIs and all they want is to co-exist with us and just to have rights.", "t": "OpenAI co-founder Ilya Sutskever believes superintelligent AI will be 'unpredictable'", "u": "https://techcrunch.com/2024/12/13/openai-co-founder-ilya-sutskever-believes-superintelligent-ai-will-be-unpredictable", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Founded Safe Superintelligence (June 2024) and says superintelligence will be unpredictable and agentic; tone more neutral than alarmist."}, {"n": "Ilya Sutskever", "y": 2025, "d": "2025-11-25", "s": 70, "q": "The whole problem is the power.", "t": "Ilya Sutskever interview, Dwarkesh Podcast", "u": "https://www.dwarkesh.com/p/ilya-sutskever-2", "c": "medium", "v": "page_checked", "k": "primary", "j": "Argues superintelligent power is the core problem and wants it capped; high concern, emphasis on power rather than extinction."}, {"n": "Jensen Huang", "y": 2026, "d": "2026", "s": 5, "q": "0% chance that 2030 would be the end of the world because of AI", "t": "CBS News: Jensen Huang, Nvidia rejects AI extinction warnings", "u": "https://cbsnews.com/news/jensen-huang-nvidia-rejects-ai-extinction-warnings", "c": "medium", "v": "snippet_only", "k": "secondary_quoting", "j": "Repeatedly rejects doomsday/extinction framing, calls it irresponsible; but acknowledges misuse and that companies must take responsibility for product safety, so not 0."}, {"n": "Joscha Bach", "y": 2016, "d": "2016-03-21", "s": 25, "q": "Even in the long run, making AI safe for humanity may turn out to be the same as making our society safe for humanity.", "t": "Exploring the Risks of Artificial Intelligence (TechCrunch, Daniel Faggella)", "u": "https://techcrunch.com/2016/03/21/exploring-the-risks-of-artificial-intelligence", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Frames AI risk as continuous with existing societal risks (labor economy, pollution, resource exhaustion); not dismissive, but not an existential-takeover framing. Search snippets also state he does not see AI as a high risk on its own."}, {"n": "Joscha Bach", "y": 2017, "d": "2017", "s": 40, "q": "already sufficient to lead to irrevocable changes in labor markets, economy, warfare and governance", "t": "Joscha Bach - Strong AI: Why we should be concerned about something nobody knows how to build (talk at AGI17-adjacent event, Melbourne; Lifeboat Foundation synopsis)", "u": "https://lifeboat.com/blog/2022/09/joscha-bach-strong-ai-why-we-should-be-concerned", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "Talk title and synopsis frame strong AI as a serious concern (disruption now, humans possibly no longer most intelligent later), though no extinction claim seen."}, {"n": "Joscha Bach", "y": 2021, "d": "2021-04-01", "s": 55, "q": "If you teach the rocks how to think are the interests of the rocks aligned with ours? ... It's a big danger.", "t": "Joscha Bach and Anthony Aguirre on Digital Physics and Moving Towards Beneficial Futures (Future of Life Institute)", "u": "https://futureoflife.org/podcast/joscha-bach-and-anthony-aguirre-on-digital-physics-and-moving-towards-beneficial-futures/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Calls misaligned smarter-than-human AI a big danger and says it may not be alignable afterward; also discusses a single unchecked planetary AGI. Not framed as imminent doom."}, {"n": "Joscha Bach", "y": 2023, "d": "2023-09-06", "s": 30, "q": "even the outcome that AGI is going to obliterate humanity in an adversarial act is possible, but it's not super likely.", "t": "Joscha Bach on how to stop worrying and love AI (The Inside View)", "u": "http://theinsideview.ai/joscha", "c": "medium", "v": "page_checked", "k": "primary", "j": "Acknowledges AGI-caused extinction as possible but unlikely; says he doesn't know why he should fear AGI; concern is more about transitional/societal risks."}, {"n": "Joscha Bach", "y": 2026, "d": "2026-06-08", "s": 20, "q": "on the ground, I think AI is a lot safer and more equitable than I thought it would be.", "t": "Digital Disruption with Geoff Nielson, Episode #68: Joscha Bach on AGI, consciousness and the evolution of intelligence (Info-Tech)", "u": "https://www.infotech.com/digital-disruption/joscha-bach-agi-consciousness-and-the-evolution-of-intelligence", "c": "medium", "v": "page_checked", "k": "primary", "j": "Pushes back on the view that AI is destined to kill everyone, says the story is more complicated and attributes doom narratives partly to incentives."}, {"n": "Max Tegmark", "y": 2017, "d": "2017-10-27", "s": 70, "q": "we don’t want to learn from mistakes anymore. [...] I feel a lot like we’ve given a box of hand grenades to a kindergarten class.", "t": "The Divide Between People Who Hate and Love Artificial Intelligence Is Not Real (Motherboard/Vice interview)", "u": "https://www.vice.com/en/article/the-divide-between-people-who-hate-and-love-artificial-intelligence-is-not-real", "c": "medium", "v": "page_checked", "k": "primary", "j": "Life 3.0 year; frames superhuman AI and nukes as technologies where mistakes are unacceptable, extinction credible, but stresses mindful optimism and winnable race."}, {"n": "Max Tegmark", "y": 2018, "d": "2018-06-10", "s": 60, "q": "To me, the real threat is complacency, where we refuse to do the safety engineering and refuse to do the planning.", "t": "Physicist Max Tegmark on the promise and pitfalls of artificial intelligence (VentureBeat)", "u": "https://venturebeat.com/ai/physicist-max-tegmark-on-the-promise-and-pitfalls-of-artificial-intelligence", "c": "medium", "v": "page_checked", "k": "primary", "j": "Serious concern framed as safety engineering and complacency; less explicitly existential in this piece than later years."}, {"n": "Max Tegmark", "y": 2022, "d": "2022-07-01", "s": 75, "q": "Frankly, this is to me the worst-case scenario we’re on right now — the one I had hoped wouldn’t happen.", "t": "#133 – Max Tegmark on how a 'put-up-or-shut-up' resolution led him to work on AI and algorithmic news selection (80,000 Hours)", "u": "https://80000hours.org/podcast/episodes/max-tegmark-ai-and-algorithmic-news-selection/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Calls superintelligence a possibility to take seriously and says current trajectory is his worst-case scenario; high concern about race dynamics."}, {"n": "Max Tegmark", "y": 2023, "d": "2023-09-07", "s": 90, "q": "That humanity gets driven extinct in the coming decades.", "t": "Max Tegmark, TIME100 AI", "u": "https://time.com/collection/time100-ai/6310651/max-tegmark", "c": "high", "v": "page_checked", "k": "primary", "j": "Names human extinction in coming decades as his biggest concern; led FLI pause letter and signed extinction statement (Channel 4, 30 May 2023, confirms signing)."}, {"n": "Max Tegmark", "y": 2024, "d": "2024-05-25", "s": 85, "q": "the only way you can get safety first is if the government puts in place safety standards for everybody.", "t": "Big tech has distracted world from existential risk of AI, says top scientist (Guardian via Yahoo)", "u": "https://uk.finance.yahoo.com/news/big-tech-distracted-world-existential-050016515.html", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Argues most severe (existential) risks are being downplayed by industry lobbying and calls for binding safety standards."}, {"n": "Max Tegmark", "y": 2025, "d": "2025-10-22", "s": 85, "q": "95% of Americans don't want a race to superintelligence, and experts want to ban it.", "t": "AI superintelligence: Richard Branson, Prince Harry call for pause (Fortune)", "u": "https://fortune.com/2025/10/22/ai-superintelligence-richard-branson-prince-harry-call-for-pause/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "As FLI president he fronted the Oct 2025 statement calling for a prohibition on superintelligence development until safe; implies high concern about catastrophic outcomes though quote is policy/polling-focused."}, {"n": "Max Tegmark", "y": 2026, "d": "2026-07-30", "s": 85, "q": "we might lose control over what's happening here on Earth.", "t": "Max Tegmark (Democracy Now)", "u": "https://democracynow.org/2026/7/30/max_tegmark", "c": "medium", "v": "page_checked", "k": "primary", "j": "Warns of loss of control to superintelligent AI; snippets also report Aug 2026 'suicide race' remark (secondary, not opened). Consistent with prior high concern."}, {"n": "Mustafa Suleyman", "y": 2023, "d": "2023-09-19", "s": 50, "q": "I just think that the existential-risk stuff has been a completely bonkers distraction", "t": "Fortune: AI existential risk 'bonkers distraction' (quoting MIT Technology Review interview)", "u": "https://fortune.com/2023/09/19/ai-existential-risk-threat-bonkers-distraction-regulation-deepmind-mustafa-suleyman/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Dismisses existential-risk framing as a distraction but says AI needs oversight and containment/regulation; significant risks needing mitigation, so moderate. Emphasis on practical/near-term risk, not a dismissal of serious harm."}, {"n": "Mustafa Suleyman", "y": 2025, "d": "2025-12-11", "s": 70, "q": "Until we can prove that it will remain safe, we won't continue to develop a system that has the potential to run away from us.", "t": "Bloomberg interview with Mustafa Suleyman, Microsoft AI chief (Q&A; Bloomberg article 'Microsoft Executive Vows to Halt AI Work If It Imperils Humanity')", "u": "https://www.bloomberg.com/news/articles/2025-12-11/microsoft-executive-vows-to-halt-ai-work-if-it-imperils-humanity", "c": "medium", "v": "page_checked", "k": "primary", "j": "Conditional pledge to halt development of systems that could run away from human control, advocating 'humanist superintelligence' and a red line on uncontrollable AI; loss-of-control risk treated as credible and requiring hard limits."}, {"n": "Mustafa Suleyman", "y": 2026, "d": "2026-09-17", "s": 70, "q": "we're essentially seeding a new silicon species which will no doubt compete with us for resources.", "t": "AI could create a 'silicon species' that rivals humans, Microsoft chief warns (Euronews, BBC interview)", "u": "https://www.euronews.com/next/2026/09/17/ai-could-create-a-silicon-species-that-rivals-humans-microsoft-chief-warns", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Warns autonomous, self-goal-setting AI would compete with humanity for resources and should stay subordinate; catastrophic outcomes credible if built that way. Consistent with 2025 stance, no real change of opinion."}, {"n": "Nick Bostrom", "y": 2017, "d": "2017-07-20", "s": 70, "q": "Biotech, synthetic biology and AI I think are near the top. I would also add the unknown.", "t": "PBS NewsHour: Invest in future of humanity (Paul Solman interview)", "u": "https://www.pbs.org/newshour/economy/invest-future-humanity-swedish-philosopher-nick-bostrom-explains", "c": "medium", "v": "page_checked", "k": "primary", "j": "Names machine superintelligence among top sources of catastrophic risk; consistent with existential-risk framing."}, {"n": "Nick Bostrom", "y": 2018, "d": "2018-02", "s": 65, "q": "We might only get one shot at getting it right.", "t": "WGS 2018: The future of superintelligence is far from clear, says futurist (Zawya)", "u": "https://www.zawya.com/en/press-release/wgs-2018-the-future-of-superintelligence-is-far-from-clear-says-futurist-h51fry4w", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Warns of a one-shot stakes problem for superintelligence; secondary coverage says it could extinguish humanity."}, {"n": "Nick Bostrom", "y": 2019, "d": "2019-04-30", "s": 75, "q": "a lot to expect", "t": "Business Insider: AI a greater threat to human existence than climate change", "u": "https://businessinsider.in/ai-is-a-greater-threat-to-human-existence-than-climate-change-says-the-oxford-professor-endorsed-by-bill-gates/amp_articleshow/69113219.cms", "c": "low", "v": "snippet_only", "k": "secondary_quoting", "j": "Reported as saying AI is a bigger threat to human existence than climate change."}, {"n": "Nick Bostrom", "y": 2022, "d": "2022-07-09", "s": 65, "q": "it just could turn out to be the case that we one day do discover something that will destroy us.", "t": "Spectator Australia: Philosopher Nick Bostrom on the AI threat", "u": "https://www.spectator.com.au/?p=10734213", "c": "medium", "v": "page_checked", "k": "primary", "j": "Says AI safety labs should possibly take risks even more seriously; approaching a technological phase transition."}, {"n": "Nick Bostrom", "y": 2023, "d": "2023-11-12", "s": 65, "q": "I still think we need to have a greater level of concern than we currently have.", "t": "UnHerd: Nick Bostrom: how AI will lead to tyranny", "u": "https://unherd.com/2023/11/nick-bostrom-will-ai-lead-to-tyranny/", "c": "high", "v": "page_checked", "k": "primary", "j": "Says AI is more dangerous than most realise and concern should be greater than currently; worries about overshooting."}, {"n": "Nick Bostrom", "y": 2024, "d": "2024-12-27", "s": 65, "q": "significant risks, including existential risk", "t": "Life in an AI utopia: Quick Q&A with Nick Bostrom (Faster, Please!)", "u": "https://fasterplease.substack.com/p/life-in-an-ai-utopia-a-quick-q-and", "c": "medium", "v": "page_checked", "k": "primary", "j": "Transition to machine intelligence brings significant existential risk; no reliable scalable-alignment solution; both very good and very bad outcomes possible. Emphasis shifted toward utopia (Deep Utopia) not lower concern."}, {"n": "Nick Bostrom", "y": 2025, "d": "2025-03-25", "s": 55, "q": "I think ultimately this transition to the superintelligence era is one we should do.", "t": "Nick Bostrom: Failure to Develop Superintelligence Would Be a Catastrophe (SciFuture)", "u": "https://www.scifuture.org/?p=7595", "c": "low", "v": "page_checked", "k": "primary", "j": "Pro-development stance, but page says he acknowledges significant existential risks (paraphrase); also says failing to develop superintelligence would itself be existential catastrophe."}, {"n": "Nick Bostrom", "y": 2026, "d": "2026-09-23", "s": 65, "q": "If we don't build superintelligent AI, it's not as if then the risk of existential catastrophe is zero,", "t": "Even at 97% extinction risk, philosopher says AI could be worth it (azfamily)", "u": "https://azfamily.com/2026/09/24/even-97-extinction-risk-philosopher-says-ai-could-be-worth-it", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Treats extinction risk as serious ('If it's 30%, it's quite high'; lab >10% estimates 'might even be higher') but argues building AI may still be worth it."}, {"n": "Paul Christiano", "y": 2016, "d": "2016-09-30", "s": 40, "q": "such systems could also be dangerous if pursuing an incorrect or incomplete goal.", "t": "Future of Life Institute AI researcher profile: Paul Christiano", "u": "https://futureoflife.org/ai-researcher-profile/ai-researcher-paul-christiano/", "c": "low", "v": "page_checked", "k": "secondary_quoting", "j": "Concern is framed as accident/misspecified-goal risk to be addressed by research (also co-authored Concrete Problems in AI Safety, June 2016); moderate, not explicitly existential."}, {"n": "Paul Christiano", "y": 2018, "d": "2018", "s": 50, "q": "Well there's a 30% chance this is going to be a huge problem,", "t": "80,000 Hours Podcast: Paul Christiano on AI alignment solutions", "u": "https://80000hours.org/podcast/episodes/paul-christiano-ai-alignment-solutions/", "c": "low", "v": "page_checked", "k": "primary", "j": "Treats a serious alignment problem as roughly 30% likely while expecting gradual takeoff; moderate-to-significant concern."}, {"n": "Paul Christiano", "y": 2019, "d": "2019-08-13", "s": 40, "q": "Like maybe I think AI alignment per se is like 10% doominess.", "t": "Conversation with Paul Christiano (AI Impacts)", "u": "https://aiimpacts.org/conversation-with-paul-christiano/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Gives rough ~10% doom from alignment failure, said to be a made-up number; also argues for working on it as large, neglected, tractable. Moderate concern."}, {"n": "Paul Christiano", "y": 2021, "d": "2021-12-02", "s": 45, "q": "a failure to align AI maybe makes the future, in my guess 10% or 20% worse, or something like that, in expectation.", "t": "AXRP Episode 12 - AI Existential Risk with Paul Christiano", "u": "https://www.alignmentforum.org/posts/krsjmpDB4kgDq6pdu/axrp-episode-12-ai-existential-risk-with-paul-christiano", "c": "medium", "v": "page_checked", "k": "primary", "j": "Expected-value loss of 10-20% from misalignment plus other risks discussed; moderate-significant concern, little change from 2019."}, {"n": "Paul Christiano", "y": 2023, "d": "2023-04-27", "s": 65, "q": "Probability of an AI takeover: 22%", "t": "My views on \"doom\" (Paul Christiano)", "u": "https://www.lesswrong.com/posts/xWMqsvHapP3nwdSW8/my-views-on-doom", "c": "medium", "v": "page_checked", "k": "primary", "j": "22% takeover probability and substantial chance of catastrophe soon after human-level AI; high concern that catastrophic outcomes are credible."}, {"n": "Paul Christiano", "y": 2026, "d": "2026-11-16", "s": 85, "q": "I would say we are looking more like a 10% risk than a 1% risk over the next year", "t": "OpenAI board member puts the risk of an AI takeover next year at about 10% (The Next Web, quoting Dwarkesh Podcast and Hinton Lectures)", "u": "https://thenextweb.com/news/paul-christiano-ai-takeover-hinton-lectures-openai-board", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Says 'high risk' of AI takeover within three years (Hinton Lectures, 2026-11-09) and ~10% takeover risk in the next year; 'coin flip' if AI built as fast as possible. Catastrophic outcomes credible and near-term; higher urgency than 2023."}, {"n": "Ray Kurzweil", "y": 2016, "d": "2016-09-22", "s": 35, "q": "The most important issue is how do we reap the promise while controlling the peril.", "t": "Ray Kurzweil: We Can Control AI Before It Controls Us (Singularity Hub)", "u": "https://singularityhub.com/2016/09/22/ray-kurzweil-we-can-control-ai-before-it-controls-us/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Acknowledges AI/tech as double-edged sword needing planning (cites Asilomar model) but cautiously optimistic; moderate-low concern, risks manageable."}, {"n": "Ray Kurzweil", "y": 2017, "d": "2017-11-03", "s": 40, "q": "Intelligence is inherently uncontrollable.", "t": "Council on Foreign Relations talk (Nov 3, 2017) / Wired interview with Nicholas Thompson", "u": "https://www.cfr.org/event/future-artificial-intelligence-and-its-impact-society", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Calls himself an optimist but says he worries about existential risks; technology double-edged; strategy is embedding good values in society. Significant risks acknowledged, still manageable."}, {"n": "Ray Kurzweil", "y": 2023, "d": "2023-05-05", "s": 40, "q": "more nuance is needed if we wish to unlock AI's profound advantages to health and productivity while avoiding the real perils.", "t": "A Note From Ray Kurzweil on the Recent Call to Pause Work on AI More Powerful Than GPT-4 (Singularity Hub)", "u": "https://singularityhub.com/2023/05/05/a-note-from-ray-kurzweil-on-the-recent-call-to-pause-work-on-ai-more-powerful-than-gpt-4/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Says safety is a critical issue and perils are real, but rejects the pause as impractical; significant risks needing tailored mitigation. Consistent with prior years."}, {"n": "Ray Kurzweil", "y": 2024, "d": "2024-06-29", "s": 35, "q": "We do have to be aware of the potential here and monitor what AI is doing. But just being against it is not sensible: the advantages are so profound.", "t": "AI scientist Ray Kurzweil: 'We are going to expand intelligence a millionfold by 2045' (Guardian, via Yahoo)", "u": "https://uk.finance.yahoo.com/news/ai-scientist-ray-kurzweil-going-150002858.html", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Acknowledges need for monitoring and dual-use dangers but strongly pro-AI; moderate-low concern."}, {"n": "Ray Kurzweil", "y": 2025, "d": "2025-01-22", "s": 45, "q": "Mamy moralny obowiązek realizacji obietnicy, jaką niesie AI, ale również kontrolowania jej potencjalnych zagrożeń. (Translation: We have a moral obligation to fulfill AI's promise but also to control its potential dangers.)", "t": "Jestem pewny, do 2045 r. staniemy się gatunkiem hybrydowym - mówi Ray Kurzweil (Spider's Web interview)", "u": "https://spidersweb.pl/plus/2025/01/osobliwosc-wywiad-kurzweil", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Says AI dangers are real and must be taken seriously; names misalignment and misuse by bad actors. Still pro-development, so moderate concern."}, {"n": "Sam Altman", "y": 2023, "d": "2023-05-16", "s": 70, "q": "If this technology goes wrong, it can go quite wrong.", "t": "Father of ChatGPT: AI could \"go quite wrong\" (CBS News)", "u": "https://www.cbsnews.com/news/sam-altman-senate-chatgpt-ai-could-go-quite-wrong", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Senate testimony: warns of 'significant harm to the world', calls for regulation and a new agency. High concern, catastrophic outcomes credible but not explicitly existential in this quote."}, {"n": "Sam Altman", "y": 2024, "d": "2024-02-13", "s": 60, "q": "very subtle societal misalignments", "t": "Sam Altman on AI 'subtle societal misalignments' (Fortune)", "u": "https://fortune.com/2024/02/13/sam-altman-openai-ai-subtle-societal-misalignments-killer-robots/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "At World Governments Summit, Altman says through no ill intention 'things just go horribly wrong' and calls for international regulation; emphasis shifts to subtle societal harms rather than killer robots. Change of emphasis, not of opinion."}, {"n": "Sam Altman", "y": 2025, "d": "2025-07-25", "s": 55, "q": "I worry more about people using AI to do bad things than the AI deciding to do bad things on its own", "t": "What keeps OpenAI CEO Sam Altman up at night (Business Today)", "u": "https://www.businesstoday.in/technology/news/story/what-keeps-openai-ceo-sam-altman-up-at-night-ai-misuse-not-terminators-486253-2025-07-25", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Moderate-to-significant concern focused on misuse; also 'guardrails as we go'. Emphasis on misuse over rogue AI."}, {"n": "Sam Altman", "y": 2026, "d": "2026-09-13", "s": 75, "q": "We need to act such that we are not taking any of those numbers of risk, and I believe we can.", "t": "OpenAI's Altman won't do IPO this year, calls AI extinction risk 'unacceptable' (Reuters via Khaleej Times)", "u": "https://www.khaleejtimes.com/business/openais-altman-wont-do-ipo-this-year-calls-ai-extinction-risk-unacceptable", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Responding to a ~10% chance-of-killing-everyone figure, says such risk must not be taken; Fortune (2026-09-12) reports he said no gamble with humanity is OK and he'd pause AI if needed, and delays IPO over safety. High concern, catastrophic outcomes credible."}, {"n": "Stuart Russell", "y": 2016, "d": "2016-11-02", "s": 65, "q": "Our experience with Chernobyl suggests it may be unwise to claim that a powerful technology entails no risks.", "t": "Yes, We Are Worried About the Existential Risk of Artificial Intelligence (MIT Technology Review, Dafoe & Russell)", "u": "https://www.technologyreview.com/s/602776/yes-we-are-worried-about-the-existential-risk-of-artificial-intelligence/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Co-authored op-ed explicitly defending concern about existential risk from AI; framed as risk needing serious attention rather than certain doom."}, {"n": "Stuart Russell", "y": 2019, "d": "2019-10-06", "s": 75, "q": "So I think we're going to probably have to have some more catastrophes.", "t": "An interview with Dr. Stuart Russell, author of Human Compatible (TechCrunch)", "u": "https://techcrunch.com/2019/10/06/an-interview-with-dr-stuart-russell-author-of-human-compatible-artificial-intelligence-and-the-problem-of-control", "c": "medium", "v": "page_checked", "k": "primary", "j": "Interview around Human Compatible release; snippets show he argues superhuman AI could be the 'last event in human history' absent rethinking AI; score based on that framing plus quote on needing catastrophes to spur action."}, {"n": "Stuart Russell", "y": 2020, "d": "2020-06", "s": 70, "q": "if no one's allowed to talk about the problems, then no one is going to fix them.", "t": "#80 - Stuart Russell on the flaws that make today's AI architecture unsafe (80,000 Hours podcast)", "u": "https://80000hours.org/podcast/episodes/stuart-russell-human-compatible-ai/", "c": "low", "v": "page_checked", "k": "primary", "j": "Podcast argues current ML architecture is fundamentally flawed and defends open discussion of AI risk; also FLI podcast with Pinker on existential risk, June 2020. Emphasis consistent with 2019."}, {"n": "Stuart Russell", "y": 2023, "d": "2023-07-25", "s": 80, "q": "The problem of control: how do we maintain power, forever, over entities that will eventually become more powerful than us?", "t": "AI Regulation - Stuart Russell's Opening Statement at U.S. Senate Hearing (CHAI repost; Senate Judiciary hearing 'Oversight of A.I.: Principles for Regulation')", "u": "https://humancompatible.ai/blog/2023/09/11/ai-regulation-stuart-russells-opening-statement-at-u-s-senate-hearing/", "c": "high", "v": "page_checked", "k": "primary", "j": "Sworn Senate testimony framing loss of control over more powerful AI as the central problem and calling for kill switches and regulation; high concern, catastrophic loss-of-control credible."}, {"n": "Stuart Russell", "y": 2024, "d": "2024-04-09", "s": 80, "q": "We might not even know what's going on until it's too late.", "t": "How to keep AI from killing us all (Berkeley News)", "u": "https://news.berkeley.edu/2024/04/09/how-to-keep-ai-from-killing-us-all/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Interview on keeping AI from killing us all; argues AGI should not be turned on until shown safe. Consistent high concern, same level as 2023."}, {"n": "Stuart Russell", "y": 2025, "d": "2025-12-04", "s": 85, "q": "They are playing Russian roulette with every human being on Earth.", "t": "Stuart Russell on The Diary of a CEO (podcast transcript, Singju Post)", "u": "https://singjupost.com/stuart-russell-on-the-diary-of-a-ceo-podcast-transcript/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "States that nearly all leading AI CEOs see significant extinction risk and describes the race as Russian roulette with humanity; urgent intervention implied."}, {"n": "Stuart Russell", "y": 2026, "d": "2026-02-18", "s": 85, "q": "play Russian roulette with every human being on earth", "t": "Big Tech execs playing 'Russian roulette' in the AI arms race could risk human extinction (Fortune, from AFP interview)", "u": "https://fortune.com/2026/02/18/big-tech-russian-roulette-ai-race-humanity-extinction/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Calls it a 'total dereliction of duty' for governments to let firms play Russian roulette with humanity; urges government intervention. Extinction framing via paraphrase."}, {"n": "Yann LeCun", "y": 2016, "d": "2016-07-31", "s": 10, "q": "There are absolutely no reason that intelligent machines will even want to dominate the world and/or threaten humanity.", "t": "Phew! Facebook's AI chief says intelligent machines are not a threat to humanity (City AM)", "u": "https://www.cityam.com/?p=294790", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "States he does not think AI will become an existential threat; concedes not impossible but 'we would have to be very stupid to let that happen'. Low concern."}, {"n": "Yann LeCun", "y": 2017, "d": "2017-10-29", "s": 10, "q": "in terms of general intelligence we're not even close to a rat.", "t": "Facebook's AI head wants us to stop worrying about Terminators (AV Club)", "u": "https://avclub.com/facebooks-ai-head-wants-us-to-stop-worrying-about-termi-1819956945", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Dismisses near/medium-term danger while acknowledging 'real dangers' exist; low concern, long time horizon."}, {"n": "Yann LeCun", "y": 2019, "d": "2019-10-04", "s": 10, "q": "Existential threats to humanity have to be explicitly designed as such.", "t": "Debate on Instrumental Convergence between LeCun, Russell, Bengio, Zador, and More (LessWrong)", "u": "https://www.lesswrong.com/posts/WxW6Gc6f2z3mzmqKs/debate-on-instrumental-convergence-between-lecun-russell", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Argues takeover risk is overestimated; no emergent drive to dominate. Consistent dismissal."}, {"n": "Yann LeCun", "y": 2023, "d": "2023-06-15", "s": 5, "q": "Will A.I. take over the world? No, this is a projection of human nature on machines.", "t": "Yann LeCun AI godfather destroy humanity threat (Fortune Europe)", "u": "https://fortune.com/europe/2023/06/15/yann-lecun-ai-godfather-destroy-humanity-threat/", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Explicitly calls existential-risk claims 'preposterously ridiculous'; strongest dismissal, same position as earlier years but now more forceful in response to the public debate."}, {"n": "Yann LeCun", "y": 2024, "d": "2024-02-13", "s": 5, "q": "The smartest among us do not want to dominate the others.", "t": "Yann LeCun Meta AI interview (TIME)", "u": "https://time.com/6694432/yann-lecun-meta-ai-interview", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Rejects takeover scenario as 'preposterous'; no change from 2023."}, {"n": "Yann LeCun", "y": 2026, "d": "2026-10-01", "s": 5, "q": "saying, 'AI can kill us all' is incredibly destructive for everybody, including for the public who's scared shitless", "t": "AI godfather Yann LeCun has zero concerns about human extinction, says Anthropic CEO Dario Amodei is deluded (Fortune)", "u": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/", "c": "high", "v": "page_checked", "k": "secondary_quoting", "j": "Fortune reports he is not worried 'at all' about extinction and that doom warnings harm the public; unchanged stance."}, {"n": "Yoshua Bengio", "y": 2016, "d": "2016-01-29", "s": 25, "q": "The thing I'm more worried about, in a foreseeable future, is not computers taking over the world.", "t": "Will Machines Eliminate Us? (MIT Technology Review)", "u": "https://www.technologyreview.com/2016/01/29/162084/will-machines-eliminate-us/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Dismisses takeover scenarios as near-term concern but flags misuse (military, manipulative advertising)."}, {"n": "Yoshua Bengio", "y": 2017, "d": "2017-01-19", "s": 30, "q": "I consider that one of the greatest dangers is that people either deal with AI in an irresponsible way or maliciously.", "t": "Yoshua Bengio interview (Future of Life Institute)", "u": "https://futureoflife.org/2017/01/18/yoshua-bengio-interview/", "c": "medium", "v": "page_checked", "k": "primary", "j": "Concern focused on misuse/irresponsibility, not existential threat; supports beneficial-AI efforts."}, {"n": "Yoshua Bengio", "y": 2018, "d": "2018-11-17", "s": 30, "q": "Even in a democracy, it's dangerous to have too much power concentrated in a few hands.", "t": "One of the fathers of AI is worried about its future (MIT Technology Review)", "u": "https://www.technologyreview.com/s/612434/one-of-the-fathers-of-ai-is-worried-about-its-future/amp/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Concern about power concentration and military AI (killer robots), not extinction-level."}, {"n": "Yoshua Bengio", "y": 2019, "d": "2019-04-04", "s": 40, "q": "The dangers of abuse, especially by authoritarian governments, are very real.", "t": "Turing-winning AI researcher warns against secretive research and fake 'self-regulation' (TechCrunch)", "u": "https://techcrunch.com/2019/04/04/turing-winning-ai-researcher-warns-against-secretive-research-and-fake-self-regulation/amp/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Stronger, explicit warnings about abuse and need for regulation; still societal misuse rather than existential."}, {"n": "Yoshua Bengio", "y": 2023, "d": "2023-10-17", "s": 85, "q": "it's unreasonable to discard the existential risks or, as I prefer to call them, catastrophic risks.", "t": "AI godfather Yoshua Bengio: We need a humanity defense organization (Bulletin of the Atomic Scientists)", "u": "https://thebulletin.org/2023/10/ai-godfather-yoshua-bengio-we-need-a-humanity-defense-organization/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Explicit existential/catastrophic risk concern, calls for humanity defense organization; real shift from earlier misuse focus."}, {"n": "Yoshua Bengio", "y": 2024, "d": "2024-09-05", "s": 80, "q": "large-scale social harms, malicious uses, and an irreversible loss of human control over autonomous AI systems", "t": "TIME100 AI 2024: Yoshua Bengio (TIME)", "u": "https://time.com/7012890/yoshua-bengio-2/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Profile describes his deep concern about catastrophic harms incl. irreversible loss of control; consistent with 2023 level."}, {"n": "Yoshua Bengio", "y": 2025, "d": "2025-06-03", "s": 85, "q": "deeply concerned by the behaviors that unrestrained agentic AI systems are already beginning to exhibit", "t": "Yoshua Bengio launches LawZero / warns on dangerous AI behaviors (Fortune)", "u": "https://fortune.com/2025/06/03/yoshua-bengio-ai-models-dangerous-behaviors-deception-cheating-lying/", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Launched LawZero over deception/self-preservation concerns; other 2025 coverage reports extinction-within-decade warnings (not page-checked)."}, {"n": "Yoshua Bengio", "y": 2026, "d": "2026-01-19", "s": 75, "q": "Not now, but it could become. Intelligence gives power, and power can be weaponised.", "t": "Davos 2026: Godfather of AI Yoshua Bengio warns that AI 'could become' a weapon of mass destruction (Business Today)", "u": "https://www.businesstoday.in/technology/news/story/davos-2026-godfather-of-ai-yoshua-bengio-warns-that-ai-could-become-a-weapon-of-mass-destruction-511577-2026-01-19", "c": "medium", "v": "page_checked", "k": "secondary_quoting", "j": "Still high concern (WMD framing, loss of control warnings), though Jan 2026 Fortune reports he is more optimistic about technical fixes: change of emphasis, not of concern."}];
+const W=1920,H=1080,HZ=860,SY=6.3;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TS=RM?0.2:1;
+const clamp=(v,a=0,b=1)=>v<a?a:v>b?b:v, lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>{t=clamp(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const eout=t=>{t=clamp(t);return 1-Math.pow(1-t,3)};
+const sstep=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)};
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){let t=seed>>>0||1;return()=>{t^=t<<13;t>>>=0;t^=t>>>17;t^=t<<5;t>>>=0;return t/4294967296}}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fdate(d){const m=/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(d||'');if(!m)return d||'';return (m[3]?(+m[3])+' ':'')+(m[2]?MON[+m[2]-1]+' ':'')+m[1]}
+
+/* ---------- colour: heat of concern ---------- */
+const HEAT=[[0,[140,182,255]],[30,[200,216,255]],[50,[255,224,160]],[72,[255,170,70]],[100,[255,86,52]]];
+function heat(s){for(let i=1;i<HEAT.length;i++){if(s<=HEAT[i][0]){const[a,ca]=HEAT[i-1],[b,cb]=HEAT[i];const t=(s-a)/(b-a);return ca.map((v,k)=>Math.round(lerp(v,cb[k],t)))}}return HEAT[HEAT.length-1][1]}
+const rgba=(c,a)=>`rgba(${c[0]},${c[1]},${c[2]},${a})`;
+const hcss=s=>rgba(heat(s),1);
+
+/* ---------- data ---------- */
+function yf(r){const m=/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(r.d)||[0,r.y];const y=+m[1];if(!m[2])return y+0.42+(hash(r.n)%160)/1000;const mo=+m[2]-1;const da=m[3]?(+m[3]-1)/30.5:0.5;return y+(mo+da)/12}
+DATA.forEach((r,i)=>{r.x=yf(r);r.i=i;r.ph=(hash(r.n+r.d)%628)/100;r.weak=(r.c==='low'||r.v==='snippet_only')});
+const PEOPLE=[...new Set(DATA.map(r=>r.n))];
+const BY={};DATA.forEach(r=>(BY[r.n]=BY[r.n]||[]).push(r));for(const n in BY)BY[n].sort((a,b)=>a.x-b.x);
+const EARLY={},LATE={},LATEST={},EREP={},LREP={};
+for(const n of PEOPLE){const e=BY[n].filter(r=>r.y<=2019),l=BY[n].filter(r=>r.y>=2023);
+  if(e.length){EARLY[n]=e.reduce((a,r)=>a+r.s,0)/e.length;EREP[n]=e[e.length-1]}
+  if(l.length){LATE[n]=l.reduce((a,r)=>a+r.s,0)/l.length;LREP[n]=l[0]}
+  LATEST[n]=BY[n][BY[n].length-1]}
+const SUR=n=>n.split(' ').slice(-1)[0];
+const median=a=>{const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2};
+const sd=a=>{const m=a.reduce((x,y)=>x+y,0)/a.length;return Math.sqrt(a.reduce((x,y)=>x+(y-m)*(y-m),0)/a.length)};
+/* facts the slides state, checked against the data at boot */
+(function facts(){const yr=y=>DATA.filter(r=>r.y===y).map(r=>r.s);const ppl=y=>new Set(DATA.filter(r=>r.y===y).map(r=>r.n)).size;
+  const mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
+  const chk=[['total statements',DATA.length,117],['people',PEOPLE.length,20],['2020 people',ppl(2020),2],['2021 people',ppl(2021),4],['2022 people',ppl(2022),5],['2023 people',ppl(2023),19],
+    ['mean 2016',Math.round(mean(yr(2016))),37],['mean 2026',Math.round(mean(yr(2026))),57],
+    ['median 2016-19',median(DATA.filter(r=>r.y<=2019).map(r=>r.s)),40],['median 2023-26',median(DATA.filter(r=>r.y>=2023).map(r=>r.s)),70],
+    ['sd 2016',Math.round(sd(yr(2016))),21],['sd 2026',Math.round(sd(yr(2026))),29],
+    ['lab leaders',Math.round(mean(['Sam Altman','Dario Amodei','Demis Hassabis','Mustafa Suleyman','Elon Musk','Ilya Sutskever'].map(n=>LATEST[n].s))),68],
+    ...[['Yoshua Bengio',50],['Geoffrey Hinton',49],['Demis Hassabis',33],['Paul Christiano',32],['Dario Amodei',30],['Yann LeCun',-5],['Andrew Ng',-5],['Joscha Bach',-8]].map(([n,d])=>[n+' change',Math.round(LATE[n])-Math.round(EARLY[n]),d]),['Bach early',Math.round(EARLY['Joscha Bach']),33],['Ng early',Math.round(EARLY['Andrew Ng']),13],['Ng late',Math.round(LATE['Andrew Ng']),8],
+    ['low latest',PEOPLE.filter(n=>LATEST[n].s<=20).length,4]];
+  const bad=chk.filter(c=>c[1]!==c[2]);window.__facts={ok:!bad.length,bad};
+  if(bad.length)console.warn('Facts on the slides disagree with the data:',bad)})();
+
+/* ---------- stage ---------- */
+const app=document.getElementById('app'),stage=document.getElementById('stage'),cv=document.getElementById('cv'),layers=document.getElementById('layers');
+const g=cv.getContext('2d');
+const bufA=document.createElement('canvas'),bufB=document.createElement('canvas');
+const ga=bufA.getContext('2d'),gb=bufB.getContext('2d');
+let SC=1,PW=2,PH=2;
+function resize(){const r=app.getBoundingClientRect();const s=Math.min(r.width/W,r.height/H);SC=s;
+  const w=Math.max(2,Math.floor(W*s)),h=Math.max(2,Math.floor(H*s));stage.style.width=w+'px';stage.style.height=h+'px';layers.style.transform=`scale(${w/W})`;
+  const dpr=Math.min(window.devicePixelRatio||1,2);let pw=w*dpr,ph=h*dpr;const cap=Math.min(1,Math.sqrt(2560*1440/(pw*ph)));PW=Math.round(pw*cap);PH=Math.round(ph*cap);
+  for(const c of[cv,bufA,bufB]){c.width=PW;c.height=PH}cv.style.width=w+'px';cv.style.height=h+'px'}
+const vt=c=>c.setTransform(c.canvas.width/W,0,0,c.canvas.height/H,0,0);
+
+/* ---------- light sprites, stars, grain ---------- */
+const SPR=new Map();
+function sprite(s){const k=Math.round(clamp(s,0,100)/5);if(SPR.has(k))return SPR.get(k);const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const col=heat(k*5);
+  const gr=x.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,rgba(col,1));gr.addColorStop(.1,rgba(col,.62));gr.addColorStop(.3,rgba(col,.2));gr.addColorStop(.6,rgba(col,.05));gr.addColorStop(1,rgba(col,0));
+  x.fillStyle=gr;x.fillRect(0,0,128,128);SPR.set(k,c);return c}
+const STARS=(()=>{const r=rng(7);return Array.from({length:460},()=>({x:r(),y:Math.pow(r(),1.4)*0.8,s:r()*1.4+0.4,a:r()*0.55+0.12,p:r()*6.28}))})();
+const GRAIN=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const d=x.createImageData(256,256);const r=rng(11);
+  for(let i=0;i<d.data.length;i+=4){const v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}x.putImageData(d,0,0);return c})();
+let grainPat=null;
+function finish(c,t,amt=1){ // vignette + grain, in device pixels
+  c.save();c.setTransform(1,0,0,1,0,0);const w=c.canvas.width,h=c.canvas.height;
+  const vg=c.createRadialGradient(w/2,h*0.48,Math.min(w,h)*0.35,w/2,h/2,Math.max(w,h)*0.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,`rgba(0,0,0,${0.55*amt})`);c.fillStyle=vg;c.fillRect(0,0,w,h);
+  if(!RM){grainPat=grainPat||c.createPattern(GRAIN,'repeat');c.globalAlpha=0.045*amt;c.globalCompositeOperation='overlay';const ox=(t*997)%256,oy=(t*613)%256;c.translate(-ox,-oy);c.fillStyle=grainPat;c.fillRect(0,0,w+256,h+256)}
+  c.restore()}
+
+/* ---------- the world: a night landscape of statements ---------- */
+const MARK={turing:{x:2019.238,label:'27 MAR 2019 · TURING AWARD',col:[255,214,120]},gpt:{x:2022.913,label:'30 NOV 2022 · CHATGPT',col:[200,225,255]},
+  pause:{x:2023.224,label:'22 MAR · PAUSE LETTER',col:[255,214,120]},google:{x:2023.333,label:'1 MAY · HINTON LEAVES GOOGLE',col:[255,214,120]},cais:{x:2023.412,label:'30 MAY · EXTINCTION STATEMENT',col:[255,214,120]}};
+const VDEF={cx:2021.45,ppy:152,dim:0,until:2027.6,axis:1,scale:.45,trail:.22,dark:0,mv:0,col:0,you:0,ghost:0,knot:0,rise:1,hl:{},lab:{},mk:{},ly:null};
+const MAPS=['hl','lab','mk'];
+function lerpView(a,b,t){const o={};for(const k in VDEF){if(k==='ly'){o.ly=t>.5?(b.ly||null):(a.ly||null);continue}if(MAPS.includes(k)){const m={},A=a[k]||{},B=b[k]||{};for(const n of new Set([...Object.keys(A),...Object.keys(B)]))m[n]=lerp(A[n]||0,B[n]||0,t);o[k]=m}else o[k]=lerp(a[k]??VDEF[k],b[k]??VDEF[k],t)}return o}
+const COLX=1060,GHX=560,YOUX=1290;
+let youS=50;try{const raw=localStorage.getItem('twentylights-you');const v=raw==null?NaN:+raw;if(v>=0&&v<=100)youS=v}catch(e){}
+let HITS=[];const prevA=new Float32Array(DATA.length);
+const sx=(v,x)=>960+(x-v.cx)*v.ppy, sy=s=>HZ-s*SY;
+function mixc(a,b,t){return a.map((v,i)=>Math.round(lerp(v,b[i],t)))}
+function drawSky(c,v,t){const d=v.dark;
+  const sk=c.createLinearGradient(0,0,0,HZ);sk.addColorStop(0,'#03050a');sk.addColorStop(.62,rgba(mixc([8,15,32],[4,6,11],d),1));sk.addColorStop(1,rgba(mixc([20,34,62],[7,10,17],d),1));c.fillStyle=sk;c.fillRect(0,0,W,HZ);
+  const off=v.cx*26;for(const s of STARS){const x=((s.x*2400-off)%2400+2400)%2400-240;const tw=RM?1:.72+.28*Math.sin(t*.7+s.p);c.fillStyle=`rgba(215,226,255,${s.a*tw*(1-d*.55)})`;c.fillRect(x,s.y*HZ,s.s,s.s)}
+  const hg=c.createLinearGradient(0,HZ-150,0,HZ);hg.addColorStop(0,'rgba(70,100,160,0)');hg.addColorStop(1,`rgba(95,135,205,${.17*(1-d*.75)})`);c.fillStyle=hg;c.fillRect(0,HZ-150,W,150);
+  const gd=c.createLinearGradient(0,HZ,0,H);gd.addColorStop(0,'#0a111e');gd.addColorStop(.12,'#05080e');gd.addColorStop(1,'#020305');c.fillStyle=gd;c.fillRect(0,HZ,W,H-HZ);
+  c.fillStyle=`rgba(160,190,240,${.28*(1-d*.5)})`;c.fillRect(0,HZ,W,1.2)}
+function relax(items,minGap,top,bot){items.sort((a,b)=>a.y-b.y);for(let it=0;it<60;it++){let moved=false;for(let i=1;i<items.length;i++){const d=items[i].y-items[i-1].y;if(d<minGap){const p=(minGap-d)/2;items[i].y+=p;items[i-1].y-=p;moved=true}}
+  for(const o of items){o.y=clamp(o.y,top,bot)}if(!moved)break}return items}
+function drawWorld(c,v,t,o={}){
+  drawSky(c,v,t);
+  c.save();
+  // year ticks
+  if(v.axis>.01){c.font='500 19px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';
+    for(let y=2016;y<=2026;y++){const x0=sx(v,y),xm=sx(v,y+.5);if(xm<-120||xm>W+120)continue;c.fillStyle=`rgba(150,172,215,${.16*v.axis})`;c.fillRect(x0,HZ,1,16);c.fillStyle=`rgba(175,190,225,${.62*v.axis})`;c.fillText(String(y),xm,HZ+46)}}
+  // score guides
+  if(v.scale>.01){c.font='500 17px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='right';for(const s of[0,25,50,75,100]){const y=sy(s);c.fillStyle=`rgba(170,185,220,${.06*v.scale})`;for(let x=80;x<W;x+=14)c.fillRect(x,y,6,1);c.fillStyle=`rgba(175,190,225,${.55*v.scale})`;c.fillText(String(s),66,y+6)}}
+  // markers
+  c.textAlign='center';c.font='500 17px "IBM Plex Mono", ui-monospace, monospace';
+  for(const k in v.mk){const a=v.mk[k];if(a<.01)continue;const m=MARK[k];const x=sx(v,m.x);if(x<-200||x>W+200)continue;
+    const lg=c.createLinearGradient(0,250,0,HZ);lg.addColorStop(0,rgba(m.col,0));lg.addColorStop(1,rgba(m.col,.55*a));c.fillStyle=lg;c.fillRect(x-.75,250,1.5,HZ-250);
+    c.fillStyle=rgba(m.col,.9*a);c.beginPath();c.arc(x,HZ,4,0,7);c.fill();if(a>.5){const lw2=c.measureText(m.label).width;const right=x+12+lw2<W-30;c.textAlign=right?'left':'right';c.fillText(m.label,right?x+12:x-12,HZ-16);c.textAlign='center'}}
+  // positions
+  const pts=[],byP={};
+  for(const r of DATA){let x=sx(v,r.x),y=sy(r.s),a=clamp((v.until-r.x)/.05);
+    if(r.n==='Geoffrey Hinton'&&r.y===2023)y=sy(lerp(30,r.s,v.rise));
+    if(v.mv>0){let tx=x,ty=y,ta=0;if(EARLY[r.n]!=null&&LATE[r.n]!=null){if(r.y<=2019){tx=sx(v,2017.5);ty=sy(EARLY[r.n]);ta=r===EREP[r.n]?1:0}else if(r.y>=2023){tx=sx(v,2024.5);ty=sy(LATE[r.n]);ta=r===LREP[r.n]?1:0}}
+      const k=ease(v.mv);x=lerp(x,tx,k);y=lerp(y,ty,k);a*=lerp(1,ta,sstep(0,.8,v.mv))}
+    if(v.col>0){const L=LATEST[r.n];const k=ease(v.col);x=lerp(x,COLX,k);y=lerp(y,sy(L.s),k);a*=lerp(1,L===r?1:0,sstep(0,.7,v.col))}
+    const h=v.hl[r.n]||0;a*=1-v.dim*(1-h);
+    if(o.noLights)a=0;
+    if(a<.004||x<-90||x>W+90)continue;
+    const p={r,x,y,a,h};pts.push(p);(byP[r.n]=byP[r.n]||[]).push(p)}
+  // trails
+  const tr=v.trail*(1-v.mv)*(1-v.col);
+  if(tr>.01){c.lineCap='round';for(const n in byP){const L=byP[n];const h=v.hl[n]||0;for(let i=1;i<L.length;i++){const A=L[i-1],B=L[i];const al=Math.min(A.a,B.a)*tr*(.35+.65*h);if(al<.01)continue;
+    const gr=c.createLinearGradient(A.x,A.y,B.x,B.y);gr.addColorStop(0,rgba(heat(A.r.s),al));gr.addColorStop(1,rgba(heat(B.r.s),al));c.strokeStyle=gr;c.lineWidth=1+1.6*h;c.beginPath();c.moveTo(A.x,A.y);c.lineTo(B.x,B.y);c.stroke()}}}
+  // knot: the three Turing laureates tied at 2019
+  if(v.knot>.01){const kx=sx(v,2019.238),ky=sy(27);const trio=['Geoffrey Hinton','Yoshua Bengio','Yann LeCun'];
+    c.strokeStyle=`rgba(255,214,120,${.55*v.knot})`;c.lineWidth=1.6;for(const n of trio){const L=(byP[n]||[]).filter(p=>p.r.y<=2019);if(!L.length)continue;const p=L[L.length-1];c.beginPath();c.moveTo(p.x,p.y);c.quadraticCurveTo((p.x+kx)/2,Math.max(p.y,ky)+30,kx,ky);c.stroke();
+      const N=(byP[n]||[]).filter(p=>p.r.y>=2023);if(N.length){const q=N[0];c.beginPath();c.moveTo(kx,ky);c.bezierCurveTo(kx+(q.x-kx)*.5,ky,kx+(q.x-kx)*.5,q.y,q.x,q.y);c.stroke()}}
+    c.drawImage(sprite(60),kx-40*v.knot,ky-40*v.knot,80*v.knot,80*v.knot);c.fillStyle=`rgba(255,230,170,${v.knot})`;c.beginPath();c.arc(kx,ky,5,0,7);c.fill()}
+  // moved arcs
+  if(v.mv>.3){const k=sstep(.3,1,v.mv);const anyH=Object.values(v.hl).some(x=>x>.05);
+    for(const n of PEOPLE){if(EARLY[n]==null||LATE[n]==null)continue;const x1=sx(v,2017.5),y1=sy(EARLY[n]),x2=sx(v,2024.5),y2=sy(LATE[n]);const h=v.hl[n]||0;const al=k*(anyH?(.12+.88*h):.6);
+      const gr=c.createLinearGradient(x1,0,x2,0);gr.addColorStop(0,rgba(heat(EARLY[n]),al));gr.addColorStop(1,rgba(heat(LATE[n]),al));c.strokeStyle=gr;c.lineWidth=1.4+2*h;c.beginPath();c.moveTo(x1,y1);c.bezierCurveTo(x1+(x2-x1)*.45,y1,x1+(x2-x1)*.55,y2,x2,y2);c.stroke()}
+    c.font='500 20px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle=`rgba(175,190,225,${.7*k})`;c.fillText('2016–2019 average',sx(v,2017.5),HZ+46);c.fillText('2023–2026 average',sx(v,2024.5),HZ+46)}
+  // ghost column (early averages) for the 'now' scene
+  if(v.ghost>.01){c.globalCompositeOperation='lighter';for(const n of PEOPLE){if(EARLY[n]==null)continue;const y=sy(EARLY[n]);c.globalAlpha=.75*v.ghost;const s=sprite(EARLY[n]);c.drawImage(s,GHX-30,y-30,60,60)}c.globalAlpha=1;c.globalCompositeOperation='source-over';
+    c.font='500 19px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle=`rgba(175,190,225,${.7*v.ghost})`;c.fillText('2016–2019',GHX,HZ+46);c.fillText('average',GHX,HZ+70);
+    const m1=sy(40),m2=sy(70);c.strokeStyle=`rgba(255,214,120,${.6*v.ghost})`;c.setLineDash([6,6]);c.lineWidth=1.4;c.beginPath();c.moveTo(GHX-70,m1);c.lineTo(GHX+70,m1);c.moveTo(COLX-70,m2);c.lineTo(COLX+70,m2);c.stroke();c.setLineDash([]);
+    c.fillStyle=`rgba(255,214,120,${.9*v.ghost})`;c.textAlign='left';c.fillText('median 40',GHX+80,m1+6);c.fillText('median 70',COLX+80,m2+6)}
+  if(v.col>.5){const k=sstep(.5,1,v.col);c.font='500 19px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle=`rgba(175,190,225,${.7*k})`;c.fillText('latest',COLX,HZ+46);c.fillText('2025–2026',COLX,HZ+70)}
+  // reflections + glows
+  c.globalCompositeOperation='lighter';
+  const refl=.2*(1-v.col);if(refl>.01)for(const p of pts){if(p.y>=HZ-2)continue;const s=sprite(p.r.s),sz=60*(1+.25*p.h);const ry=HZ+(HZ-p.y)*.16+8;c.globalAlpha=p.a*refl;c.drawImage(s,p.x-sz*.5,ry-sz*.18,sz,sz*.36)}
+  for(const p of pts){const s=sprite(p.r.s);const tw=RM?1:1+.07*Math.sin(t*1.6+p.r.ph);const sz=(p.r.weak?58:76)*(1+.3*p.h)*tw;c.globalAlpha=p.a*(p.r.weak?.7:1);c.drawImage(s,p.x-sz/2,p.y-sz/2,sz,sz)}
+  c.globalCompositeOperation='source-over';c.globalAlpha=1;
+  for(const p of pts){c.fillStyle=`rgba(255,250,240,${p.a})`;c.strokeStyle=`rgba(255,250,240,${p.a})`;if(p.r.weak){c.lineWidth=1.4;c.beginPath();c.arc(p.x,p.y,4,0,7);c.stroke()}else{c.beginPath();c.arc(p.x,p.y,3.1,0,7);c.fill()}}
+  // labels
+  c.font='500 19px "IBM Plex Mono", ui-monospace, monospace';
+  if(v.mv>.5){const k=sstep(.5,1,v.mv);const anyH=Object.values(v.hl).some(x=>x>.05);const it=PEOPLE.filter(n=>EARLY[n]!=null&&LATE[n]!=null).map(n=>({n,y:sy(LATE[n])+6,y0:sy(LATE[n])}));relax(it,27,240,HZ-10);c.textAlign='left';
+    for(const o2 of it){const h=v.hl[o2.n]||0;const al=k*(anyH?(.28+.72*h):.85);const d=Math.round(LATE[o2.n])-Math.round(EARLY[o2.n]);const x=sx(v,2024.5)+26;c.fillStyle=`rgba(232,237,247,${al})`;c.fillText(SUR(o2.n),x+10,o2.y);
+      c.fillStyle=rgba(heat(LATE[o2.n]),al);c.fillText((d>0?'+':d<0?'−':'±')+Math.abs(d),x+10+c.measureText(SUR(o2.n)+' ').width,o2.y);c.strokeStyle=`rgba(200,210,235,${al*.35})`;c.lineWidth=1;c.beginPath();c.moveTo(x-16,o2.y0);c.lineTo(x+4,o2.y-6);c.stroke()}}
+  else if(v.col>.5){const k=sstep(.5,1,v.col);const it=PEOPLE.map(n=>({n,y:sy(LATEST[n].s)+6,y0:sy(LATEST[n].s)}));relax(it,27,232,HZ-8);c.textAlign='right';
+    for(const o2 of it){const L=LATEST[o2.n];c.fillStyle=`rgba(232,237,247,${.88*k})`;c.fillText(o2.n,COLX-120,o2.y);c.fillStyle=rgba(heat(L.s),.95*k);c.fillText(String(L.s),COLX-56,o2.y);
+      c.strokeStyle=`rgba(200,210,235,${.25*k})`;c.lineWidth=1;c.beginPath();c.moveTo(COLX-48,o2.y-6);c.lineTo(COLX-14,o2.y0);c.stroke()}}
+  else{c.textAlign='left';for(const n in v.lab){const la=v.lab[n];if(la<.02||!byP[n])continue;const L=byP[n].filter(p=>p.a>.25);if(!L.length)continue;const want=v.ly&&v.ly[n];const p=(want&&L.find(q=>q.r.y===want))||L[L.length-1];
+    const lw=c.measureText(n+'  '+p.r.s).width;const flip=p.x+18+lw>W-40;const lx=flip?p.x-18-lw:p.x+18;c.textAlign='left';
+    c.fillStyle=`rgba(236,240,248,${la*p.a})`;c.fillText(n,lx,p.y-12);c.fillStyle=rgba(heat(p.r.s),la*p.a);c.fillText(String(p.r.s),lx+c.measureText(n+'  ').width,p.y-12)}}
+  // your light
+  if(v.you>.01){const y=sy(youS);c.strokeStyle=`rgba(255,214,120,${.45*v.you})`;c.setLineDash([4,8]);c.beginPath();c.moveTo(COLX+30,y);c.lineTo(YOUX-40,y);c.stroke();c.setLineDash([]);
+    c.globalCompositeOperation='lighter';const tw=RM?1:1+.12*Math.sin(t*2.4);c.globalAlpha=v.you;const sz=120*tw;c.drawImage(sprite(youS),YOUX-sz/2,y-sz/2,sz,sz);c.globalCompositeOperation='source-over';c.globalAlpha=1;
+    c.fillStyle=`rgba(255,250,240,${v.you})`;c.beginPath();c.arc(YOUX,y,6,0,7);c.fill();c.strokeStyle=`rgba(255,214,120,${.8*v.you})`;c.lineWidth=1.5;c.beginPath();c.arc(YOUX,y,22,0,7);c.stroke();
+    c.font='500 20px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='left';c.fillStyle=`rgba(255,226,170,${v.you})`;c.fillText('you · '+Math.round(youS),YOUX+34,y+7)}
+  c.restore();
+  if(o.live){HITS=pts.filter(p=>p.a>.35&&!o.noHit);for(const p of pts){if(o.sound&&prevA[p.r.i]<.5&&p.a>=.5&&p.h>-1)AU.queue(p.r.s);prevA[p.r.i]=p.a}}
+}
+
+/* ---------- other worlds ---------- */
+function drawOffice(c){c.fillStyle='#ffffff';c.fillRect(0,0,W,H)}
+function drawMemo(c,s,t,barA=1){drawOffice(c);
+  const x0=1120,y0=860,hh=440;c.save();c.font='22px Arial, Helvetica, sans-serif';c.textAlign='right';c.fillStyle='#7f7f7f';
+  for(const v of[0,25,50,75,100]){const y=y0-v/100*hh;c.fillStyle='#d9d9d9';c.fillRect(x0+30,y,690,1.5);c.fillStyle='#7f7f7f';c.fillText(String(v),x0+14,y+8)}
+  c.globalAlpha=barA;for(const[i,lab,val]of[[0,'2016',37],[1,'2026',57]]){const bx=x0+130+i*320,bw=170,bh=val/100*hh;c.fillStyle='#4472c4';c.fillRect(bx,y0-bh,bw,bh);c.fillStyle='#262626';c.textAlign='center';c.font='bold 30px Arial, Helvetica, sans-serif';c.fillText(String(val),bx+bw/2,y0-bh-16);c.font='26px Arial, Helvetica, sans-serif';c.fillStyle='#595959';c.fillText(lab,bx+bw/2,y0+38)}
+  c.restore()}
+const BARS=[{x:1250,w:170,h:37/100*440},{x:1570,w:170,h:57/100*440}];
+const SHATTER=DATA.map(r=>{const R=rng(hash(r.n+r.d)+3);const b=BARS[r.y<=2021?0:1];return{x:b.x+R()*b.w,y:860-R()*b.h,d:R()}});
+function drawShatter(c,p,t){const v=viewAt(1,null);const k=sstep(.05,.6,p);
+  drawWorld(c,v,t,{noLights:true});
+  c.globalAlpha=1-k;drawMemo(c,null,t,1-sstep(0,.25,p));c.globalAlpha=1;
+  c.globalCompositeOperation='lighter';
+  for(const r of DATA){const S=SHATTER[r.i];const q=eout(sstep(.08+S.d*.25,.62+S.d*.3,p));const tx=sx(v,r.x),ty=sy(r.s);const x=lerp(S.x,tx,q),y=lerp(S.y,ty,q)-Math.sin(q*Math.PI)*120*(1-S.d);
+    const sz=lerp(18,76,q);c.globalAlpha=sstep(0,.12,p);c.drawImage(sprite(lerp(40,r.s,q)),x-sz/2,y-sz/2,sz,sz)}
+  c.globalCompositeOperation='source-over';c.globalAlpha=1}
+
+function drawOdds(c,s,t){
+  const bg=c.createRadialGradient(1250,560,40,1250,560,1100);bg.addColorStop(0,'#1b1e26');bg.addColorStop(.5,'#0a0b10');bg.addColorStop(1,'#030305');c.fillStyle=bg;c.fillRect(0,0,W,H);
+  const p0=eout(s.p[0]),p1=s.p[1]>0?1:0,p2=eout(s.p[2]);const C={x:1250,y:540};
+  const spin=(RM?0:t*.04)+s.p[0]*Math.PI*2/6*3;
+  c.save();c.translate(C.x,C.y);
+  // ring dial
+  const R=300;const ga1=.25+.75*sstep(0,1,s.p[1]);
+  c.strokeStyle=`rgba(200,210,235,${.25*p0})`;c.lineWidth=1.5;c.beginPath();c.arc(0,0,R,0,7);c.stroke();
+  for(let i=0;i<100;i+=5){const a=-Math.PI/2+i/100*Math.PI*2;const l=i%25===0?16:7;c.strokeStyle=`rgba(200,210,235,${(i%25===0?.5:.22)*p0})`;c.beginPath();c.moveTo(Math.cos(a)*(R-l),Math.sin(a)*(R-l));c.lineTo(Math.cos(a)*R,Math.sin(a)*R);c.stroke()}
+  c.font='500 17px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle=`rgba(175,190,225,${.55*p0})`;for(const[i,l]of[[25,'25%'],[75,'75%']]){const a=-Math.PI/2+i/100*Math.PI*2;c.fillText(l,Math.cos(a)*(R-40),Math.sin(a)*(R-40)+6)}
+  // one chamber in six
+  const a0=-Math.PI/2,a1=a0+Math.PI*2/6;c.fillStyle=`rgba(255,214,120,${.22*p0})`;c.beginPath();c.moveTo(0,0);c.arc(0,0,R-2,a0,a1);c.closePath();c.fill();
+  c.fillStyle=`rgba(255,214,120,${.85*p0*(1-sstep(0,.3,s.p[1]))})`;c.textAlign='left';c.fillText('1 in 6 = 17%',Math.cos(a1)*(R+18)+6,Math.sin(a1)*(R+18)+6);
+  // cylinder
+  c.rotate(spin);const body=c.createRadialGradient(-60,-70,20,0,0,215);body.addColorStop(0,'#6b717d');body.addColorStop(.45,'#30343c');body.addColorStop(1,'#0e0f13');
+  c.fillStyle=body;c.beginPath();for(let i=0;i<6;i++){const a=i*Math.PI/3+Math.PI/6;c.arc(Math.cos(a)*205,Math.sin(a)*205,40,a+Math.PI*.62,a-Math.PI*.62,true)}c.closePath();c.beginPath();c.arc(0,0,212,0,7);c.fill();
+  for(let i=0;i<6;i++){const a=i*Math.PI/3+Math.PI/6;c.fillStyle='rgba(0,0,0,.45)';c.beginPath();c.ellipse(Math.cos(a)*210,Math.sin(a)*210,22,10,a,0,7);c.fill()}
+  for(let i=0;i<6;i++){const a=-Math.PI/2+i*Math.PI/3;const x=Math.cos(a)*126,y=Math.sin(a)*126;
+    const hole=c.createRadialGradient(x-8,y-8,4,x,y,54);hole.addColorStop(0,'#000');hole.addColorStop(.8,'#07080a');hole.addColorStop(1,'#2b2f36');c.fillStyle=hole;c.beginPath();c.arc(x,y,52,0,7);c.fill();
+    if(i===0){const br=c.createRadialGradient(x-10,y-12,4,x,y,44);br.addColorStop(0,'#ffe9a8');br.addColorStop(.5,'#c9953c');br.addColorStop(1,'#5a3c10');c.fillStyle=br;c.globalAlpha=p0;c.beginPath();c.arc(x,y,42,0,7);c.fill();c.fillStyle='#8a6424';c.beginPath();c.arc(x,y,13,0,7);c.fill();c.globalAlpha=1}}
+  const pin=c.createRadialGradient(-6,-6,2,0,0,30);pin.addColorStop(0,'#8a909b');pin.addColorStop(1,'#1c1e23');c.fillStyle=pin;c.beginPath();c.arc(0,0,28,0,7);c.fill();
+  c.restore();
+  // stated numbers
+  const NUM=[['Jensen Huang','Huang',0,0,'2026',true],['Paul Christiano','Christiano',10,10,'2026, next year',false],['Elon Musk','Musk',10,20,'2024',false],['Paul Christiano','Christiano',22,22,'2023, takeover',false],['Dario Amodei','Amodei',25,25,'2025',true],['Emad Mostaque','Mostaque',50,50,'2025',false]];
+  c.save();c.translate(C.x,C.y);
+  NUM.forEach((nm,i)=>{const since=s.since[1];const ap=s.beat>=1?(s.p[1]>=1&&since>9?1:sstep(i*.45,i*.45+.6,since)):0;if(ap<=0)return;const[,sur,lo,hi,yr,weak]=nm;const mid=(lo+hi)/2;const a=-Math.PI/2+mid/100*Math.PI*2;const col=heat(Math.min(100,mid*2+10));
+    if(hi>lo){c.strokeStyle=rgba(col,.9*ap);c.lineWidth=8;c.lineCap='round';c.beginPath();c.arc(0,0,R,-Math.PI/2+lo/100*Math.PI*2,-Math.PI/2+hi/100*Math.PI*2);c.stroke()}
+    const x=Math.cos(a)*R,y=Math.sin(a)*R;c.globalCompositeOperation='lighter';c.globalAlpha=ap;c.drawImage(sprite(Math.min(100,mid*2+10)),x-34,y-34,68,68);c.globalCompositeOperation='source-over';c.globalAlpha=1;
+    c.fillStyle=`rgba(255,250,240,${ap})`;c.beginPath();c.arc(x,y,4.5,0,7);c.fill();
+    const lx=Math.cos(a)*(R+34),ly=Math.sin(a)*(R+34)+(i===3?-6:i===4?14:0);c.textAlign=Math.abs(Math.cos(a))<.2?'center':(Math.cos(a)>0?'left':'right');
+    c.font='600 24px "Archivo", Arial, sans-serif';c.fillStyle=`rgba(240,243,250,${ap})`;const pct=hi>lo?`${lo}–${hi}%`:`${lo}%`;const yy=ly+(Math.abs(Math.cos(a))<.2?(Math.sin(a)<0?-12:22):6);
+    c.fillText(`${sur} ${pct}`,lx,yy);c.font='500 16px "IBM Plex Mono", ui-monospace, monospace';c.fillStyle=`rgba(170,182,210,${ap})`;c.fillText(yr+(weak?' · snippet only':''),lx,yy+22)});
+  c.restore();
+}
+const LEAD=[['Sam Altman','OpenAI'],['Dario Amodei','Anthropic'],['Demis Hassabis','Google DeepMind'],['Mustafa Suleyman','Microsoft AI'],['Elon Musk','xAI'],['Ilya Sutskever','Safe Superintelligence']];
+let pressT=-9;
+function drawButton(c,s,t){
+  c.fillStyle='#040507';c.fillRect(0,0,W,H);const C={x:1250,y:560};
+  const cone=c.createLinearGradient(0,0,0,H);cone.addColorStop(0,'rgba(255,240,215,.12)');cone.addColorStop(1,'rgba(255,240,215,0)');c.fillStyle=cone;c.beginPath();c.moveTo(C.x-90,0);c.lineTo(C.x+90,0);c.lineTo(C.x+420,H);c.lineTo(C.x-420,H);c.closePath();c.fill();
+  const fl=c.createRadialGradient(C.x,900,10,C.x,900,520);fl.addColorStop(0,'rgba(255,235,210,.12)');fl.addColorStop(1,'rgba(255,235,210,0)');c.fillStyle=fl;c.beginPath();c.ellipse(C.x,900,520,110,0,0,7);c.fill();
+  // pedestal
+  const pd=c.createLinearGradient(C.x-200,0,C.x+200,0);pd.addColorStop(0,'#0c0d10');pd.addColorStop(.5,'#2a2d34');pd.addColorStop(1,'#0c0d10');c.fillStyle=pd;c.fillRect(C.x-170,C.y+120,340,300);
+  c.fillStyle='#1d2026';c.beginPath();c.ellipse(C.x,C.y+120,190,40,0,0,7);c.fill();
+  // hazard ring
+  c.save();c.beginPath();c.arc(C.x,C.y,182,0,7);c.arc(C.x,C.y,156,0,7,true);c.clip();for(let i=-20;i<20;i++){c.fillStyle=i%2?'#111':'#d9a521';c.beginPath();c.moveTo(C.x+i*28-200,C.y-200);c.lineTo(C.x+i*28-170,C.y-200);c.lineTo(C.x+i*28+230,C.y+200);c.lineTo(C.x+i*28+200,C.y+200);c.closePath();c.fill()}c.restore();
+  const press=clamp(1-(t-pressT)/.35)*(t>=pressT?1:0);
+  const hs=c.createRadialGradient(C.x,C.y,100,C.x,C.y,158);hs.addColorStop(0,'#26282e');hs.addColorStop(1,'#0b0c0f');c.fillStyle=hs;c.beginPath();c.arc(C.x,C.y,156,0,7);c.fill();
+  const dy=press*10;const dome=c.createRadialGradient(C.x-40,C.y-50+dy,10,C.x,C.y+dy,128);dome.addColorStop(0,'#ff9b8a');dome.addColorStop(.25,'#e5331f');dome.addColorStop(.8,'#8d1208');dome.addColorStop(1,'#3d0602');c.fillStyle=dome;c.beginPath();c.arc(C.x,C.y+dy,124,0,7);c.fill();
+  c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(C.x-38,C.y-62+dy,46,22,-.5,0,7);c.fill();
+  c.font='600 30px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle='rgba(255,230,220,.85)';c.fillText('STOP',C.x,C.y+12+dy);
+  // glass cover lifts in the last beat
+  const lift=ease(s.p[3]||0);c.save();c.translate(C.x,C.y-200);c.scale(1,Math.cos(lift*1.35));c.fillStyle='rgba(190,215,255,.07)';c.strokeStyle='rgba(210,230,255,.35)';c.lineWidth=2;c.beginPath();c.roundRect?c.roundRect(-200,0,400,400,18):c.rect(-200,0,400,400);c.fill();c.stroke();
+  c.fillStyle='rgba(255,255,255,.12)';c.fillRect(-170,16,30,360);c.restore();
+  // the six leaders as lights above
+  const ap=eout(s.p[0]);LEAD.forEach(([n,org],i)=>{const a=Math.PI*(1.12+i*.152);const R=420;const x=C.x+Math.cos(a)*R,y=C.y+Math.sin(a)*R+40;const sc=LATEST[n].s;const k=sstep(i*.1,i*.1+.5,s.p[0]);
+    c.globalCompositeOperation='lighter';c.globalAlpha=k;c.drawImage(sprite(sc),x-40,y-40,80,80);c.globalCompositeOperation='source-over';c.globalAlpha=1;c.fillStyle=`rgba(255,250,240,${k})`;c.beginPath();c.arc(x,y,3.5,0,7);c.fill();
+    c.font='500 18px "IBM Plex Mono", ui-monospace, monospace';c.textAlign='center';c.fillStyle=`rgba(232,237,247,${k*.9})`;c.fillText(SUR(n)+' '+sc,x,y-34);c.fillStyle=`rgba(160,172,200,${k*.75})`;c.font='500 14px "IBM Plex Mono", ui-monospace, monospace';c.fillText(org,x,y+44)});
+  void ap}
+function drawQuestions(c,s,t){drawOffice(c);const k=eout(s.p[1]||0);if(k>0){const x=1540,y=590;c.globalAlpha=k;c.drawImage(sprite(youS),x-46,y-46,92,92);c.fillStyle='#fff8ee';c.beginPath();c.arc(x,y,5,0,7);c.fill();c.font='500 18px "IBM Plex Mono", monospace';c.fillStyle='#8a6424';c.textAlign='left';c.fillText('you · '+Math.round(youS),x+26,y+6);c.globalAlpha=1}}
+
+/* ---------- scenes ---------- */
+const HL3={'Geoffrey Hinton':1,'Yoshua Bengio':1,'Yann LeCun':1};
+const PAUSE=['Elon Musk','Yoshua Bengio','Stuart Russell','Max Tegmark','Gary Marcus','Emad Mostaque'];
+const CAIS=['Geoffrey Hinton','Yoshua Bengio','Sam Altman','Dario Amodei','Demis Hassabis','Ilya Sutskever','Mustafa Suleyman','Emad Mostaque','Stuart Russell'];
+const obj=(arr,v=1)=>Object.fromEntries(arr.map(n=>[n,v]));
+const RISERS=['Yoshua Bengio','Geoffrey Hinton','Demis Hassabis','Paul Christiano','Dario Amodei'],STAYERS=['Yann LeCun','Andrew Ng','Joscha Bach'];
+const SCENES=[
+ {id:'memo',title:'Executive summary',mood:0,draw:drawMemo,beats:[
+   {dur:.5,hold:6,n:'Read this slide flatly. It is the summary a board would get: twenty people, one average, 37 to 57.\n(Means of all statements dated 2016 and 2026 in the dataset.)'},
+   {dur:1.6,hold:5,n:'Circle the last bullet. An average of twenty people describes none of them. Behind these two bars are 117 dated quotes. Press next and let the bars come apart.'}]},
+ {id:'lights',title:'Twenty lights',enter:'shatter',mood:.55,views:[{cx:2021.45,ppy:152,scale:.45,trail:.2},{scale:1,trail:.25},{}],beats:[
+   {dur:1,hold:6,n:'Each light is one public statement, placed by its publication date and by how much concern it expresses. 117 statements from 20 people, found with a separate web search for every person and every year from 2016 to 2026.'},
+   {dur:1,hold:7,n:'The height is an editorial score from 0 to 100 that we gave each quote. 0 dismisses serious threats to humanity. 50: significant risks that need mitigation. 100: existential threat, act now. It is not anyone\'s probability of doom.'},
+   {dur:1,hold:6,n:'Dark stretches are years where our searches found no dated statement for that person. That is a gap in the record we could find, not proof that they said nothing. Now go back to 2016.'}]},
+ {id:'mars',title:'2016: the danger was on Mars',enter:'glide',mood:.45,
+   views:[{cx:2017.05,ppy:520,until:2019.0,trail:.2,dim:.6,scale:.3,hl:{'Andrew Ng':1},lab:{'Andrew Ng':1},ly:{'Andrew Ng':2016,'Yann LeCun':2016,'Stuart Russell':2016,'Elon Musk':2018,'Eliezer Yudkowsky':2017}},
+          {hl:{'Andrew Ng':1,'Yann LeCun':1},lab:{'Andrew Ng':1,'Yann LeCun':1}},
+          {hl:{'Stuart Russell':1,'Andrew Ng':.35,'Yann LeCun':.35},lab:{'Stuart Russell':1}},
+          {hl:{'Elon Musk':1,'Eliezer Yudkowsky':1,'Stuart Russell':.5},lab:{'Elon Musk':1,'Eliezer Yudkowsky':1}}],
+   over(c,s,a,t){const k=a*(1-ease(s.p[2]||0));if(k<.01)return;const x=1660,y=160;c.save();c.globalCompositeOperation='lighter';c.globalAlpha=k*.6;c.drawImage(sprite(100),x-80,y-80,160,160);c.restore();
+     const m=c.createRadialGradient(x-8,y-8,2,x,y,24);m.addColorStop(0,`rgba(255,170,120,${k})`);m.addColorStop(1,`rgba(150,50,25,${k})`);c.fillStyle=m;c.beginPath();c.arc(x,y,22,0,7);c.fill();
+     c.font='500 16px "IBM Plex Mono", monospace';c.textAlign='center';c.fillStyle=`rgba(255,190,150,${.75*k})`;c.fillText('MARS',x,y+52)},
+   beats:[{dur:1.2,hold:6,n:'March 2016, Structure Data conference. Andrew Ng: worrying about killer robots is like worrying about overpopulation on Mars. Fortune, 9 March 2016. Score 10.'},
+     {dur:1,hold:6,n:'July 2016. Yann LeCun, then head of AI research at Facebook: no reason intelligent machines will want to dominate the world. City AM, 31 July 2016, quote as printed. Score 10.'},
+     {dur:1.2,hold:6,n:'The other camp already existed. November 2016, Stuart Russell with Allan Dafoe in MIT Technology Review: Chernobyl suggests it is unwise to claim a powerful technology has no risks. Score 65.'},
+     {dur:1.2,hold:7,n:'Elon Musk at SXSW, March 2018: AI is far more dangerous than nukes (CNBC; checked against the search snippet only). Eliezer Yudkowsky, October 2017: there will be no fire alarm for AGI (MIRI). In 2016 the median of the ten people with records was 32.5.'}]},
+ {id:'prize',title:'One prize, three names',enter:'glide',mood:.5,
+   views:[{cx:2018.1,ppy:430,until:2019.9,dim:.82,trail:.55,hl:HL3,lab:HL3,mk:{turing:1}},{},{knot:1}],
+   beats:[{dur:1.2,hold:6,n:'On 27 March 2019 ACM named Bengio, Hinton and LeCun the recipients of the 2018 Turing Award, for deep learning. Source: ACM press release.'},
+     {dur:1,hold:8,n:'What they were saying around then. Hinton, January 2017 (BBVA): more worried about autonomous weapons than about intelligent machines. Bengio, April 2019 (TechCrunch): abuse by authoritarian governments. LeCun, October 2019 (public debate posted on LessWrong): existential threats would have to be designed in.'},
+     {dur:1.4,hold:6,n:'All three scores sit between 10 and 40. Their worry was people misusing AI. Hold on to these three lights; we come back to them.'}]},
+ {id:'quiet',title:'The quiet years',enter:'glide',mood:.1,
+   views:[{cx:2021.45,ppy:340,until:2022.85,dark:1,dim:.1,trail:.12,scale:.15,axis:1,ly:{'Eliezer Yudkowsky':2022}},{hl:{'Eliezer Yudkowsky':1},lab:{'Eliezer Yudkowsky':1},dim:.65},{until:2023.0,dim:.35,hl:{'Eliezer Yudkowsky':.4},lab:{},mk:{gpt:1}}],
+   over(c,s,a,t){const k=a*eout(s.p[2]||0);if(k<.01)return;const v=viewAt(SCENES.indexOf(this),s);const x=sx(v,2022.913);c.save();c.globalCompositeOperation='lighter';const pulse=RM?1:.8+.2*Math.sin(t*3);c.globalAlpha=k*pulse;c.drawImage(sprite(45),x-110,HZ-110,220,220);c.restore()},
+   beats:[{dur:1.4,hold:6,n:'2020 to 2022. For these years our searches found dated statements on AI danger from only 2, 4 and 5 of the twenty. This is the public record we could find with year-specific searches. It does not tell us what anyone privately thought.'},
+     {dur:1.2,hold:7,n:'One of the few voices: 2 April 2022, Yudkowsky\'s "Death with Dignity" post. Score 95.'},
+     {dur:1.4,hold:6,cue:'spark',n:'30 November 2022. OpenAI publishes "Introducing ChatGPT". Source: openai.com. Watch the next five months.'}]},
+ {id:'turn',title:'Spring 2023',enter:'glide',mood:.75,
+   views:[{cx:2023.18,ppy:820,until:2023.26,dark:.35,dim:.45,trail:.2,rise:0,mk:{pause:1},hl:obj(PAUSE),lab:{}},
+          {cx:2023.31,until:2023.37,mk:{pause:.2,google:1},hl:{'Geoffrey Hinton':1},lab:{'Geoffrey Hinton':1},rise:1,dim:.7},
+          {cx:2023.40,until:2023.43,mk:{pause:.12,google:.2,cais:1},hl:obj(CAIS),lab:{},dim:.55},
+          {cx:2021.45,ppy:152,until:2027.6,dark:0,dim:0,trail:.22,mk:{},hl:{},lab:{}}],
+   beats:[{dur:1.6,hold:7,n:'22 March 2023. The Future of Life Institute letter asks labs to pause training systems more powerful than GPT-4 for at least six months. Of our twenty, Musk, Bengio, Russell, Tegmark, Marcus and Mostaque appear among the listed signatories (FLI page; Wikipedia list of notable signatories).'},
+     {dur:3,hold:7,cue:'rise',n:'1 May 2023. Geoffrey Hinton tells the New York Times he has left Google so he can speak freely about the risks. 2 May, MIT Technology Review: "I have suddenly switched my views on whether these things are going to be more intelligent than us." His light rises from 30 to 80. The "normal excuse" line is from the NYT interview, as reported by Fortune on 1 May 2023.'},
+     {dur:6,hold:5,n:'30 May 2023. The Center for AI Safety publishes one sentence of 22 words. Of our twenty, Hinton, Bengio, Altman, Amodei, Hassabis, Sutskever, Suleyman, Mostaque and Russell are on the visible signatory list at safe.ai. The list is paginated and others may have signed, so we say at least nine.'},
+     {dur:2.6,hold:7,cue:'bloom',n:'In 2023, 19 of the 20 made a dated public statement that we could find. The median of all statements from 2016 to 2019 was 40. From 2023 to 2026 it is 70.'}]},
+ {id:'split',title:'The split',enter:'glide',mood:.55,
+   views:[{cx:2021.45,ppy:152,until:2027.6,dim:.9,trail:.9,hl:HL3,lab:HL3,mk:{turing:.55},knot:1},{trail:.3,knot:.35},{trail:.3,knot:.35},{trail:.9,knot:1}],
+   beats:[{dur:1.6,hold:5,n:'Back to the three lights. Same prize, same field.'},
+     {dur:1,hold:8,n:'Bengio, Bulletin of the Atomic Scientists, 17 October 2023: score 85. LeCun, Fortune, 15 June 2023: score 5. In the same piece he called extinction claims "preposterously ridiculous".'},
+     {dur:1,hold:7,n:'31 May 2023, BBC interview reported by Fortune: "You could say I feel lost." Bengio later wrote that the headline missed the nuance, and said so again in the Bulletin interview. Both are on the record, so show both.'},
+     {dur:1,hold:7,n:'Hinton\'s latest, September 2026 (Fortune, from an Atlantic podcast): AI may derive subgoals that make it want to get rid of people. Score 80. LeCun, October 2026 (Fortune): saying AI can kill us all is destructive. Score 5. Expertise alone does not settle this.'}]},
+ {id:'moved',title:'Who moved',enter:'glide',mood:.55,
+   views:[{cx:2021,ppy:128,until:2027.6,mv:1,dim:0,trail:0,scale:.35,axis:0},{hl:obj(RISERS),dim:.8},{hl:obj(STAYERS),dim:.8},{hl:{},dim:0}],
+   beats:[{dur:2.4,hold:6,n:'Each line joins one person\'s average score in 2016–2019 with their average in 2023–2026. Sixteen people have statements in both periods. Altman, Mostaque, Suleyman and Huang have none before 2023 and are left out.'},
+     {dur:1,hold:7,n:'The five biggest risers: Bengio +50, Hinton +49, Hassabis +33, Christiano +32, Amodei +30.'},
+     {dur:1,hold:7,n:'The sceptics did not move: LeCun 10 to 5, Ng 13 to 8, Bach 33 to 25. Ng, October 2023 (SiliconANGLE): big tech is "creating fear of AI leading to human extinction". Musk and Bostrom were already high and drifted slightly down.'},
+     {dur:1,hold:6,n:'A pattern, not a law. In this sample, concern rose most among people who built the systems or worked inside the labs. Small sample; editorial scores.'}]},
+ {id:'odds',title:'Russian roulette',enter:'iris',mood:.35,draw:drawOdds,
+   beats:[{dur:1.6,hold:7,cue:'click',n:'Stuart Russell on The Diary of a CEO, December 2025 (transcript): "They are playing Russian roulette with every human being on Earth." One chamber in six is about 17 percent.'},
+     {dur:3,hold:9,cues:[0,.45,.9,1.35,1.8,2.25],n:'Numbers some of them gave in public. Huang: "0% chance that 2030 would be the end of the world because of AI" (CBS, 2026; snippet only). Christiano, April 2023: probability of AI takeover 22%. Christiano, November 2026: "more like a 10% risk than a 1% risk over the next year". Musk, 2024: about 10 or 20 percent. Amodei, September 2025: 25% chance things go "really, really badly" (Axios; snippet only). Mostaque, November 2025: p(doom) 50%.'},
+     {dur:1,hold:6,n:'These numbers answer different questions over different time spans: takeover, extinction, "really badly". Do not average them. Most of them are far from zero.'}]},
+ {id:'button',title:'The stop button',enter:'black',mood:.3,draw:drawButton,
+   beats:[{dur:2,hold:7,n:'Six of the twenty lead or founded companies building advanced AI: Altman (OpenAI), Amodei (Anthropic), Hassabis (Google DeepMind), Suleyman (Microsoft AI), Musk (xAI), Sutskever (Safe Superintelligence). Latest scores 75, 80, 60, 70, 55, 70. Mean 68.'},
+     {dur:1,hold:7,n:'Musk, Economist interview, July 2026, as reported by Decrypt: even if there were a stop button, we probably shouldn\'t press it.'},
+     {dur:1,hold:9,n:'Suleyman, Bloomberg, 11 December 2025: Microsoft will not keep developing a system that could run away from us until it is proven safe. Altman, September 2026 (Reuters via Khaleej Times), answering a roughly 10% risk figure: we must not take that risk, and he believes we can avoid it.'},
+     {dur:1.6,hold:7,n:'Worry is not the same as stopping. Russell to the US Senate, July 2023: how do we keep power, forever, over entities more powerful than us? Invite someone to press the button.'}]},
+ {id:'words',title:'Mind or words',enter:'iris',mood:.5,
+   views:[{cx:2024.95,ppy:380,until:2027.6,dim:.93,trail:.9,hl:{'Sam Altman':1},lab:{}},{},{dim:.97,hl:{'Sam Altman':.3}}],
+   beats:[{dur:1.4,hold:8,n:'Sam Altman\'s four dated statements. 2023 Senate hearing: "If this technology goes wrong, it can go quite wrong" (70). 2024 World Governments Summit: "very subtle societal misalignments" (60). 2025: worries more about misuse (55). 2026: such risk is unacceptable (75).'},
+     {dur:1,hold:7,n:'Did he change his mind in 2025? Probably not. He changed which danger he was talking about. A score can fall because the topic moved.'},
+     {dur:1.2,hold:8,n:'Three questions to ask whenever a leader talks about AI risk: which danger, how soon, how sure.'}]},
+ {id:'now',title:'Where they stand',enter:'glide',mood:.7,
+   views:[{cx:2021.45,ppy:152,col:1,until:2027.6,dim:0,trail:0,axis:0,scale:.5},{ghost:1},{ghost:.35,you:1},{ghost:.35,you:1}],
+   beats:[{dur:2.4,hold:6,n:'Each person\'s most recent statement that we found: 2026 for 17 people, 2025 for Sutskever, Yudkowsky and Kurzweil.'},
+     {dur:1.2,hold:8,n:'Four see little or no danger: LeCun 5, Ng 5, Huang 5, Bach 20. Sixteen score 45 or higher. Standard deviation of each year\'s statements: 21 in 2016, 29 in 2026.'},
+     {dur:1,hold:9,n:'Invite the audience to place themselves. The slide tells them whose latest statement is closest.'},
+     {dur:1,hold:9,n:'Hinton changed his mind when he saw what the systems could do. Yudkowsky warned in 2017 that there would be no fire alarm. The people who know these systems best disagree, so the question belongs to everyone.'}]},
+ {id:'questions',title:'Questions',enter:'slam',mood:0,draw:drawQuestions,
+   beats:[{dur:.6,hold:4,n:'Back to the template. Let people think it is over.'},
+     {dur:1.4,hold:30,n:'Leave this up during questions. Every quote and source is one click away: press S.'}]}
+];
+SCENES.forEach(sc=>{if(sc.views){const full=[];sc.views.forEach((v,i)=>{full.push(i?{...full[i-1],...v}:{...VDEF,...v})});sc.full=full}});
+const WORLD=sc=>!!sc.full;
+function mkState(sc){return{beat:0,p:sc.beats.map((_,i)=>i?0:0),tgt:sc.beats.map((_,i)=>i?0:1),since:sc.beats.map((_,i)=>i?99:0),t:0}}
+function doneState(sc,beat=sc.beats.length-1){const s=mkState(sc);s.beat=beat;for(let i=0;i<=beat;i++){s.p[i]=1;s.tgt[i]=1;s.since[i]=30}return s}
+function viewAt(i,s){const sc=SCENES[i];if(!s)s=mkState(sc);let v=sc.full[0];for(let k=1;k<sc.full.length;k++){if(s.p[k]>0)v=lerpView(v,sc.full[k],ease(s.p[k]))}return v}
+function drawScene(c,i,s,t,live){const sc=SCENES[i];vt(c);if(WORLD(sc)){drawWorld(c,viewAt(i,s),t,{live,sound:live});if(sc.over)sc.over(c,s,1,t)}else sc.draw(c,s,t);finish(c,t,sc.id==='memo'||sc.id==='questions'?.15:1)}
+
+/* ---------- audio: synthesised, tuned to D ---------- */
+const AU={ctx:null,on:true,q:[],last:0,
+  init(){if(this.ctx)return;const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=this.ctx=new C();
+    this.out=c.createGain();this.out.gain.value=this.on?.85:0;const comp=c.createDynamicsCompressor();this.out.connect(comp);comp.connect(c.destination);
+    const len=Math.floor(c.sampleRate*3),ir=c.createBuffer(2,len,c.sampleRate);for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.4)}
+    this.rev=c.createConvolver();this.rev.buffer=ir;const rg=c.createGain();rg.gain.value=.55;this.rev.connect(rg);rg.connect(this.out);
+    this.pad=c.createGain();this.pad.gain.value=0;const lp=c.createBiquadFilter();lp.type='lowpass';lp.frequency.value=480;lp.Q.value=.3;this.pad.connect(lp);lp.connect(this.out);lp.connect(this.rev);
+    [[73.42,'triangle',.5],[110,'triangle',.32],[146.83,'sine',.2],[220,'sine',.07]].forEach(([f,ty,gn])=>{for(const dt of[-5,5]){const o=c.createOscillator();o.type=ty;o.frequency.value=f;o.detune.value=dt;const gg=c.createGain();gg.gain.value=gn;o.connect(gg);gg.connect(this.pad);o.start()}});
+    const lfo=c.createOscillator();lfo.frequency.value=.045;const lg=c.createGain();lg.gain.value=160;lfo.connect(lg);lg.connect(lp.frequency);lfo.start();
+    const nb=c.createBuffer(1,c.sampleRate,c.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;this.noise=nb},
+  unlock(){this.init();if(this.ctx&&this.ctx.state==='suspended')this.ctx.resume();this.mood(this.m||0)},
+  mood(m){this.m=m;if(!this.ctx)return;this.pad.gain.setTargetAtTime(m*.12,this.ctx.currentTime,1.8)},
+  set(v){this.on=v;if(this.ctx)this.out.gain.setTargetAtTime(v?.85:0,this.ctx.currentTime,.08)},
+  ok(){return this.ctx&&this.ctx.state==='running'&&this.on},
+  env(g,t,a,peak,dec){g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+a+dec)},
+  chime(score,vel=1){if(!this.ok())return;const c=this.ctx,t=c.currentTime;const P=[293.66,329.63,369.99,440,493.88,587.33,659.25,739.99,880,987.77,1174.66];const f=P[clamp(Math.round(score/10),0,10)];
+    for(const[m,gn]of[[1,.09],[2.01,.025],[3.02,.01]]){const o=c.createOscillator();o.type='sine';o.frequency.value=f*m;const gg=c.createGain();this.env(gg,t,.004,gn*vel,2.2/m);o.connect(gg);gg.connect(this.out);gg.connect(this.rev);o.start(t);o.stop(t+3)}},
+  queue(score){if(this.q.length<14)this.q.push(score)},
+  pump(now){if(!this.q.length)return;if(now-this.last<.055)return;this.last=now;this.chime(this.q.shift(),.7)},
+  nz(t,dur,type,f,q,gn,dest){const c=this.ctx;const s=c.createBufferSource();s.buffer=this.noise;const fl=c.createBiquadFilter();fl.type=type;fl.frequency.value=f;fl.Q.value=q;const gg=c.createGain();this.env(gg,t,.002,gn,dur);s.connect(fl);fl.connect(gg);gg.connect(dest||this.out);s.start(t);s.stop(t+dur+.1);return fl},
+  tick(){if(!this.ok())return;this.nz(this.ctx.currentTime,.03,'highpass',2600,.7,.05)},
+  click(){if(!this.ok())return;const t=this.ctx.currentTime;this.nz(t,.05,'bandpass',3200,4,.22);this.nz(t+.09,.07,'bandpass',1800,5,.16,this.rev)},
+  thunk(){if(!this.ok())return;const c=this.ctx,t=c.currentTime;const o=c.createOscillator();o.frequency.setValueAtTime(120,t);o.frequency.exponentialRampToValueAtTime(40,t+.25);const gg=c.createGain();this.env(gg,t,.003,.35,.4);o.connect(gg);gg.connect(this.out);o.start(t);o.stop(t+.6);this.nz(t,.08,'lowpass',900,.7,.15)},
+  rise(){if(!this.ok())return;const c=this.ctx,t=c.currentTime;for(const[f,d]of[[146.83,0],[220,7]]){const o=c.createOscillator();o.type='sawtooth';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*2,t+3);o.detune.value=d;const fl=c.createBiquadFilter();fl.type='lowpass';fl.frequency.setValueAtTime(300,t);fl.frequency.exponentialRampToValueAtTime(2400,t+3);const gg=c.createGain();gg.gain.setValueAtTime(0,t);gg.gain.linearRampToValueAtTime(.045,t+2.4);gg.gain.exponentialRampToValueAtTime(.0001,t+4.6);o.connect(fl);fl.connect(gg);gg.connect(this.out);gg.connect(this.rev);o.start(t);o.stop(t+4.8)}},
+  bloom(){if(!this.ok())return;const c=this.ctx,t=c.currentTime;[293.66,369.99,440,554.37,659.25,880].forEach((f,i)=>{const o=c.createOscillator();o.type='sine';o.frequency.value=f;const gg=c.createGain();gg.gain.setValueAtTime(0,t);gg.gain.linearRampToValueAtTime(.035,t+1.2+i*.08);gg.gain.exponentialRampToValueAtTime(.0001,t+6);o.connect(gg);gg.connect(this.rev);gg.connect(this.out);o.start(t);o.stop(t+6.2)})},
+  spark(){if(!this.ok())return;const t=this.ctx.currentTime;this.chime(100,1.2);const f=this.nz(t,1.6,'highpass',1200,.5,.05,this.rev);f.frequency.exponentialRampToValueAtTime(7000,t+1.5)},
+  whoosh(){if(!this.ok())return;const t=this.ctx.currentTime;const f=this.nz(t,1.2,'bandpass',300,1.2,.12,this.rev);f.frequency.exponentialRampToValueAtTime(2400,t+1.1)}};
+
+/* ---------- engine ---------- */
+const secs=[...document.querySelectorAll('.sc')];
+const SEC=Object.fromEntries(secs.map(e=>[e.id.slice(3),e]));
+let cur=0,S=SCENES.map(mkState),trans=null,auto=false,black=0,blackT=0,TIME=0,started=false,queued=0;
+const DUR={glide:1.9,fade:.7,iris:1.3,black:1.5,slam:.75,shatter:2.8};
+function syncDom(i){const sc=SCENES[i],s=S[i],el=SEC[sc.id];if(!el)return;el.querySelectorAll('[data-b]').forEach(e=>{const b=+e.dataset.b,u=e.dataset.u!=null?+e.dataset.u:99;e.classList.toggle('on',s.beat>=b&&s.beat<u)})}
+function showSec(i,delay=0){secs.forEach(e=>{e.classList.remove('live');e.style.removeProperty('--sd')});const el=SEC[SCENES[i].id];if(!el)return;el.style.setProperty('--sd',delay+'s');el.classList.add('live');syncDom(i);setTimeout(()=>el.style.removeProperty('--sd'),delay*1000+1500)}
+function beatStart(i,b){const sc=SCENES[i],bt=sc.beats[b];if(bt&&bt.cue&&AU[bt.cue])AU[bt.cue]();}
+function go(to,{type,back=false}={}){if(to<0||to>=SCENES.length||to===cur)return;
+  const from=cur;if(back){S[to]=doneState(SCENES[to])}else{S[to]=mkState(SCENES[to])}
+  let ty=back?(SCENES[from].enter==='glide'&&WORLD(SCENES[to])?'glide':'fade'):(type||SCENES[to].enter||'fade');
+  if(ty==='glide'&&!(WORLD(SCENES[from])&&WORLD(SCENES[to])))ty='fade';
+  if(RM&&ty!=='fade')ty='fade';
+  trans={from,to,type:ty,p:0,dur:DUR[ty]*TS*(back?.6:1),back};cur=to;
+  showSec(to,Math.min(1.2,trans.dur*.55));if(!back)beatStart(to,0);AU.mood(SCENES[to].mood||0);
+  if(ty==='glide'||ty==='shatter'||ty==='iris')AU.whoosh();if(ty==='slam')AU.thunk();
+  ui()}
+function next(){unlockOnce();if(trans){trans.speed=3.5;queued=1;return}const sc=SCENES[cur],s=S[cur];
+  if(s.beat<sc.beats.length-1){s.beat++;s.tgt[s.beat]=1;s.since[s.beat]=0;syncDom(cur);beatStart(cur,s.beat);ui()}else go(cur+1)}
+function back(){unlockOnce();if(trans)return;const s=S[cur];if(s.beat>0){s.tgt[s.beat]=0;s.since[s.beat]=99;s.beat--;syncDom(cur);ui()}else go(cur-1,{back:true})}
+function jump(i,beat=0){if(i<0||i>=SCENES.length)return;trans=null;cur=i;S[i]=beat?doneState(SCENES[i],beat):mkState(SCENES[i]);showSec(i,0);AU.mood(SCENES[i].mood||0);ui()}
+let unlocked=false;function unlockOnce(){if(unlocked)return;unlocked=true;AU.unlock();document.getElementById('hint').classList.add('gone')}
+
+function update(dt){TIME+=dt;AU.pump(TIME);
+  if(trans){trans.p=Math.min(1,trans.p+dt*(trans.speed||1)/trans.dur);if(trans.p>=1){trans=null;if(queued){queued=0;setTimeout(next,0)}}}
+  for(const i of new Set([cur,trans?trans.from:cur])){const sc=SCENES[i],s=S[i];s.t+=dt;sc.beats.forEach((b,k)=>{const d=(b.dur||1)*TS;const prev=s.since[k];
+      if(s.p[k]<s.tgt[k])s.p[k]=Math.min(s.tgt[k],s.p[k]+dt/d);else if(s.p[k]>s.tgt[k])s.p[k]=Math.max(s.tgt[k],s.p[k]-dt/(d*.5));
+      if(s.tgt[k]>0){s.since[k]+=dt;if(i===cur&&b.cues)for(const at of b.cues){if(prev<at*TS&&s.since[k]>=at*TS)AU.chime(at===0?5:Math.min(100,20+at*35))}}})}
+  // typing for the extinction statement
+  const tsc=SCENES[cur];if(tsc.id==='turn'){const s=S[cur];const el=document.getElementById('cais');const full=el.dataset.text;let n=0;if(s.beat>=2){n=s.beat>2?full.length:Math.floor(full.length*clamp((s.since[2]-.6*TS)/(4.6*TS)))}
+    if(el._n!==n){const words=(full.slice(0,n).match(/ /g)||[]).length;if(el._w!=null&&words>el._w)AU.tick();el._w=words;el._n=n;el.textContent=full.slice(0,n);el.classList.toggle('done',n>=full.length)}
+    const done=s.beat>2||(s.beat===2&&n>=full.length);document.getElementById('cais-cite').style.opacity=done?1:0;document.getElementById('cais-names').style.opacity=done?1:0}
+  // autoplay
+  if(auto&&!trans){const sc=SCENES[cur],s=S[cur],b=sc.beats[s.beat];if(s.since[s.beat]>(b.dur||1)*TS+(b.hold??5)){if(cur===SCENES.length-1&&s.beat===sc.beats.length-1)setAuto(false);else next()}}
+  if(black!==blackT)black+=(blackT-black)*Math.min(1,dt*6)}
+function irisMask(c,p,cx,cy){const r=ease(p)*Math.hypot(W,H)*.62;c.beginPath();c.arc(cx,cy,Math.max(.1,r),0,7);c.clip();return r}
+function render(){
+  if(trans){const{from,to,type,p}=trans;const A=SCENES[from],B=SCENES[to];
+    if(type==='glide'){const k=ease(p);const v=lerpView(viewAt(from,S[from]),viewAt(to,S[to]),k);vt(g);drawWorld(g,v,TIME,{live:true,sound:!trans.back});if(A.over)A.over(g,S[from],1-k,TIME);if(B.over)B.over(g,S[to],k,TIME);finish(g,TIME)}
+    else if(type==='shatter'){vt(g);drawShatter(g,p,TIME);finish(g,TIME,sstep(0,.6,p))}
+    else{drawScene(ga,from,S[from],TIME,false);drawScene(gb,to,S[to],TIME,false);g.setTransform(1,0,0,1,0,0);const w=PW,h=PH;
+      if(type==='fade'){g.globalAlpha=1;g.drawImage(bufA,0,0);g.globalAlpha=ease(p);g.drawImage(bufB,0,0);g.globalAlpha=1}
+      else if(type==='black'){if(p<.5){g.drawImage(bufA,0,0);g.fillStyle=`rgba(0,0,0,${ease(p*2)})`}else{g.drawImage(bufB,0,0);g.fillStyle=`rgba(0,0,0,${1-ease((p-.5)*2)})`}g.fillRect(0,0,w,h)}
+      else if(type==='iris'){g.drawImage(bufA,0,0);g.fillStyle=`rgba(0,0,0,${.5*sstep(0,.6,p)})`;g.fillRect(0,0,w,h);g.save();vt(g);const r=irisMask(g,p,1250,540);g.setTransform(1,0,0,1,0,0);g.drawImage(bufB,0,0);g.restore();vt(g);g.strokeStyle=`rgba(255,214,120,${.6*(1-p)})`;g.lineWidth=3;g.beginPath();g.arc(1250,540,r,0,7);g.stroke()}
+      else if(type==='slam'){g.drawImage(bufA,0,0);g.fillStyle=`rgba(0,0,0,${.6*p})`;g.fillRect(0,0,w,h);const q=p<.75?eout(p/.75):1;const sh=p>.7&&p<.95&&!RM?Math.sin(p*90)*6*(1-p)*h/H:0;g.drawImage(bufB,sh,-(1-q)*h)}
+      else{g.drawImage(bufB,0,0)}}}
+  else drawScene(g,cur,S[cur],TIME,true);
+  if(black>.002){g.setTransform(1,0,0,1,0,0);g.fillStyle=`rgba(0,0,0,${black})`;g.fillRect(0,0,PW,PH)}}
+let last=performance.now();function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;update(dt);render();updNotes()}
+
+/* ---------- UI ---------- */
+const $=id=>document.getElementById(id);
+function ui(){const sc=SCENES[cur];$('pos').textContent=`${cur+1} / ${SCENES.length}`;try{const h='#'+sc.id+(S[cur].beat?'-'+(S[cur].beat+1):'');if(location.hash!==h)history.replaceState(null,'',h)}catch(e){}
+  if(!$('overview').hidden)buildOverview();hideTip()}
+let notesT0=0;
+function updNotes(){if($('notes').hidden)return;const sc=SCENES[cur],s=S[cur];const n=sc.beats[s.beat].n||'';if($('n-text').textContent!==n)$('n-text').textContent=n;
+  const tt=Math.floor((performance.now()-notesT0)/1000);$('n-title').textContent=`${cur+1}. ${sc.title} · beat ${s.beat+1} of ${sc.beats.length}`;$('n-meta').textContent=`${Math.floor(tt/60)}:${String(tt%60).padStart(2,'0')}`}
+function setAuto(v){auto=v;$('b-auto').setAttribute('aria-pressed',v);toast(v?'Playing by itself':'Manual')}
+function toggle(id,force){const el=$(id);const v=force!=null?force:el.hidden;['overview','sources','help'].forEach(k=>{if(k!==id&&id!=='notes')$(k).hidden=true});el.hidden=!v;
+  if(id==='notes'){$('b-notes').setAttribute('aria-pressed',v);if(v&&!notesT0)notesT0=performance.now()}
+  if(id==='overview'&&v)buildOverview();if(id==='sources'&&v)buildSources();if(v&&id!=='notes'){const b=el.querySelector('[data-close]');b&&b.focus()}}
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.panel').hidden=true;stage.focus&&stage.focus()});
+function buildOverview(){const gr=$('ovgrid');if(!gr.children.length){SCENES.forEach((sc,i)=>{const b=document.createElement('button');const c=document.createElement('canvas');c.width=384;c.height=216;const sp=document.createElement('span');sp.textContent=`${i+1}. ${sc.title}`;b.append(c,sp);b.onclick=()=>{toggle('overview',false);jump(i)};gr.append(b);
+    try{const cx=c.getContext('2d');drawScene(cx,i,doneState(sc),12,false)}catch(e){}})}
+  [...gr.children].forEach((b,i)=>b.setAttribute('aria-current',i===cur))}
+const ANCH=[['2019-03-27','ACM: 2018 Turing Award to Bengio, Hinton and LeCun','https://www.acm.org/media-center/2019/march/turing-award-2018'],
+ ['2022-11-30','OpenAI: Introducing ChatGPT','https://openai.com/index/chatgpt/'],
+ ['2023-03-22','Future of Life Institute: Pause Giant AI Experiments: An Open Letter','https://futureoflife.org/open-letter/pause-giant-ai-experiments/'],
+ ['2023','Wikipedia: list of notable signatories of the pause letter','https://en.wikipedia.org/wiki/Pause_Giant_AI_Experiments:_An_Open_Letter'],
+ ['2023-05-01','Fortune: Hinton quits Google (reporting his New York Times interview)','https://fortune.com/2023/05/01/godfather-ai-geoffrey-hinton-quit-google-regrets-lifes-work-bad-actors/'],
+ ['2023-05-02',"MIT Technology Review: Geoffrey Hinton tells us why he's now scared of the tech he helped build",'https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/'],
+ ['2023-05-30','Center for AI Safety: Statement on AI Risk and signatories','https://safe.ai/work/statement-on-ai-risk'],
+ ['2023-05-31',"Fortune: Bengio feels 'lost' (reporting the BBC interview)",'https://fortune.com/2023/05/31/godfather-of-ai-yoshua-bengio-feels-lost-regulation-calls/'],
+ ['2023-10-17','Bulletin of the Atomic Scientists: interview with Yoshua Bengio','https://thebulletin.org/2023/10/ai-godfather-yoshua-bengio-we-need-a-humanity-defense-organization/']];
+function buildSources(){const el=$('srcbody');if(el.children.length)return;let h=`<p class="intro">Every light in this talk is one of these 117 statements, found with a separate web search for each person and each year from 2016 to 2026. Scores are our editorial reading of the quote on a 0–100 scale of concern that AI endangers humanity; they are not anyone's probability estimate. "Snippet only" means the quote was confirmed from search-result text, not by opening the page. The ${PEOPLE.length*11-DATA.length} person-years without a dated statement are left dark rather than estimated.</p>`;
+  h+=`<section><h3>Events in the talk</h3><ol>${ANCH.map(a=>`<li>${fdate(a[0])} · <a href="${esc(a[2])}" target="_blank" rel="noopener">${esc(a[1])}</a></li>`).join('')}</ol></section>`;
+  for(const n of PEOPLE){h+=`<section><h3>${esc(n)}</h3><ol>${BY[n].map(r=>`<li><span class="sc0" style="color:${hcss(r.s)}">${r.s}</span>${fdate(r.d)} · “${esc(r.q)}” · <a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a>${r.weak?' · <span class="warn">'+(r.v==='snippet_only'?'snippet only':'low confidence')+'</span>':''}</li>`).join('')}</ol></section>`}
+  el.innerHTML=h}
+let toastT=0;function toast(m){let t=$('toast');if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;left:50%;top:calc(18px + env(safe-area-inset-top,0px));transform:translateX(-50%);font:500 14px var(--f-mono);color:var(--ink);background:rgba(10,12,18,.9);padding:8px 16px;border-radius:999px;z-index:40;transition:opacity .4s';document.body.append(t)}t.textContent=m;t.style.opacity=1;clearTimeout(toastT);toastT=setTimeout(()=>t.style.opacity=0,1400)}
+
+/* tooltip on lights */
+const tip=$('tip');let pinned=null;
+function toV(e){const r=stage.getBoundingClientRect();return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H]}
+function hitAt(x,y){if(trans||!WORLD(SCENES[cur]))return null;let best=null,bd=26*26;for(const p of HITS){const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=p}}return best}
+function showTip(p){const r=p.r;tip.innerHTML=`<p class="who">${esc(r.n)} · ${fdate(r.d)} <span class="score" style="color:${hcss(r.s)}">${r.s}</span></p><p class="q">“${esc(r.q)}”</p><p class="cite"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a>${r.weak?' · <span class="warn">'+(r.v==='snippet_only'?'snippet only':'low confidence')+'</span>':''}</p>${r.j?`<p class="why">${esc(r.j)}</p>`:''}`;
+  tip.classList.add('show');const tw=540,th=tip.offsetHeight||260;let x=p.x+26,y=p.y-th/2;if(x+tw>W-30)x=p.x-26-tw;y=clamp(y,24,H-th-24);tip.style.left=x+'px';tip.style.top=y+'px'}
+function hideTip(){pinned=null;tip.classList.remove('show')}
+let drag=false;
+function youHit(x,y){const sc=SCENES[cur];return sc.id==='now'&&S[cur].beat>=2&&!trans&&Math.abs(x-YOUX)<70&&Math.abs(y-sy(youS))<70}
+function setYou(y){youS=clamp(Math.round((HZ-y)/SY),0,100);try{localStorage.setItem('twentylights-you',String(youS))}catch(e){}nearYou()}
+function nearYou(){const L=PEOPLE.map(n=>[n,LATEST[n].s]).sort((a,b)=>Math.abs(a[1]-youS)-Math.abs(b[1]-youS)||a[0].localeCompare(b[0]));$('you-near').textContent=`You: ${youS}. Closest to you: ${L[0][0]} (${L[0][1]}) and ${L[1][0]} (${L[1][1]}).`}
+stage.addEventListener('pointermove',e=>{const[x,y]=toV(e);if(drag){setYou(y);return}if(pinned)return;const p=hitAt(x,y);if(p)showTip(p);else tip.classList.remove('show');stage.style.cursor=p||youHit(x,y)?'pointer':''});
+let pd=null;
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,#tip'))return;const[x,y]=toV(e);if(youHit(x,y)){drag=true;stage.setPointerCapture(e.pointerId);setYou(y);e.preventDefault();return}pd={x:e.clientX,y:e.clientY,t:performance.now(),vx:x,vy:y}});
+stage.addEventListener('pointerup',e=>{if(drag){drag=false;return}if(!pd)return;const dx=e.clientX-pd.x,dy=e.clientY-pd.y;const p0=pd;pd=null;
+  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){dx<0?next():back();return}
+  if(Math.abs(dx)<12&&Math.abs(dy)<12&&e.button===0){const h=hitAt(p0.vx,p0.vy);if(h){if(pinned===h.r){hideTip()}else{pinned=h.r;showTip(h)}return}if(pinned){hideTip();return}next()}});
+stage.addEventListener('contextmenu',e=>{e.preventDefault();back()});
+$('stopbtn').addEventListener('click',e=>{e.stopPropagation();pressT=TIME;AU.thunk();const m=['This button is not wired to anything.','Still nothing.','No one has built the wire yet.'];const el=$('stopmsg');el._k=(el._k||0)+1;el.textContent=m[Math.min(m.length-1,el._k-1)]});
+$('srcbtn2').addEventListener('click',e=>{e.stopPropagation();toggle('sources',true)});
+$('b-prev').onclick=back;$('b-next').onclick=next;$('b-snd').onclick=()=>{unlockOnce();AU.set(!AU.on);$('b-snd').setAttribute('aria-pressed',AU.on);toast(AU.on?'Sound on':'Sound off')};
+$('b-notes').onclick=()=>toggle('notes');$('b-ov').onclick=()=>toggle('overview');$('b-src').onclick=()=>toggle('sources');$('b-auto').onclick=()=>{unlockOnce();setAuto(!auto)};$('b-help').onclick=()=>toggle('help');
+$('b-fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>toast('Full screen is not available here'))}catch(e){toast('Full screen is not available here')}};
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key;const modal=['overview','sources','help'].some(id=>!$(id).hidden);
+  if(k==='Escape'){['overview','sources','help'].forEach(id=>$(id).hidden=true);hideTip();return}
+  if(modal&&!['o','O','s','S','?'].includes(k))return;
+  if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(k)){if((k==='Enter'||k===' ')&&e.target.closest&&e.target.closest('button,a'))return;e.preventDefault();if(!e.repeat)next()}
+  else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)){e.preventDefault();if(!e.repeat)back()}
+  else if(k==='Home')jump(0);else if(k==='End')jump(SCENES.length-1);
+  else if(k==='f'||k==='F')$('b-fs').onclick();else if(k==='a'||k==='A')$('b-auto').onclick();else if(k==='m'||k==='M')$('b-snd').onclick();
+  else if(k==='n'||k==='N')toggle('notes');else if(k==='o'||k==='O')toggle('overview');else if(k==='s'||k==='S')toggle('sources');else if(k==='?'||k==='h'||k==='H')toggle('help');
+  else if(k==='.'||k==='b'||k==='B')blackT=blackT?0:1});
+let idleT=0;const wake=()=>{document.body.classList.remove('idle');clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add('idle'),2600)};addEventListener('pointermove',wake);addEventListener('keydown',wake);wake();
+addEventListener('hashchange',()=>{const m=/^#([a-z]+)(?:-(\d+))?$/.exec(location.hash);if(!m)return;const i=SCENES.findIndex(s=>s.id===m[1]);const b=m[2]?+m[2]-1:0;if(i>=0&&(i!==cur||b!==S[cur].beat))jump(i,clamp(b,0,SCENES[i].beats.length-1))});
+addEventListener('resize',resize);
+
+/* Altman quotes under his lights (words scene) */
+(function(){const v=SCENES.find(s=>s.id==='words').full[0];const box=$('altq');box.innerHTML=BY['Sam Altman'].map(r=>`<div class="wq" style="left:${Math.round(sx(v,r.x))}px"><p class="who" style="font-size:16px;margin-bottom:6px">${r.y} <span class="score" style="color:${hcss(r.s)};font-size:14px">${r.s}</span></p><p class="q">“${esc(r.q)}”</p><p class="cite"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t.split('(')[0].slice(0,46))}</a></p></div>`).join('')})();
+(function(){const chip=n=>`<span class="chip"><i style="color:${hcss(LATEST[n].s)}"></i>${esc(n)}</span>`;$('pause-names').innerHTML=PAUSE.map(chip).join('');$('cais-names').innerHTML=CAIS.map(chip).join('')})();
+nearYou();
+
+/* boot */
+window.__deck={SCENES,S,seek(id,beat=0){const i=SCENES.findIndex(s=>s.id===id);jump(i,beat);const s=S[i];for(let k=0;k<=beat;k++){s.p[k]=1;s.since[k]=30}syncDom(i);render()},trans(id,p){const i=SCENES.findIndex(s=>s.id===id);jump(i-1,SCENES[i-1].beats.length-1);S[i-1]=doneState(SCENES[i-1]);go(i);trans.p=p;render()},render,facts:()=>window.__facts};
+resize();
+const m=/^#([a-z]+)(?:-(\d+))?$/.exec(location.hash||'');const si=m?SCENES.findIndex(s=>s.id===m[1]):-1;
+if(si>=0)jump(si,m[2]?clamp(+m[2]-1,0,SCENES[si].beats.length-1):0);else jump(0);
+(document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{});
+requestAnimationFrame(frame);
+setTimeout(()=>{if(!unlocked)document.getElementById('hint').classList.add('gone')},9000);
+})();
+</script>
