@@ -56,6 +56,42 @@
    "year": 2026,
    "query": "\"Andrew Ng\" AI risk 2026 (FAILED: usage limit)",
    "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Andrew Ng\" AI dangers superintelligence 2019",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Andrew Ng\" AI risk existential 2020 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Andrew Ng\" AI safety threat humanity 2021",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Andrew Ng\" AI risk fear 2022 talk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Andrew Ng\" AI extinction risk regulation 2024",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Andrew Ng\" AI risk doom 2026",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -121,7 +157,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+   "notes": "Re-run search ran OK and found nothing usable: only undated or other-year (2017, 2023, 2025+) Ng statements; not back-filled."
   },
   {
    "year": 2020,
@@ -137,7 +173,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+   "notes": "Re-run search ran OK and found nothing usable: only undated or other-year (2017, 2023, 2025+) Ng statements; not back-filled."
   },
   {
    "year": 2021,
@@ -153,7 +189,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+   "notes": "Re-run search ran OK and found nothing usable: only undated or other-year (2017, 2023, 2025+) Ng statements; not back-filled."
   },
   {
    "year": 2022,
@@ -169,7 +205,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+   "notes": "Re-run search ran OK and found nothing usable: only undated or other-year (2017, 2023, 2025+) Ng statements; not back-filled."
   },
   {
    "year": 2023,
@@ -201,7 +237,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search failed (usage limit); no evidence gathered."
+   "notes": "Re-run search ran OK and found nothing usable: only undated or other-year (2017, 2023, 2025+) Ng statements; not back-filled."
   },
   {
    "year": 2025,
@@ -221,19 +257,19 @@
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence found.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search failed (usage limit); no evidence gathered."
+   "evidence_status": "found",
+   "score": 5,
+   "quote": "much more science fiction than science",
+   "publication_date": "2026-09-17",
+   "date_precision": "day",
+   "source_title": "Stocktwits: Google Brain Co-founder Calls AI Extinction Warnings 'More Science Fiction Than Science' As Debate Heats Up",
+   "source_url": "https://stocktwits.com/news-articles/markets/equity/google-brain-co-founder-calls-ai-extinction-warnings-more-science-fiction-than-science-as-debate-heats-up/cZtuKqERB3T",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "In a Bloomberg TV interview Ng again dismisses extinction warnings as science fiction, says the renewed warnings are PR, and urges focus on practical engineering problems. Same stance as 2023.",
+   "confidence": "medium",
+   "contradictions": "Does not claim AI is risk-free; wants practical engineering risks addressed.",
+   "notes": "Secondary coverage of the Bloomberg TV interview (Sept 17, 2026); transcript not opened."
   }
  ]
 }
