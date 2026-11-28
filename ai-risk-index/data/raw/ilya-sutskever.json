@@ -56,6 +56,60 @@
    "year": 2026,
    "query": "\"Ilya Sutskever\" 2026 AI risk (NOT PERFORMED: search budget exhausted)",
    "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Protecting Against AI's Existential Threat\" Sutskever Amodei Wall Street Journal 2017",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2016,
+   "query": "\"Ilya Sutskever\" AI safety risk 2016 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Ilya Sutskever\" 2019 AGI safety risk quote OpenAI",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "Sutskever \"future is going to be good for the AIs regardless\" 2019 iHuman documentary",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Ilya Sutskever\" 2020 AI risk safety interview OpenAI",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Ilya Sutskever\" 2021 AI risk interview dangers AGI",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Ilya Sutskever\" 2022 AI dangers risk statement",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Ilya Sutskever\" 2026 superintelligence safety AI risk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "Ilya Sutskever 2026 testimony OR interview OR talk says AI",
+   "status": "ok",
+   "n_results_useful": 0
   }
  ],
  "records": [
@@ -73,23 +127,23 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Talking Machines interview (Jan 2016, long-term safety remarks ~28min) was surfaced, but snippets/fetch gave no actual statement text; not scored."
+   "notes": "Talking Machines interview (Jan 2016, long-term safety remarks ~28min) was surfaced, but snippets/fetch gave no actual statement text; not scored. Re-run: searched again; Talking Machines post page empty on fetch, Emerj interview (2016-11-24) contained no safety statements by him. Still missing."
   },
   {
    "year": 2017,
    "evidence_status": "found",
    "score": 60,
-   "quote": "Protecting Against AI's Existential Threat",
+   "quote": "How do you create AI that doesn't pose a threat to humanity?",
    "publication_date": "2017-10-18",
    "date_precision": "day",
-   "source_title": "Protecting Against AI's Existential Threat (WSJ op-ed with Dario Amodei)",
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "Co-authored op-ed title frames AI as an existential threat; body text not seen, so score is tentative.",
+   "source_title": "Protecting Against AI's Existential Threat (WSJ op-ed by Sutskever and Dario Amodei, 2017-10-18; republished excerpt, original https://www.wsj.com/amp/articles/protecting-against-ais-existential-threat-1508332313)",
+   "source_url": "https://www.geneticsandsociety.org/article/protecting-against-ais-existential-threat",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Co-authored op-ed frames AI as a potential existential/nightmare-scenario threat to humanity and argues for human-feedback training as mitigation; moderate-high concern, only excerpt seen.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Only the title and date were seen in search results (geneticsandsociety.org listing); WSJ fetch blocked. URL omitted because exact WSJ URL not seen."
+   "notes": "Re-run: properly sourced. Fetched the republished excerpt (title, subtitle 'How to avoid the nightmare scenario of artificial intelligence?', opening question); full WSJ text not seen, so the score stays tentative. Quote is the op-ed's own opening question, co-authored."
   },
   {
    "year": 2018,
@@ -109,19 +163,19 @@
   },
   {
    "year": 2019,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "The future is going to be good for the AIs regardless. It would be nice if it would be good for humans as well.",
+   "publication_date": "2019",
    "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence found.",
+   "source_title": "Truthdig (Emile P. Torres, 2024-03-14) quoting Sutskever's 2019 remark",
+   "source_url": "https://www.truthdig.com/?p=293715",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Implies humans' fate under advanced AI is not assured; moderate concern, casual tone, no explicit catastrophe language.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searches returned only undated or later-year material; not back-filled."
+   "notes": "Re-run: secondary source quoting a 2019 statement; original venue not named in article (links an archive.org video item, possibly a documentary). Original not verified."
   },
   {
    "year": 2020,
@@ -137,7 +191,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searches returned only undated or later-year material; not back-filled."
+   "notes": "Re-run search ran OK and found nothing usable (only later-year material)."
   },
   {
    "year": 2021,
@@ -153,7 +207,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searches returned only undated or later-year material; not back-filled."
+   "notes": "Re-run search ran OK and found nothing usable (only later-year material)."
   },
   {
    "year": 2022,
@@ -169,7 +223,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Feb 9 2022 tweet 'it may be that today's large neural networks are slightly conscious' found, but it is not a statement of danger to humanity; no explicit 2022 risk evidence."
+   "notes": "Feb 9 2022 tweet 'it may be that today's large neural networks are slightly conscious' found, but it is not a statement of danger to humanity; no explicit 2022 risk evidence. Re-run search also found no 2022 risk statement."
   },
   {
    "year": 2023,
@@ -233,7 +287,7 @@
    "justification": "No dated, explicit same-year evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search not performed (web search budget exhausted)."
+   "notes": "Re-run: two searches ran OK; results were only Nov 2025 Dwarkesh interview coverage republished in 2026 and older material. No dated 2026 statement found."
   }
  ]
 }
