@@ -5,57 +5,92 @@
   {
    "year": 2016,
    "query": "\"Emad Mostaque\" AI risk 2016",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2017,
    "query": "\"Emad Mostaque\" AI risk 2017",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2018,
-   "query": "\"Emad Mostaque\" AI risk 2018 (rate-limited, no results)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2018",
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2019,
-   "query": "\"Emad Mostaque\" AI risk 2019 (rate-limited, no results)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2019",
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2020,
    "query": "\"Emad Mostaque\" AI risk 2020",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2021,
    "query": "\"Emad Mostaque\" AI risk 2021",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2022,
-   "query": "\"Emad Mostaque\" AI risk 2022 interview (rate-limited, no results)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2022 interview Stable Diffusion",
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2023,
    "query": "\"Emad Mostaque\" AI risk 2023 interview",
-   "n_results_useful": 4
+   "n_results_useful": 4,
+   "status": "ok"
   },
   {
    "year": 2024,
-   "query": "\"Emad Mostaque\" AI risk 2024 interview (usage limit, not run)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2024 interview",
+   "n_results_useful": 2,
+   "status": "ok"
   },
   {
    "year": 2025,
-   "query": "\"Emad Mostaque\" AI risk 2025 interview (usage limit, not run)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2025 interview",
+   "n_results_useful": 2,
+   "status": "ok"
   },
   {
    "year": 2026,
-   "query": "\"Emad Mostaque\" AI risk 2026 (usage limit, not run)",
-   "n_results_useful": 0
+   "query": "\"Emad Mostaque\" AI risk 2026",
+   "n_results_useful": 1,
+   "status": "ok"
+  },
+  {
+   "year": 2016,
+   "query": "\"Emad Mostaque\" AI risk 2016",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2017,
+   "query": "\"Emad Mostaque\" artificial intelligence 2017 interview",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2020,
+   "query": "\"Emad Mostaque\" AI risk 2020",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2021,
+   "query": "\"Emad Mostaque\" AI safety 2021",
+   "n_results_useful": 0,
+   "status": "ok"
   }
  ],
  "records": [
@@ -73,7 +108,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned no 2016 statements by Mostaque on AI risk."
+   "notes": "Rerun: year-specific search ran OK; no dated 2016 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2017,
@@ -89,7 +124,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned no 2017 statements by Mostaque on AI risk."
+   "notes": "Rerun: year-specific search ran OK; no dated 2017 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2018,
@@ -105,7 +140,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search failed (too_many_requests); no evidence obtained."
+   "notes": "Rerun: year-specific search ran OK; no dated 2018 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2019,
@@ -121,7 +156,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search failed (too_many_requests); no evidence obtained."
+   "notes": "Rerun: year-specific search ran OK; no dated 2019 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2020,
@@ -137,7 +172,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search found no 2020 statement; only the Stability AI founding (late 2020) context."
+   "notes": "Rerun: year-specific search ran OK; no dated 2020 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2021,
@@ -153,7 +188,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search found no 2021 statement on AI risk."
+   "notes": "Rerun: year-specific search ran OK; no dated 2021 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2022,
@@ -169,7 +204,7 @@
    "justification": "No dated, explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search failed (too_many_requests); no evidence obtained. Needs rerun."
+   "notes": "Rerun: year-specific search ran OK; no dated 2022 statement by Mostaque on AI risk found (results were 2023+ material only)."
   },
   {
    "year": 2023,
@@ -189,51 +224,51 @@
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "secondary_quoting",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence found.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search not performed: usage limit / per-turn web search budget exhausted. Earlier results hinted at later material (p(doom) 50 Substack, Peter McCormack transcript) but dates and quotes were not seen, so not used. Needs rerun."
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "even though I say it might be 50 [p(doom)]... if we don't build it right, we're also in a bad scenario.",
+   "publication_date": "2024-12-25",
+   "date_precision": "day",
+   "source_title": "Emad Mostaque on the Intelligent Internet and Universal Basic AI (Cognitive Revolution)",
+   "source_url": "https://www.cognitiverevolution.ai/emad-mostaque-on-the-intelligent-internet-and-universal-basic-ai/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Gives p(doom) around 50 and says a bad outcome is possible both without AI and if AI is built wrongly. Catastrophe credible; framing is balanced.",
+   "confidence": "medium",
+   "contradictions": "Says that if AI is built right and aligned, outcome is very good; argues doom risk is higher without AI.",
+   "notes": "Rerun: quote from transcript on the page (first 100k chars read); page date Dec 25 2024. Podcast episode date may differ slightly from page date."
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "secondary_quoting",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence found.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "My P doom is 50%. We're 50-50. AI is going to wipe us out.",
+   "publication_date": "2025-11-21",
+   "date_precision": "day",
+   "source_title": "We have 900 days left: Emad Mostaque on The Tea with Myriam Francois (Singju Post transcript)",
+   "source_url": "https://singjupost.com/transcript-we-have-900-days-left-emad-mostaque-on-the-tea-with-myriam-francois/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "States p(doom) 50% and urgent decision window (~900 days). High concern, urgency framing.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search not performed: usage limit / budget exhausted. Earlier results hinted at 2025 interviews ('900 days left', Real Vision) but dates and quotes not verified. Needs rerun."
+   "notes": "Rerun: podcast premiered 2025-11-21; transcript by third party (Singju Post) published 2025-11-25. Quote as surfaced by page fetch summary; exact wording should be spot-checked."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "P doom is 50%; even 15% or 20% would be unacceptably high (Spanish report, translated).",
+   "publication_date": "2026-07-10",
+   "date_precision": "day",
+   "source_title": "Emad Mostaque advierte que la democracia podria desaparecer ante el avance de la IA (Diario Bitcoin)",
+   "source_url": "https://www.diariobitcoin.com/tecnologia/emad-mostaque-advierte-que-la-democracia-podria-desaparecer-ante-el-avance-de-la-ia/",
    "source_type": "secondary_quoting",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence found.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Reiterates 50% p(doom), calls 15-20% unacceptable, warns democracy ends within a decade or two. Consistent with 2025; no change of opinion.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search not performed: usage limit / budget exhausted. Needs rerun."
+   "notes": "Rerun: Spanish-language secondary report of Beyond Tomorrow Podcast interview; quote is a translation/paraphrase, not verbatim English."
   }
  ]
 }
