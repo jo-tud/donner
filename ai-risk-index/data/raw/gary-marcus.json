@@ -56,6 +56,66 @@
    "year": 2026,
    "query": "\"Gary Marcus\" AI risk 2026",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "\"Gary Marcus\" artificial intelligence danger risk 2016",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Gary Marcus\" 2018 AI dangers humanity interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Gary Marcus\" 2019 Rebooting AI risks interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2020,
+   "query": "\"Gary Marcus\" 2020 AI risk trust safety interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Gary Marcus\" 2021 AI risks harms warning",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2022,
+   "query": "\"Gary Marcus\" 2022 AI risk misinformation dangers language models",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2024,
+   "query": "\"Gary Marcus\" 2024 AI catastrophic risk interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2025,
+   "query": "\"Gary Marcus\" 2025 AI risk warning interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "Gary Marcus 2025 \"catastrophe\" OR \"dangerous\" AI society regulation Substack",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Gary Marcus\" 2026 AI risk catastrophe interview",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -73,7 +133,7 @@
    "justification": "No dated, explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search run; no 2016 statement on AI risk surfaced."
+   "notes": "Search ran (2026 re-run): only 2014/2017/2018 items surfaced; no dated 2016 statement."
   },
   {
    "year": 2017,
@@ -105,23 +165,23 @@
    "justification": "No dated, explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search + MIT Tech Review page (2018-01-03) checked: Marcus's 2018 output was deep-learning hype critique; 'fresh risk for seriously dashed expectations' concerns an AI winter, not danger to humanity. No on-topic evidence."
+   "notes": "Re-run search ran: only deep-learning critique (Deep Learning: A Critical Appraisal) surfaced; no dated on-topic risk statement."
   },
   {
    "year": 2019,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 25,
+   "quote": "The fact that people are putting so much emphasis on worrying about unlikely scenarios (like robots taking over the world)",
+   "publication_date": "2019-10-21",
+   "date_precision": "day",
+   "source_title": "Forget the Robot Apocalypse, Focus on Building More Useful AI: A Q&A with Gary Marcus",
+   "source_url": "https://behavioralscientist.org/forget-the-robot-apocalypse-focus-on-building-more-useful-ai-a-qa-with-gary-marcus/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence obtained for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search returned only secondary summaries of Rebooting AI (says unreliable AI 'will put people's health and safety at risk'), not Marcus's own words; not usable as quote."
+   "verification": "page_checked",
+   "justification": "Says robot-takeover worry is misplaced; concern is unreliable AI. Low concern about existential risk.",
+   "confidence": "medium",
+   "contradictions": "Rebooting AI (2019) secondary summaries say unreliable AI puts health and safety at risk.",
+   "notes": "Q&A page fetched; date from page. Quote is the opening of a longer answer."
   },
   {
    "year": 2020,
@@ -137,39 +197,39 @@
    "justification": "No dated, explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "notes": "Re-run search ran: only a June 2020 JAMA podcast on AI in medicine (not opened); no dated explicit risk statement found."
   },
   {
    "year": 2021,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "I don't know if the net contribution from AI so far has been positive.",
+   "publication_date": "2021-11-03",
+   "date_precision": "day",
+   "source_title": "Time for an Honest Scientific Discourse on AI & Deep Learning, with Gary Marcus (Carnegie Council)",
+   "source_url": "https://carnegiecouncil.org/media/series/aiei/20211103-honest-scientific-discourse-ai-deep-learning-gary-marcus",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence obtained for this year.",
+   "verification": "page_checked",
+   "justification": "Concern about present social harms from inadequate AI; no existential framing.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "notes": "Podcast page fetched; quote as reported by fetch summary. Also said inadequacies 'are causing a lot of social problems right now'."
   },
   {
    "year": 2022,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence obtained for this year.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 35,
+   "quote": "the cost of that is really going to be devastating to the democratic process",
+   "publication_date": "2022-11-08",
+   "date_precision": "day",
+   "source_title": "Generative A.I. is fun, but don't assume it will lead to AGI (Fortune)",
+   "source_url": "https://www.fortune.com/2022/11/08/generative-a-i-fun-but-dont-assume-will-lead-to-agi",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Warns misinformation at troll-farm scale could devastate democracy; societal harm, not existential.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "notes": "Fortune page fetched. Also Dec 2022 CACM post on LLM misinformation seen only in search snippet."
   },
   {
    "year": 2023,
@@ -189,19 +249,19 @@
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence obtained for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "evidence_status": "found",
+   "score": 45,
+   "quote": "the damage to democracy from Generative AI–produced misinformation",
+   "publication_date": "2024-09-22",
+   "date_precision": "day",
+   "source_title": "Gary Marcus Wants to Tame Silicon Valley (Tech Policy Press)",
+   "source_url": "https://techpolicy.press/gary-marcus-wants-to-tame-silicon-valley",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Lists deepfake fraud, discrimination, democracy damage as present harms; calls doomsday framings a distraction. Serious societal concern, not existential.",
+   "confidence": "medium",
+   "contradictions": "Feb 2024 mailing-list post (snippet only; page returned 503) reportedly says he is not immediately worried about AGI risk but about unreliable widely deployed AI.",
+   "notes": "Page fetched; phrase is a short quote in the interview text."
   },
   {
    "year": 2025,
@@ -217,23 +277,23 @@
    "justification": "No dated, explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "notes": "Two re-run searches ran. Fortune 2025-08-24 page checked: bubble/LLM limits, no risk quote. Axios (Dec 2025) and Naked Capitalism (Nov 2025) pages returned 403, unverified. No usable dated risk quote."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 50,
+   "quote": "So extinction is not likely, but catastrophe might be likely.",
+   "publication_date": "2026-09-29",
+   "date_precision": "day",
+   "source_title": "Self-regulation not enough for AI safety, Gary Marcus says (PBS NewsHour)",
+   "source_url": "https://www.pbs.org/newshour/show/self-regulation-not-enough-for-ai-safety-gary-marcus-says",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence obtained for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+   "verification": "page_checked",
+   "justification": "Catastrophe judged plausible and external regulation needed; extinction deemed unlikely.",
+   "confidence": "medium",
+   "contradictions": "Secondary report (Digg summarizing India Today, Sept 2026) says he put near-term extinction chance 'close to zero'.",
+   "notes": "Page fetched; date from page."
   }
  ]
 }
