@@ -61,40 +61,88 @@
    "year": 2026,
    "query": "\"Eliezer Yudkowsky\" AI risk 2026",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "2016 Eliezer Yudkowsky AI alignment talk Stanford/NYU",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2017,
+   "query": "Yudkowsky 2017 AI risk no fire alarm for AGI",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "Eliezer Yudkowsky 2019 AI risk Vox / Lex Fridman",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "Yudkowsky 2019 AI danger statement 2019 Arbital OR LessWrong OR Twitter",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "Eliezer Yudkowsky 2020 AI risk statement OR interview OR post",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "Yudkowsky MIRI announces new Death With Dignity strategy April 2022 dignity",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2026,
+   "query": "Yudkowsky 2026 AI extinction warning said",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "Eliezer Yudkowsky 2026 interview Yudkowsky said superintelligence treaty",
+   "status": "ok",
+   "n_results_useful": 0
   }
  ],
  "records": [
   {
    "year": 2016,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "Maybe you end up tiling all the galaxies within reach with tiny molecular smiley faces.",
+   "publication_date": "2016-12-28",
+   "date_precision": "day",
+   "source_title": "AI Alignment: Why It's Hard, and Where to Start (MIRI write-up of May 2016 Stanford talk)",
+   "source_url": "https://intelligence.org/2016/12/28/ai-alignment-why-its-hard-and-where-to-start/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence located.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Talk lays out why alignment is hard and misaligned superintelligence could be catastrophic; technical framing, less explicit extinction language than later years.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search surfaced only undated or later material; no confirmed statement from this year (Inadequate Equilibria 2017 is non-AI). Not back-filled."
+   "notes": "Page date is 2016-12-28 (write-up); talk itself was given 2016-05-05 at Stanford. Quote is illustrative of failure mode, score from overall framing."
   },
   {
    "year": 2017,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "there will be no fire alarm that is not an actual running AGI",
+   "publication_date": "2017-10-13",
+   "date_precision": "day",
+   "source_title": "There's No Fire Alarm for Artificial General Intelligence (MIRI)",
+   "source_url": "https://intelligence.org/2017/10/13/fire-alarm/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence located.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Argues AGI risk is real and urgent but society will lack a clear warning signal, so delaying action is dangerous.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search surfaced only undated or later material; no confirmed statement from this year (Inadequate Equilibria 2017 is non-AI). Not back-filled."
+   "notes": "Fetched via WebFetch; short quotes only."
   },
   {
    "year": 2018,
@@ -126,7 +174,7 @@
    "justification": "No dated, explicit same-year evidence located.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No 2019 statement found (only a 2019 Vox profile title seen, not opened)."
+   "notes": "Two 2019 searches ran (OK); no dated, explicit 2019 statement found. Not back-filled."
   },
   {
    "year": 2020,
@@ -142,7 +190,7 @@
    "justification": "No dated, explicit same-year evidence located.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No 2020 statement found."
+   "notes": "2020 search ran (OK); nothing dated 2020 found. Not back-filled."
   },
   {
    "year": 2021,
@@ -162,19 +210,19 @@
   },
   {
    "year": 2022,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 95,
+   "quote": "It's obvious at this point that humanity isn't going to solve the alignment problem, or even try very hard, or even go out with much of a fight.",
+   "publication_date": "2022-04-02",
+   "date_precision": "day",
+   "source_title": "MIRI announces new \"Death With Dignity\" strategy (LessWrong, via GreaterWrong mirror)",
+   "source_url": "https://www.greaterwrong.com/posts/j9Q8bRmwCgXRYAgcJ/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence located.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Known from memory that 'Death With Dignity' post (April 2022) exists, but it could not be verified: search budget exhausted and LessWrong page fetch returned no body text. Left missing per protocol. Search tool returned usage-limit/budget errors for this year's query, so evidence comes from WebFetch of a URL surfaced in other years' results."
+   "verification": "page_checked",
+   "justification": "Declares survival very unlikely and reframes goal as dying with dignity; extreme pessimism consistent with 2021.",
+   "confidence": "medium",
+   "contradictions": "Posted around April 1; title and some answers are April Fools framing per commenters, but substance reportedly serious.",
+   "notes": "Verified via GreaterWrong mirror (LessWrong page previously empty). Date shown on mirror: 2 April 2022. Quote joins tl;dr text across lines as fetched."
   },
   {
    "year": 2023,
@@ -238,7 +286,7 @@
    "justification": "No dated, explicit same-year evidence located.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "2026 query errored (usage limit); no 2026 evidence checked."
+   "notes": "Two 2026 searches ran (OK); only undated/secondary or 2025-repackaged material; no dated direct Yudkowsky quote verified (Axios 2026-09 403; Digg item undated). Left missing."
   }
  ]
 }

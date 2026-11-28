@@ -56,6 +56,42 @@
    "year": 2026,
    "query": "\"Max Tegmark\" AI risk 2026 (usage limit, no results)",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "\"Max Tegmark\" AI risk 2016 superintelligence safety talk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Max Tegmark\" AI risk 2019 podcast",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Max Tegmark\" AI risk 2020 existential",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Max Tegmark\" AI risk 2021 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Max Tegmark\" AI risk 2025 superintelligence statement",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2026,
+   "query": "\"Max Tegmark\" AI risk 2026",
+   "status": "ok",
+   "n_results_useful": 2
   }
  ],
  "records": [
@@ -73,7 +109,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned no clearly dated 2016 statement; only a Oct 2015 Scientific American piece and undated items (not back-filled)."
+   "notes": "Re-run search ran OK (year-specific query) and found nothing usable: no dated, explicit statement from 2016; undated/other-year items not back-filled."
   },
   {
    "year": 2017,
@@ -121,7 +157,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated 2019 evidence surfaced."
+   "notes": "Re-run search ran OK (year-specific query) and found nothing usable: no dated, explicit statement from 2019; undated/other-year items not back-filled. A snippet-listed Jan 2019 podcast entry could not be verified."
   },
   {
    "year": 2020,
@@ -137,7 +173,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated 2020 evidence surfaced."
+   "notes": "Re-run search ran OK (year-specific query) and found nothing usable: no dated, explicit statement from 2020; undated/other-year items not back-filled."
   },
   {
    "year": 2021,
@@ -153,7 +189,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search for this year hit rate limit and returned no results; not researched."
+   "notes": "Re-run search ran OK (year-specific query) and found nothing usable: no dated, explicit statement from 2021; undated/other-year items not back-filled."
   },
   {
    "year": 2022,
@@ -205,35 +241,35 @@
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence found for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search hit usage limit and returned no results; not researched."
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "95% of Americans don't want a race to superintelligence, and experts want to ban it.",
+   "publication_date": "2025-10-22",
+   "date_precision": "day",
+   "source_title": "AI superintelligence: Richard Branson, Prince Harry call for pause (Fortune)",
+   "source_url": "https://fortune.com/2025/10/22/ai-superintelligence-richard-branson-prince-harry-call-for-pause/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "As FLI president he fronted the Oct 2025 statement calling for a prohibition on superintelligence development until safe; implies high concern about catastrophic outcomes though quote is policy/polling-focused.",
+   "confidence": "medium",
+   "contradictions": "Web Summit Lisbon 2025 talk described as optimistic about controllable, specialized AI (snippet only).",
+   "notes": "Re-run: search OK; Fortune page fetched. Quote is policy-focused."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "we might lose control over what's happening here on Earth.",
+   "publication_date": "2026-07-30",
+   "date_precision": "day",
+   "source_title": "Max Tegmark (Democracy Now)",
+   "source_url": "https://democracynow.org/2026/7/30/max_tegmark",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence found for this year.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Warns of loss of control to superintelligent AI; snippets also report Aug 2026 'suicide race' remark (secondary, not opened). Consistent with prior high concern.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search hit usage limit and returned no results; not researched."
+   "notes": "Re-run: search OK; page fetched via WebFetch summary, quote is a fragment."
   }
  ]
 }
