@@ -5,57 +5,145 @@
   {
    "year": 2016,
    "query": "\"Sam Altman\" AI risk existential 2016 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2017,
    "query": "\"Sam Altman\" AI risk 2017 superhuman machine intelligence",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2018,
    "query": "\"Sam Altman\" AI danger humanity 2018 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2019,
    "query": "\"Sam Altman\" AI risk 2019 OpenAI safety quote",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2020,
    "query": "\"Sam Altman\" AI risk 2020 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2021,
    "query": "\"Sam Altman\" AI risk 2021 AGI dangers",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2022,
    "query": "\"Sam Altman\" AI risk 2022 interview lights out",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2023,
    "query": "\"Sam Altman\" AI risk 2023 Senate testimony extinction",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2024,
    "query": "\"Sam Altman\" AI risk 2024 interview superintelligence",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2025,
    "query": "\"Sam Altman\" AI risk 2025 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
   },
   {
    "year": 2026,
    "query": "\"Sam Altman\" AI risk 2026 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "failed"
+  },
+  {
+   "year": 2016,
+   "query": "\"Sam Altman\" AI risk 2016 interview superintelligence danger",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2017,
+   "query": "\"Sam Altman\" 2017 AI dangers humanity OpenAI said",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2018,
+   "query": "\"Sam Altman\" 2018 artificial intelligence risk interview Y Combinator",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2019,
+   "query": "\"Sam Altman\" 2019 OpenAI AGI risk \"could go wrong\" OR \"existential\" statement",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2020,
+   "query": "\"Sam Altman\" 2020 AI risk interview OpenAI safety",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2021,
+   "query": "\"Sam Altman\" 2021 AGI dangers interview OpenAI",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2022,
+   "query": "\"Sam Altman\" 2022 AI risk \"lights out\" OR \"bad\" OR \"scary\" interview",
+   "status": "ok",
+   "n_results_useful": 0,
+   "rerun": true
+  },
+  {
+   "year": 2023,
+   "query": "\"Sam Altman\" May 2023 Senate testimony \"significant harm to the world\" AI",
+   "status": "ok",
+   "n_results_useful": 1,
+   "rerun": true
+  },
+  {
+   "year": 2024,
+   "query": "\"Sam Altman\" 2024 AI risk superintelligence interview \"thousand days\" OR \"safety\" statement",
+   "status": "ok",
+   "n_results_useful": 1,
+   "rerun": true
+  },
+  {
+   "year": 2025,
+   "query": "\"Sam Altman\" 2025 AI risk interview said humanity danger",
+   "status": "ok",
+   "n_results_useful": 1,
+   "rerun": true
+  },
+  {
+   "year": 2026,
+   "query": "\"Sam Altman\" 2026 AI risk \"unacceptable\" 10% interview",
+   "status": "ok",
+   "n_results_useful": 1,
+   "rerun": true
   }
  ],
  "records": [
@@ -73,7 +161,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran. Only a secondary snippet (CNN quoting a 2016 New Yorker profile: 'I prep for survival', listing 'A.I. that attacks us') appeared, with no CNN/New Yorker URL in results, so it cannot be cited. Not scored."
+   "notes": "Re-run search ran OK; no dated 2016 Altman statement found (results were 2015/2023+). Still missing."
   },
   {
    "year": 2017,
@@ -89,7 +177,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran; no 2017 Altman statement found (only his 2015 blog posts, which must not be back-filled)."
+   "notes": "Re-run search ran OK; no 2017 statement found. Still missing."
   },
   {
    "year": 2018,
@@ -105,7 +193,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran; no 2018 statement found."
+   "notes": "Re-run search ran OK; only Feb 2018 Masters of Scale / Nov 2018 YC podcast, snippets showed no AI-risk content. Still missing."
   },
   {
    "year": 2019,
@@ -121,7 +209,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran; no dated 2019 statement on AI risk found (TechCrunch 2019-05-18 interview appeared but snippet showed no risk content)."
+   "notes": "Re-run search ran OK; no dated 2019 AI-risk statement found. Still missing."
   },
   {
    "year": 2020,
@@ -137,7 +225,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned error too_many_requests; no evidence gathered."
+   "notes": "Re-run search ran OK (earlier attempt had errored); no 2020 statement found. Still missing."
   },
   {
    "year": 2021,
@@ -153,7 +241,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "notes": "Re-run search ran OK; April 2021 TED Interview page opened but contains no Altman risk quotes (description only). Still missing."
   },
   {
    "year": 2022,
@@ -169,71 +257,71 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "notes": "Re-run search ran OK; no 2022 statement found ('lights out' is Jan 2023). Still missing."
   },
   {
    "year": 2023,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence obtained.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "If this technology goes wrong, it can go quite wrong.",
+   "publication_date": "2023-05-16",
+   "date_precision": "day",
+   "source_title": "Father of ChatGPT: AI could \"go quite wrong\" (CBS News)",
+   "source_url": "https://www.cbsnews.com/news/sam-altman-senate-chatgpt-ai-could-go-quite-wrong",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Senate testimony: warns of 'significant harm to the world', calls for regulation and a new agency. High concern, catastrophic outcomes credible but not explicitly existential in this quote.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "notes": "Quote confirmed on CBS page; hearing 2023-05-16. Other 2023 statements (e.g. 'lights-out' StrictlyVC Jan 2023, CAIS extinction statement May 2023) seen only in search snippets and not used."
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence obtained.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 60,
+   "quote": "very subtle societal misalignments",
+   "publication_date": "2024-02-13",
+   "date_precision": "day",
+   "source_title": "Sam Altman on AI 'subtle societal misalignments' (Fortune)",
+   "source_url": "https://fortune.com/2024/02/13/sam-altman-openai-ai-subtle-societal-misalignments-killer-robots/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "At World Governments Summit, Altman says through no ill intention 'things just go horribly wrong' and calls for international regulation; emphasis shifts to subtle societal harms rather than killer robots. Change of emphasis, not of opinion.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "notes": "Short phrase quotes only; Fortune says 'killer robots' wording is the reporter's."
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "I worry more about people using AI to do bad things than the AI deciding to do bad things on its own",
+   "publication_date": "2025-07-25",
+   "date_precision": "day",
+   "source_title": "What keeps OpenAI CEO Sam Altman up at night (Business Today)",
+   "source_url": "https://www.businesstoday.in/technology/news/story/what-keeps-openai-ceo-sam-altman-up-at-night-ai-misuse-not-terminators-486253-2025-07-25",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Moderate-to-significant concern focused on misuse; also 'guardrails as we go'. Emphasis on misuse over rogue AI.",
+   "confidence": "medium",
+   "contradictions": "Downplays rogue-AI scenarios; stresses benefits.",
+   "notes": "Date is article publication; podcast date not given on page and sources disagree on which podcast (Theo Von vs other). Fortune 2025-07-24 page opened but had no usable risk quotes."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "We need to act such that we are not taking any of those numbers of risk, and I believe we can.",
+   "publication_date": "2026-09-13",
+   "date_precision": "day",
+   "source_title": "OpenAI's Altman won't do IPO this year, calls AI extinction risk 'unacceptable' (Reuters via Khaleej Times)",
+   "source_url": "https://www.khaleejtimes.com/business/openais-altman-wont-do-ipo-this-year-calls-ai-extinction-risk-unacceptable",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Responding to a ~10% chance-of-killing-everyone figure, says such risk must not be taken; Fortune (2026-09-12) reports he said no gamble with humanity is OK and he'd pause AI if needed, and delays IPO over safety. High concern, catastrophic outcomes credible.",
+   "confidence": "medium",
+   "contradictions": "Says he does not know how such a number could be estimated and believes risk can be avoided.",
+   "notes": "'Unacceptable' is the article's wording, not Altman's. Remarks made 2026-09-12 (Fortune interview), published 09-13."
   }
  ]
 }

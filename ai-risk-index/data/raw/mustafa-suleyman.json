@@ -5,32 +5,110 @@
   {
    "year": 2016,
    "query": "\"Mustafa Suleyman\" AI risk safety 2016 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2017,
    "query": "\"Mustafa Suleyman\" AI risk ethics 2017 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2018,
    "query": "\"Mustafa Suleyman\" AI risk 2018 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2019,
    "query": "\"Mustafa Suleyman\" AI risk 2019 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2020,
    "query": "\"Mustafa Suleyman\" AI risk 2020 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2021,
    "query": "\"Mustafa Suleyman\" AI risk 2021 interview",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2016,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk safety 2016 interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2017,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk ethics 2017 interview",
+   "status": "ok",
    "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk 2018 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk 2019 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk 2020 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "(rerun) \"Mustafa Suleyman\" AI risk 2021 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Mustafa Suleyman\" AI risk 2022 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Mustafa Suleyman\" AI risk 2023 interview",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2024,
+   "query": "\"Mustafa Suleyman\" AI risk 2024 interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2024,
+   "query": "Mustafa Suleyman 2024 \"containment\" OR \"existential\" OR \"dark scenarios\" quote TED Microsoft AI",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Mustafa Suleyman\" AI risk 2026 interview",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2025,
+   "query": "\"Mustafa Suleyman\" AI risk 2025 interview",
+   "status": "ok",
+   "n_results_useful": 2
   }
  ],
  "records": [
@@ -48,7 +126,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled. A TechCrunch piece (2016-12-05, page checked) had Suleyman on bias in AI systems and general AI being far off, with no statement on risk to humanity; not scored."
   },
   {
    "year": 2017,
@@ -64,7 +142,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled."
   },
   {
    "year": 2018,
@@ -80,7 +158,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill. Only a Bloomberg 2018-05-23 headline ('Silicon Valley Must Consider Tech Ethics, DeepMind Chief Says') surfaced, paywalled and not about humanity-level risk."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled. Only a Bloomberg 2018-05-23 tech-ethics headline (paywalled, not humanity-level) surfaced."
   },
   {
    "year": 2019,
@@ -96,7 +174,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled."
   },
   {
    "year": 2020,
@@ -112,7 +190,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled."
   },
   {
    "year": 2021,
@@ -128,7 +206,7 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit statement from this year found in year-specific search; results were dominated by 2023+ material, not used to back-fill."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled."
   },
   {
    "year": 2022,
@@ -144,23 +222,23 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Year-specific WebSearch could not be completed: search usage limit/budget was exhausted before this year's query ran. Not back-filled from other years."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled."
   },
   {
    "year": 2023,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No evidence collected for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Year-specific WebSearch could not be completed: search usage limit/budget was exhausted before this year's query ran. Not back-filled from other years. Other-year queries surfaced Axios (2023-09-06), NPR (2023-10-11), Fortune (2023-09-19) pages on containment/regulation, but only paraphrased snippets were seen, no verifiable quote; needs a rerun."
+   "evidence_status": "found",
+   "score": 50,
+   "quote": "I just think that the existential-risk stuff has been a completely bonkers distraction",
+   "publication_date": "2023-09-19",
+   "date_precision": "day",
+   "source_title": "Fortune: AI existential risk 'bonkers distraction' (quoting MIT Technology Review interview)",
+   "source_url": "https://fortune.com/2023/09/19/ai-existential-risk-threat-bonkers-distraction-regulation-deepmind-mustafa-suleyman/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Dismisses existential-risk framing as a distraction but says AI needs oversight and containment/regulation; significant risks needing mitigation, so moderate. Emphasis on practical/near-term risk, not a dismissal of serious harm.",
+   "confidence": "medium",
+   "contradictions": "Same period (Axios 2023-09-06, snippets only) he argued AI must be 'contained' lest it slip free of human control and called for licensing; 80,000 Hours snippet says he gives a nontrivial probability to existential threat within a decade.",
+   "notes": "Fortune page opened and quote confirmed; Axios and NPR pages could not be fetched (403/503). Score reflects mixed signals."
   },
   {
    "year": 2024,
@@ -176,39 +254,39 @@
    "justification": "No evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Year-specific WebSearch could not be completed: search usage limit/budget was exhausted before this year's query ran. Not back-filled from other years."
+   "notes": "Rerun: year-specific search ran and found nothing usable (dated, explicit statement on humanity-level AI risk from this year). Results dominated by 2023+ material; not back-filled. Fortune 2024-01-17 (page checked) covers AI as labor-replacing, economic harm only; TED2024 transcript not retrievable. Not scored."
   },
   {
    "year": 2025,
    "evidence_status": "found",
    "score": 70,
-   "quote": "We won't continue to develop a system that has the potential to run away from us",
+   "quote": "Until we can prove that it will remain safe, we won't continue to develop a system that has the potential to run away from us.",
    "publication_date": "2025-12-11",
    "date_precision": "day",
-   "source_title": "Microsoft Executive Vows to Halt AI Work If It Imperils Humanity (Bloomberg)",
+   "source_title": "Bloomberg interview with Mustafa Suleyman, Microsoft AI chief (Q&A; Bloomberg article 'Microsoft Executive Vows to Halt AI Work If It Imperils Humanity')",
    "source_url": "https://www.bloomberg.com/news/articles/2025-12-11/microsoft-executive-vows-to-halt-ai-work-if-it-imperils-humanity",
-   "source_type": "secondary_quoting",
-   "verification": "snippet_only",
-   "justification": "Pledges to halt development of runaway systems, implying credible loss-of-control risk; found only via snippet from a search for another year query, so provisional.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Found incidentally in a 2016-2021 query result snippet, not via a 2025-specific search (that search was blocked by the limit). Page not opened. Rerun recommended."
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Conditional pledge to halt development of systems that could run away from human control, advocating 'humanist superintelligence' and a red line on uncontrollable AI; loss-of-control risk treated as credible and requiring hard limits.",
+   "confidence": "medium",
+   "contradictions": "Optimistic framing of 'humanist superintelligence' as achievable and beneficial.",
+   "notes": "Upgraded from snippet_only. Bloomberg URL returned 403 to WebFetch; the full Q&A text was verified from a PDF mirror (movistarplus.es/comunicacion/wp-content/uploads/2025/12/MICROSOFT-SULEYMAN-IA-BLOOMBERG.pdf) and the exact quote (corrected to the full sentence) appears there. Publication date 2025-12-11 taken from the Bloomberg URL; the PDF has no visible date. Year-specific 2025 search also run."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No evidence collected for this year.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "we're essentially seeding a new silicon species which will no doubt compete with us for resources.",
+   "publication_date": "2026-09-17",
+   "date_precision": "day",
+   "source_title": "AI could create a 'silicon species' that rivals humans, Microsoft chief warns (Euronews, BBC interview)",
+   "source_url": "https://www.euronews.com/next/2026/09/17/ai-could-create-a-silicon-species-that-rivals-humans-microsoft-chief-warns",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Warns autonomous, self-goal-setting AI would compete with humanity for resources and should stay subordinate; catastrophic outcomes credible if built that way. Consistent with 2025 stance, no real change of opinion.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Year-specific WebSearch could not be completed: search usage limit/budget was exhausted before this year's query ran. Not back-filled from other years."
+   "notes": "Euronews page opened; quote is conditional ('if AI systems can act autonomously and set their own goals'). Another 2026-dated item (Next Web, Bloomberg red-line) surfaced with date 2026-09-28 but its content looks like the Dec 2025 interview, not used."
   }
  ]
 }
