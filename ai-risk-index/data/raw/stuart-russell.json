@@ -1,0 +1,239 @@
+{
+ "name": "Stuart Russell",
+ "slug": "stuart-russell",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Stuart Russell\" AI risk 2016 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2017,
+   "query": "\"Stuart Russell\" AI risk 2017 talk superintelligence",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Stuart Russell\" AI risk 2018 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Stuart Russell\" Human Compatible 2019 AI risk quote",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2020,
+   "query": "\"Stuart Russell\" AI risk 2020 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2021,
+   "query": "\"Stuart Russell\" AI risk 2021 Reith Lectures",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2022,
+   "query": "\"Stuart Russell\" AI risk 2022 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Stuart Russell\" AI extinction risk 2023 Senate testimony",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Stuart Russell\" AI risk 2024 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Stuart Russell\" AI risk 2025 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Stuart Russell\" AI risk 2026",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "Our experience with Chernobyl suggests it may be unwise to claim that a powerful technology entails no risks.",
+   "publication_date": "2016-11-02",
+   "date_precision": "day",
+   "source_title": "Yes, We Are Worried About the Existential Risk of Artificial Intelligence (MIT Technology Review, Dafoe & Russell)",
+   "source_url": "https://www.technologyreview.com/s/602776/yes-we-are-worried-about-the-existential-risk-of-artificial-intelligence/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Co-authored op-ed explicitly defending concern about existential risk from AI; framed as risk needing serious attention rather than certain doom.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Co-authored with Allan Dafoe, so quote is joint. Also seen in search snippets only: Berkeley Engineering profile (Sept 2016) and Scientific American June 2016 piece (text not seen)."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "TED2017 talk '3 principles for creating safer AI' (April 2017) and Stanford 'Provably beneficial AI' (March 2017) exist, but only summaries seen; no verbatim Russell quote retrieved. Not scored to avoid inference."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Only a Dec 2018 Human-Compatible AI page announcing a Lex Fridman interview (no Russell quote retrieved; interview's own date unconfirmed)."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "So I think we're going to probably have to have some more catastrophes.",
+   "publication_date": "2019-10-06",
+   "date_precision": "day",
+   "source_title": "An interview with Dr. Stuart Russell, author of Human Compatible (TechCrunch)",
+   "source_url": "https://techcrunch.com/2019/10/06/an-interview-with-dr-stuart-russell-author-of-human-compatible-artificial-intelligence-and-the-problem-of-control",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Interview around Human Compatible release; snippets show he argues superhuman AI could be the 'last event in human history' absent rethinking AI; score based on that framing plus quote on needing catastrophes to spur action.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Quote verified via fetch but is about governmental response; 'last event in human history' framing seen in search snippet summarizing the book, not a direct Russell quote."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "if no one's allowed to talk about the problems, then no one is going to fix them.",
+   "publication_date": "2020-06",
+   "date_precision": "month",
+   "source_title": "#80 - Stuart Russell on the flaws that make today's AI architecture unsafe (80,000 Hours podcast)",
+   "source_url": "https://80000hours.org/podcast/episodes/stuart-russell-human-compatible-ai/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Podcast argues current ML architecture is fundamentally flawed and defends open discussion of AI risk; also FLI podcast with Pinker on existential risk, June 2020. Emphasis consistent with 2019.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Page showed no explicit date; June 2020 inferred from search result and URL context. Quote is about discussing risk, a weaker direct signal of concern level."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "BBC Reith Lectures (Nov-Dec 2021, 'Living With Artificial Intelligence') clearly occurred and focus on existential threats, but fetched page had no verbatim Russell quote; no transcript retrieved."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not completed: WebSearch usage limit reached before this year's query returned results. Needs rerun. (Search results elsewhere hinted at 2023 CNN op-ed, TIME100 AI 2023, WEF Radio Davos on generative AI/pause letter, but CNN fetch returned 451 and none verified.)"
+  },
+  {
+   "year": 2023,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not completed: WebSearch usage limit reached before this year's query returned results. Needs rerun. (Search results elsewhere hinted at 2023 CNN op-ed, TIME100 AI 2023, WEF Radio Davos on generative AI/pause letter, but CNN fetch returned 451 and none verified.)"
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not completed: WebSearch usage limit reached before this year's query returned results. Needs rerun. (Search results elsewhere hinted at 2023 CNN op-ed, TIME100 AI 2023, WEF Radio Davos on generative AI/pause letter, but CNN fetch returned 451 and none verified.)"
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not completed: WebSearch usage limit reached before this year's query returned results. Needs rerun. (Search results elsewhere hinted at 2023 CNN op-ed, TIME100 AI 2023, WEF Radio Davos on generative AI/pause letter, but CNN fetch returned 451 and none verified.)"
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit, usable statement from this year was verified.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not completed: WebSearch usage limit reached before this year's query returned results. Needs rerun. (Search results elsewhere hinted at 2023 CNN op-ed, TIME100 AI 2023, WEF Radio Davos on generative AI/pause letter, but CNN fetch returned 451 and none verified.)"
+  }
+ ]
+}

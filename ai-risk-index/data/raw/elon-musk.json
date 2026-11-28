@@ -1,0 +1,239 @@
+{
+ "name": "Elon Musk",
+ "slug": "elon-musk",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Elon Musk\" AI risk 2016 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Elon Musk\" AI danger 2017 National Governors Association regulation",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Elon Musk\" AI risk 2018 SXSW \"more dangerous than nukes\"",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Elon Musk\" AI risk 2019 Jack Ma debate (search errored: too_many_requests)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Elon Musk\" AI risk 2020 NYT interview smarter than humans",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Elon Musk\" AI risk 2021 interview (usage limit error)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Elon Musk\" AI risk 2022 interview (usage limit error)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Elon Musk\" AI risk 2023 pause letter civilization destruction (usage limit error)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Elon Musk\" AI risk 2024 probability annihilation 20% Abundance Summit (budget exhausted)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Elon Musk\" AI risk 2025 interview (budget exhausted)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Elon Musk\" AI risk 2026 (budget exhausted)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search surfaced only a Fortune Aug 2016 Herzog 'Lo and Behold' teaser (https://fortune.com/2016/08/17/elon-musk-ai-fear-werner-herzog/) with no exact quote seen; left missing. Needs re-check."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "fundamental risk to the existence of human civilization",
+   "publication_date": "2017-07-17",
+   "date_precision": "day",
+   "source_title": "Elon Musk Warns Governors: Artificial Intelligence Poses 'Existential Risk'",
+   "source_url": "https://www.npr.org/sections/thetwo-way/2017/07/17/537686649/elon-musk-warns-governors-artificial-intelligence-poses-existential-risk",
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "Told US governors (NGA, July 2017) AI is a fundamental civilizational risk and urged proactive regulation.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Publication date is the NPR article date; speech was at NGA summer meeting July 2017. Only search-result summary seen, page not opened."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "Mark my words: A.I. is far more dangerous than nukes",
+   "publication_date": "2018-03-13",
+   "date_precision": "day",
+   "source_title": "Elon Musk at SXSW: A.I. is more dangerous than nuclear weapons",
+   "source_url": "https://www.cnbc.com/2018/03/13/elon-musk-at-sxsw-a-i-is-more-dangerous-than-nuclear-weapons.html",
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "SXSW 2018: AI more dangerous than nukes; calls for regulatory body; digital superintelligence is a species-level risk.",
+   "confidence": "medium",
+   "contradictions": "Said narrow AI is not a fundamental species-level risk; only digital superintelligence is.",
+   "notes": "Only search-result summary seen, page not opened."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Secondary reports of July 2020 NYT interview (AI smarter than humans in <5 years) seen, but no explicit risk quote or confirmed URL; left missing. Needs re-check."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence verified for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+  }
+ ]
+}

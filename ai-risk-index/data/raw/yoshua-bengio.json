@@ -1,0 +1,239 @@
+{
+ "name": "Yoshua Bengio",
+ "slug": "yoshua-bengio",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Yoshua Bengio\" AI risk 2016 interview",
+   "n_results_useful": 3
+  },
+  {
+   "year": 2017,
+   "query": "\"Yoshua Bengio\" AI risk 2017 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Yoshua Bengio\" AI risk 2018 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Yoshua Bengio\" AI risk 2019 interview (failed: too_many_requests)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Yoshua Bengio\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Yoshua Bengio\" AI risk 2021 interview (failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Yoshua Bengio\" AI risk 2022 interview (failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Yoshua Bengio\" AI existential risk 2023 blog (failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Yoshua Bengio\" AI risk 2024 interview (failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Yoshua Bengio\" AI risk 2025 LawZero (not performed: budget)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Yoshua Bengio\" AI risk 2026 (not performed: budget)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 25,
+   "quote": "The thing I'm more worried about, in a foreseeable future, is not computers taking over the world.",
+   "publication_date": "2016-01-29",
+   "date_precision": "day",
+   "source_title": "Will Machines Eliminate Us? (MIT Technology Review)",
+   "source_url": "https://www.technologyreview.com/2016/01/29/162084/will-machines-eliminate-us/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Dismisses takeover scenarios as near-term concern but flags misuse (military, manipulative advertising).",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Interview with Will Knight; quote from page fetch summary."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "I consider that one of the greatest dangers is that people either deal with AI in an irresponsible way or maliciously.",
+   "publication_date": "2017-01-19",
+   "date_precision": "day",
+   "source_title": "Yoshua Bengio interview (Future of Life Institute)",
+   "source_url": "https://futureoflife.org/2017/01/18/yoshua-bengio-interview/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Concern focused on misuse/irresponsibility, not existential threat; supports beneficial-AI efforts.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Search snippet gave 2017-01-19 date; URL slug says 01/18."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "Even in a democracy, it's dangerous to have too much power concentrated in a few hands.",
+   "publication_date": "2018-11-17",
+   "date_precision": "day",
+   "source_title": "One of the fathers of AI is worried about its future (MIT Technology Review)",
+   "source_url": "https://www.technologyreview.com/s/612434/one-of-the-fathers-of-ai-is-worried-about-its-future/amp/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Concern about power concentration and military AI (killer robots), not extinction-level.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Fetched summary gave date 2018-11-17."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "found",
+   "score": 40,
+   "quote": "The dangers of abuse, especially by authoritarian governments, are very real.",
+   "publication_date": "2019-04-04",
+   "date_precision": "day",
+   "source_title": "Turing-winning AI researcher warns against secretive research and fake 'self-regulation' (TechCrunch)",
+   "source_url": "https://techcrunch.com/2019/04/04/turing-winning-ai-researcher-warns-against-secretive-research-and-fake-self-regulation/amp/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Stronger, explicit warnings about abuse and need for regulation; still societal misuse rather than existential.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "The year-2019 WebSearch itself failed (too_many_requests); this source surfaced via other queries' results and was page-checked."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search run for 2020 returned only 2019 and 2023+ material; no dated 2020 statement found."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "it's unreasonable to discard the existential risks or, as I prefer to call them, catastrophic risks.",
+   "publication_date": "2023-10-17",
+   "date_precision": "day",
+   "source_title": "AI godfather Yoshua Bengio: We need a humanity defense organization (Bulletin of the Atomic Scientists)",
+   "source_url": "https://thebulletin.org/2023/10/ai-godfather-yoshua-bengio-we-need-a-humanity-defense-organization/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicit existential/catastrophic risk concern, calls for humanity defense organization; real shift from earlier misuse focus.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "No dedicated 2023 query was run to completion; this source was found via another year's results (a 2023 query was not executed). Quote text from fetch summary."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence collected for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "name": "Paul Christiano",
+ "slug": "paul-christiano",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Paul Christiano\" AI risk 2016",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2017,
+   "query": "\"Paul Christiano\" AI risk 2017",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Paul Christiano\" AI risk 2018",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2019,
+   "query": "\"Paul Christiano\" AI risk 2019 interview",
+   "n_results_useful": 3
+  },
+  {
+   "year": 2020,
+   "query": "\"Paul Christiano\" AI risk 2020",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Paul Christiano\" AI risk 2021",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2022,
+   "query": "\"Paul Christiano\" AI doom probability 2022",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Paul Christiano\" AI risk 2023 Bankless podcast",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Paul Christiano\" AI risk 2024 US AI Safety Institute",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Paul Christiano\" AI risk 2025",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Paul Christiano\" AI risk 2026",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 40,
+   "quote": "such systems could also be dangerous if pursuing an incorrect or incomplete goal.",
+   "publication_date": "2016-09-30",
+   "date_precision": "day",
+   "source_title": "Future of Life Institute AI researcher profile: Paul Christiano",
+   "source_url": "https://futureoflife.org/ai-researcher-profile/ai-researcher-paul-christiano/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Concern is framed as accident/misspecified-goal risk to be addressed by research (also co-authored Concrete Problems in AI Safety, June 2016); moderate, not explicitly existential.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Quote from WebFetch of FLI profile; page-level attribution (profile text, possibly paraphrase of Christiano). Date as given by fetch summary."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search found no dated 2017 statement by him on AI risk (only 2017 FLI landscape acknowledgement and undated summaries)."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "found",
+   "score": 50,
+   "quote": "Well there's a 30% chance this is going to be a huge problem,",
+   "publication_date": "2018",
+   "date_precision": "year",
+   "source_title": "80,000 Hours Podcast: Paul Christiano on AI alignment solutions",
+   "source_url": "https://80000hours.org/podcast/episodes/paul-christiano-ai-alignment-solutions/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Treats a serious alignment problem as roughly 30% likely while expecting gradual takeoff; moderate-to-significant concern.",
+   "confidence": "low",
+   "contradictions": "Search summary says he is relatively optimistic, ~10% expected value loss (undated summary).",
+   "notes": "Exact publication date not confirmed on page (Oct 2018 per search result snippet and image path). Quote is a fragment of a longer passage; context of the 30% figure not fully verified (only first 100k chars of transcript read)."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "found",
+   "score": 40,
+   "quote": "Like maybe I think AI alignment per se is like 10% doominess.",
+   "publication_date": "2019-08-13",
+   "date_precision": "day",
+   "source_title": "Conversation with Paul Christiano (AI Impacts)",
+   "source_url": "https://aiimpacts.org/conversation-with-paul-christiano/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Gives rough ~10% doom from alignment failure, said to be a made-up number; also argues for working on it as large, neglected, tractable. Moderate concern.",
+   "confidence": "medium",
+   "contradictions": "Says the number is made up and he is more optimistic than MIRI.",
+   "notes": "Date is conversation date."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "found",
+   "score": 45,
+   "quote": "a failure to align AI maybe makes the future, in my guess 10% or 20% worse, or something like that, in expectation.",
+   "publication_date": "2021-12-02",
+   "date_precision": "day",
+   "source_title": "AXRP Episode 12 - AI Existential Risk with Paul Christiano",
+   "source_url": "https://www.alignmentforum.org/posts/krsjmpDB4kgDq6pdu/axrp-episode-12-ai-existential-risk-with-paul-christiano",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Expected-value loss of 10-20% from misalignment plus other risks discussed; moderate-significant concern, little change from 2019.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Only start of page read via fetch; other AI-risk remarks may exist."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search surfaced only undated or 2023 estimates; no confirmed 2022 dated statement. Not back-filled."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "Probability of an AI takeover: 22%",
+   "publication_date": "2023-04-27",
+   "date_precision": "day",
+   "source_title": "My views on \"doom\" (Paul Christiano)",
+   "source_url": "https://www.lesswrong.com/posts/xWMqsvHapP3nwdSW8/my-views-on-doom",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "22% takeover probability and substantial chance of catastrophe soon after human-level AI; high concern that catastrophic outcomes are credible.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "The 2023 Bankless query hit the usage limit, so source found via the 2022 query results and a direct page fetch. Search snippets also mention a 10-20% takeover figure and ~50% doom remark (Bankless, 2023), not verified."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years. (Search usage limit reached.)"
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years. (Search usage limit reached.)"
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Web search budget exhausted; no search performed for 2026."
+  }
+ ]
+}

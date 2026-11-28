@@ -1,0 +1,239 @@
+{
+ "name": "Sam Altman",
+ "slug": "sam-altman",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Sam Altman\" AI risk existential 2016 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Sam Altman\" AI risk 2017 superhuman machine intelligence",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Sam Altman\" AI danger humanity 2018 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Sam Altman\" AI risk 2019 OpenAI safety quote",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Sam Altman\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Sam Altman\" AI risk 2021 AGI dangers",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Sam Altman\" AI risk 2022 interview lights out",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Sam Altman\" AI risk 2023 Senate testimony extinction",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Sam Altman\" AI risk 2024 interview superintelligence",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Sam Altman\" AI risk 2025 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Sam Altman\" AI risk 2026 interview",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search ran. Only a secondary snippet (CNN quoting a 2016 New Yorker profile: 'I prep for survival', listing 'A.I. that attacks us') appeared, with no CNN/New Yorker URL in results, so it cannot be cited. Not scored."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search ran; no 2017 Altman statement found (only his 2015 blog posts, which must not be back-filled)."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search ran; no 2018 statement found."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search ran; no dated 2019 statement on AI risk found (TechCrunch 2019-05-18 interview appeared but snippet showed no risk content)."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned error too_many_requests; no evidence gathered."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT performed: WebSearch usage/budget limit hit before this query returned results. No evidence gathered; needs re-run."
+  }
+ ]
+}

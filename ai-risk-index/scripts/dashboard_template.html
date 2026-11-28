@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Risk Sentiment Index</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--grid:#e8e8e2;--acc:#2a5db0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161615;--fg:#ececE8;--mut:#9a9a93;--card:#202020;--bd:#363633;--grid:#2c2c2a;--acc:#7aa7ee}}
+:root[data-theme=dark]{--bg:#161615;--fg:#ececE8;--mut:#9a9a93;--card:#202020;--bd:#363633;--grid:#2c2c2a;--acc:#7aa7ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif}
+.wrap{max-width:1300px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:14px}@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:12px}
+.ctl label{display:block;font-size:12px;color:var(--mut);margin-top:8px}
+.ctl select,.ctl input[type=search]{width:100%;padding:5px;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:4px}
+.btns button,.dl button,.dl a{font:inherit;padding:4px 9px;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:4px;cursor:pointer;text-decoration:none;display:inline-block;margin:2px 2px 0 0}
+#people{max-height:420px;overflow:auto;margin-top:8px}
+.p{display:flex;align-items:center;gap:6px;padding:2px 0;cursor:pointer;font-size:13px}.p.off{opacity:.4}
+.sw{width:18px;height:3px;flex:none}.p small{color:var(--mut);margin-left:auto}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--mut);font-size:11px}
+.pt{cursor:pointer}.pt:focus{outline:none;stroke:var(--fg);stroke-width:2}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--bd);padding:6px 8px;border-radius:5px;font-size:12px;display:none;max-width:280px;z-index:9}
+#ev h3{margin:0 0 6px;font-size:15px}#ev blockquote{margin:6px 0;padding-left:10px;border-left:3px solid var(--acc)}
+#ev dl{display:grid;grid-template-columns:130px 1fr;gap:3px 10px;margin:8px 0}#ev dt{color:var(--mut)}#ev dd{margin:0;word-break:break-word}
+.tag{font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid var(--bd)}
+table{border-collapse:collapse;width:100%;font-size:12px}th,td{border-bottom:1px solid var(--bd);padding:4px 6px;text-align:left;vertical-align:top}th{cursor:pointer;position:sticky;top:0;background:var(--card)}
+.tw{max-height:380px;overflow:auto}.miss{color:var(--mut)}
+a{color:var(--acc)}
+</style></head><body><div class="wrap">
+<h1>AI Risk Sentiment Index, 2016–2026</h1>
+<div class="sub">Editorial score (0–100) of publicly expressed concern about AI's dangers to humanity. Not p(doom), not optimism. Click any point for its evidence. Gaps = no dated evidence found (never extrapolated). <span id="gen"></span></div>
+<div class="grid">
+<div class="card ctl">
+ <div class="btns"><button id="all">All</button><button id="none">None</button><button id="top">Top 5 latest</button></div>
+ <label>Find person<input type="search" id="q" placeholder="name…"></label>
+ <label>Years <select id="y0"></select> to <select id="y1"></select></label>
+ <label>Minimum confidence<select id="conf"><option value="">any</option><option value="medium">medium+</option><option value="high">high only</option></select></label>
+ <label>Verification<select id="ver"><option value="">any</option><option value="page_checked">page checked only</option></select></label>
+ <label>Show<select id="miss"><option value="gap">Break lines at gaps</option><option value="join">Connect across gaps (dashed)</option></select></label>
+ <div id="people"></div>
+ <div class="dl" style="margin-top:10px"><button id="csv">Download CSV</button> <a href="data/ai_risk_sentiment.xlsx" download>Excel (.xlsx)</a> <button id="theme">Theme</button></div>
+</div>
+<div>
+ <div class="card"><svg id="chart" viewBox="0 0 860 460" role="img" aria-label="Line chart of concern score by year per person"></svg></div>
+ <div class="card" id="ev" style="margin-top:14px"><i class="miss">Select a point to inspect its evidence.</i></div>
+</div></div>
+<div class="card" style="margin-top:14px"><b>Coverage</b> <span id="cov" class="miss"></span>
+ <div class="tw" style="margin-top:8px"><table id="tbl"></table></div></div>
+</div><div id="tip"></div>
+<script>
+const DATA=/*__DATA__*/null;
+const PAL=['#1f77b4','#d62728','#2ca02c','#ff7f0e','#9467bd','#8c564b','#e377c2','#17becf','#bcbd22','#393b79','#e6550d','#31a354','#756bb1','#636363','#b5cf6b','#ce6dbd','#fd8d3c','#3182bd','#843c39','#7f7f7f'];
+const DASH=['','6 3','2 3'];
+const $=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg';
+const P=DATA.people.map((p,i)=>({...p,color:PAL[i%PAL.length],dash:DASH[Math.floor(i/PAL.length)%3],on:true}));
+const byName=Object.fromEntries(P.map(p=>[p.name,p]));
+const R=DATA.rows;
+$('#gen').textContent='Generated '+DATA.generated+'.';
+const Y=DATA.years;
+for(const s of ['#y0','#y1']){Y.forEach(y=>$(s).add(new Option(y,y)));}$('#y0').value=Y[0];$('#y1').value=Y[Y.length-1];
+const rank={low:1,medium:2,high:3};
+const ok=r=>r.evidence_status==='found'&&(!$('#conf').value||rank[r.confidence]>=rank[$('#conf').value])&&(!$('#ver').value||r.verification===$('#ver').value);
+const W=860,H=460,m={l:40,r:16,t:14,b:30};
+const x=y=>m.l+(y-Y[0])/(Y[Y.length-1]-Y[0])*(W-m.l-m.r),yy=v=>H-m.b-v/100*(H-m.t-m.b);
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||$('#chart')).appendChild(e);return e};
+function draw(){
+ const svg=$('#chart');svg.innerHTML='';const y0=+$('#y0').value,y1=+$('#y1').value;
+ [0,25,50,75,100].forEach(v=>{el('line',{x1:m.l,x2:W-m.r,y1:yy(v),y2:yy(v),stroke:'var(--grid)'});const t=el('text',{x:m.l-6,y:yy(v)+4,'text-anchor':'end'});t.textContent=v});
+ Y.forEach(y=>{const t=el('text',{x:x(y),y:H-10,'text-anchor':'middle'});t.textContent=y;if(y<y0||y>y1)t.style.opacity=.3});
+ const join=$('#miss').value==='join';
+ P.filter(p=>p.on).forEach(p=>{
+  const pts=R.filter(r=>r.name===p.name&&r.year>=y0&&r.year<=y1&&ok(r));
+  let segs=[],cur=[];
+  for(const y of Y.filter(y=>y>=y0&&y<=y1)){const r=pts.find(r=>r.year===y);if(r)cur.push(r);else if(!join){if(cur.length)segs.push(cur);cur=[]}}
+  if(cur.length)segs.push(cur);
+  segs.forEach(s=>{if(s.length>1)el('polyline',{points:s.map(r=>x(r.year)+','+yy(r.concern_score)).join(' '),fill:'none',stroke:p.color,'stroke-width':2,'stroke-dasharray':join?'':p.dash,opacity:.9})});
+  if(join&&pts.length>1)el('polyline',{points:pts.map(r=>x(r.year)+','+yy(r.concern_score)).join(' '),fill:'none',stroke:p.color,'stroke-width':1.6,'stroke-dasharray':'4 4',opacity:.7});
+  pts.forEach(r=>{const c=el('circle',{cx:x(r.year),cy:yy(r.concern_score),r:4.5,fill:p.color,stroke:'var(--card)','stroke-width':1.5,class:'pt',tabindex:0,'aria-label':`${r.name} ${r.year} score ${r.concern_score}`});
+   c.onmouseenter=e=>tip(e,`<b>${r.name}</b> ${r.year}: ${r.concern_score}<br>${r.confidence||''} confidence`);c.onmousemove=e=>tip(e,null);c.onmouseleave=()=>$('#tip').style.display='none';
+   c.onclick=()=>show(r);c.onkeydown=e=>{if(e.key==='Enter')show(r)}});
+ });
+ list();table();
+}
+function tip(e,h){const t=$('#tip');if(h)t.innerHTML=h;t.style.display='block';t.style.left=Math.min(e.clientX+12,innerWidth-300)+'px';t.style.top=e.clientY+12+'px'}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function show(r){const u=/^https?:\/\//.test(r.source_url||'')?`<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_url)}</a>`:'—';
+ $('#ev').innerHTML=r.evidence_status!=='found'?`<h3>${esc(r.name)}, ${r.year}</h3><p class="miss">No dated evidence found. ${esc(r.notes)}</p>`:
+ `<h3>${esc(r.name)}, ${r.year}: <span style="color:${byName[r.name].color}">${r.concern_score}</span> <span class="tag">${esc(r.confidence)} confidence</span> <span class="tag">${esc(r.verification)}</span> <span class="tag">${esc(r.source_type)}</span></h3>
+ <blockquote>“${esc(r.quotation)}”</blockquote><dl><dt>Published</dt><dd>${esc(r.publication_date)} (${esc(r.date_precision)})</dd><dt>Source</dt><dd>${esc(r.source_title)}</dd><dt>URL</dt><dd>${u}</dd>
+ <dt>Why this score</dt><dd>${esc(r.scoring_justification)}</dd><dt>Contradictions</dt><dd>${esc(r.contradictory_statements||'none noted')}</dd>${r.notes?`<dt>Notes</dt><dd>${esc(r.notes)}</dd>`:''}</dl>`}
+function list(){const q=$('#q').value.toLowerCase(),box=$('#people');box.innerHTML='';
+ P.filter(p=>p.name.toLowerCase().includes(q)).forEach(p=>{const n=R.filter(r=>r.name===p.name&&r.evidence_status==='found').length;
+ const d=document.createElement('div');d.className='p'+(p.on?'':' off');d.innerHTML=`<span class="sw" style="background:${p.color}"></span>${esc(p.name)}<small>${n}/${Y.length}</small>`;d.onclick=()=>{p.on=!p.on;draw()};box.appendChild(d)})}
+let sk='name',sd=1;
+function table(){const rows=R.filter(r=>byName[r.name].on&&r.year>=+$('#y0').value&&r.year<=+$('#y1').value).sort((a,b)=>((a[sk]??-1)>(b[sk]??-1)?1:-1)*sd);
+ const cols=[['name','Name'],['year','Year'],['concern_score','Score'],['confidence','Conf.'],['publication_date','Date'],['source_title','Source']];
+ $('#tbl').innerHTML='<tr>'+cols.map(c=>`<th data-k="${c[0]}">${c[1]}</th>`).join('')+'</tr>'+rows.map((r,i)=>`<tr data-i="${R.indexOf(r)}" style="cursor:pointer" class="${r.evidence_status==='found'?'':'miss'}"><td>${esc(r.name)}</td><td>${r.year}</td><td>${r.concern_score??'missing'}</td><td>${esc(r.confidence||'')}</td><td>${esc(r.publication_date||'')}</td><td>${esc(r.source_title||'')}</td></tr>`).join('');
+ $('#tbl').querySelectorAll('th').forEach(h=>h.onclick=()=>{sd=sk===h.dataset.k?-sd:1;sk=h.dataset.k;table()});
+ $('#tbl').querySelectorAll('tr[data-i]').forEach(t=>t.onclick=()=>{show(R[+t.dataset.i]);$('#ev').scrollIntoView({behavior:'smooth',block:'nearest'})})}
+const c=DATA.coverage;$('#cov').textContent=` ${c.found}/${c.cells} person-years with evidence · ${c.pairs_with_search}/${c.searches_required} person-years searched (${c.searches_logged} searches logged) · ${c.page_checked} page-verified`;
+$('#all').onclick=()=>{P.forEach(p=>p.on=true);draw()};$('#none').onclick=()=>{P.forEach(p=>p.on=false);draw()};
+$('#top').onclick=()=>{const last=p=>{const r=R.filter(r=>r.name===p.name&&r.evidence_status==='found').pop();return r?r.concern_score:-1};const t=[...P].sort((a,b)=>last(b)-last(a)).slice(0,5);P.forEach(p=>p.on=t.includes(p));draw()};
+['#y0','#y1','#conf','#ver','#miss'].forEach(s=>$(s).onchange=draw);$('#q').oninput=list;
+$('#theme').onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#161615';r.dataset.theme=d?'light':'dark'};
+$('#csv').onclick=()=>{const k=['name','year','evidence_status','concern_score','quotation','publication_date','date_precision','source_title','source_url','source_type','verification','scoring_justification','confidence','contradictory_statements','notes'];
+ const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const t='﻿'+k.join(',')+'\n'+R.map(r=>k.map(c=>q(r[c])).join(',')).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='ai_risk_sentiment.csv';a.click()};
+draw();
+</script></body></html>

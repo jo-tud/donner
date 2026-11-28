@@ -1,0 +1,239 @@
+{
+ "name": "Yann LeCun",
+ "slug": "yann-lecun",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Yann LeCun\" AI risk existential 2016 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Yann LeCun\" AI danger superintelligence 2017",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2018,
+   "query": "\"Yann LeCun\" AI risk 2018 interview Terminator fears",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Yann LeCun\" AI risk 2019 interview Stuart Russell human compatible",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2020,
+   "query": "\"Yann LeCun\" AI risk 2020 doomsday",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Yann LeCun\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Yann LeCun\" AI risk 2022 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Yann LeCun\" AI existential risk 2023 debate",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Yann LeCun\" AI doom 2024 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Yann LeCun\" AI risk 2025 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Yann LeCun\" AI risk 2026",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned no dated 2016 statement by LeCun (a Muehlhauser reply to a Feb 2016 LeCun Facebook post was mentioned in a snippet but the page could not be read, so no quote was verified)."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 10,
+   "quote": "in terms of general intelligence we're not even close to a rat.",
+   "publication_date": "2017-10-29",
+   "date_precision": "day",
+   "source_title": "Facebook's AI head wants us to stop worrying about Terminators (AV Club)",
+   "source_url": "https://avclub.com/facebooks-ai-head-wants-us-to-stop-worrying-about-termi-1819956945",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Dismisses near/medium-term danger while acknowledging 'real dangers' exist; low concern, long time horizon.",
+   "confidence": "medium",
+   "contradictions": "Acknowledges 'real dangers' in developing AI, but not existential ones.",
+   "notes": "Also WSJ via NYU Tandon, 2017-04-06: 'We're still quite far from building artificial general intelligence, and certainly far from superhuman AI.' Also says 'there's no danger in the immediate or even medium term.'"
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search found no dated 2018 statement; AV Club piece found was dated 2017-10-29 so not used here."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "found",
+   "score": 10,
+   "quote": "Existential threats to humanity have to be explicitly designed as such.",
+   "publication_date": "2019-10-04",
+   "date_precision": "day",
+   "source_title": "Debate on Instrumental Convergence between LeCun, Russell, Bengio, Zador, and More (LessWrong)",
+   "source_url": "https://www.lesswrong.com/posts/WxW6Gc6f2z3mzmqKs/debate-on-instrumental-convergence-between-lecun-russell",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Argues takeover risk is overestimated; no emergent drive to dominate. Consistent dismissal.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Date is the LessWrong post date; individual comment timestamps not shown. Also quoted: 'we are arguing about the sex of angels.' Sci Am op-ed with Zador quoted but undated on the page."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned only 2023-2026 coverage."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 5,
+   "quote": "Will A.I. take over the world? No, this is a projection of human nature on machines.",
+   "publication_date": "2023-06-15",
+   "date_precision": "day",
+   "source_title": "Yann LeCun AI godfather destroy humanity threat (Fortune Europe)",
+   "source_url": "https://fortune.com/europe/2023/06/15/yann-lecun-ai-godfather-destroy-humanity-threat/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicitly calls existential-risk claims 'preposterously ridiculous'; strongest dismissal, same position as earlier years but now more forceful in response to the public debate.",
+   "confidence": "high",
+   "contradictions": null,
+   "notes": "Also: 'And if you realize it's not safe, you just don't build it.'"
+  },
+  {
+   "year": 2024,
+   "evidence_status": "found",
+   "score": 5,
+   "quote": "The smartest among us do not want to dominate the others.",
+   "publication_date": "2024-02-13",
+   "date_precision": "day",
+   "source_title": "Yann LeCun Meta AI interview (TIME)",
+   "source_url": "https://time.com/6694432/yann-lecun-meta-ai-interview",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Rejects takeover scenario as 'preposterous'; no change from 2023.",
+   "confidence": "high",
+   "contradictions": null,
+   "notes": "Page metadata says modified Oct 2026; date used is original publication."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence from this year was found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years. A snippet in a 2017 search mentioned a March 2025 Nvidia GTC remark ('we're going to be their boss') but it was not verified."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "found",
+   "score": 5,
+   "quote": "zero concerns",
+   "publication_date": "2026-10-01",
+   "date_precision": "day",
+   "source_title": "AI godfather Yann LeCun has zero concerns about human extinction, says Anthropic CEO Dario Amodei is deluded (Fortune)",
+   "source_url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Fortune reports he is not worried 'at all' about extinction and that doom warnings harm the public; unchanged stance.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "The quote is the headline paraphrase, not a verbatim direct quote; fetched page gave only paraphrase. The 2026 query itself errored (usage limit); the page was found via other queries."
+  }
+ ]
+}

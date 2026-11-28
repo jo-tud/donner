@@ -1,0 +1,244 @@
+{
+ "name": "Geoffrey Hinton",
+ "slug": "geoffrey-hinton",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Geoffrey Hinton\" AI risk 2016 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2017,
+   "query": "\"Geoffrey Hinton\" AI risk 2017 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Geoffrey Hinton\" AI risk 2018 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Geoffrey Hinton\" AI risk 2019 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Geoffrey Hinton\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Geoffrey Hinton\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Geoffrey Hinton\" AI risk 2022 interview",
+   "n_results_useful": 0,
+   "error": "WebSearch usage limit hit; not performed"
+  },
+  {
+   "year": 2023,
+   "query": "\"Geoffrey Hinton\" AI risk 2023 quits Google warns",
+   "n_results_useful": 0,
+   "error": "WebSearch usage limit hit; not performed"
+  },
+  {
+   "year": 2024,
+   "query": "\"Geoffrey Hinton\" AI risk 2024 Nobel speech extinction",
+   "n_results_useful": 0,
+   "error": "WebSearch usage limit hit; not performed"
+  },
+  {
+   "year": 2025,
+   "query": "\"Geoffrey Hinton\" AI risk 2025 interview",
+   "n_results_useful": 0,
+   "error": "WebSearch usage limit hit; not performed"
+  },
+  {
+   "year": 2026,
+   "query": "\"Geoffrey Hinton\" AI risk 2026 interview",
+   "n_results_useful": 0,
+   "error": "WebSearch budget exhausted; not performed"
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search snippet only: FLI interview with Hinton (2016-03-08) title seen, content unverified; a secondary article says in 2016 Maclean's/TVO interviews he urged caution but expected problems far off - no quote seen. Not scored."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searched; no 2017 risk statement surfaced."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searched; no 2018 risk statement surfaced (only Turing Award mention)."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searched; no 2019 risk statement surfaced."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searched; no 2020 evidence surfaced."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searched; no 2021 evidence surfaced."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Year-specific WebSearch could not run (usage limit). Not back-filled from later opinions."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "I want to talk about a different risk, which is the risk of super intelligent A.I. taking over control from people.",
+   "publication_date": "2023-05-05",
+   "date_precision": "day",
+   "source_title": "PBS NewsHour: 'Godfather of AI' discusses dangers the developing technologies pose to society",
+   "source_url": "https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Explicit post-Google-exit warning about loss of control to superintelligence; catastrophic outcomes credible.",
+   "confidence": "high",
+   "contradictions": null,
+   "notes": "Source found in results of other-year searches; year-specific 2023 search not run (limit). Page opened via WebFetch."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "I think there's a 50-50 chance it will get more intelligent than us in the next 20 years.",
+   "publication_date": "2024-06-14",
+   "date_precision": "day",
+   "source_title": "'50-50 chance' that AI outsmarts humanity, Geoffrey Hinton says (BNN Bloomberg)",
+   "source_url": "https://www.bnnbloomberg.ca/business/economics/2024/06/14/50-50-chance-that-ai-outsmarts-humanity-geoffrey-hinton-says/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Continued high concern with a concrete timeline; quote is about surpassing intelligence, not directly extinction, so slightly lower score.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Year-specific 2024 search not run (limit); found via earlier search result URL. Nobel (Dec 2024) speech not checked."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "Unless you can be very sure that it's not gonna want to kill you when it's grown up, you should worry.",
+   "publication_date": "2025-04-28",
+   "date_precision": "day",
+   "source_title": "'Godfather of AI' says AI is like a cute tiger cub (Fortune)",
+   "source_url": "https://fortune.com/article/geoffrey-hinton-ai-godfather-tiger-cub/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Stresses need to be sure AI will not harm humans; continued high concern.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Year-specific 2025 search not run (limit). Also seen: The Hill 2025-12-28 'more worried' today, quote 'I don't think people are putting enough work into how we can mitigate those scary things.'"
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch budget exhausted; no 2026 search performed."
+  }
+ ]
+}

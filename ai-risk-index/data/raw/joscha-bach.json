@@ -1,0 +1,239 @@
+{
+ "name": "Joscha Bach",
+ "slug": "joscha-bach",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Joscha Bach\" AI risk 2016 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2017,
+   "query": "\"Joscha Bach\" AI risk 2017 superintelligence",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Joscha Bach\" AI risk 2018 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Joscha Bach\" AI risk 2019 Lex Fridman",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Joscha Bach\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Joscha Bach\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Joscha Bach\" AI risk 2022 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Joscha Bach\" AI risk 2023 existential",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Joscha Bach\" AI risk 2024 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Joscha Bach\" AI risk 2025 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Joscha Bach\" AI risk 2026",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 25,
+   "quote": "Even in the long run, making AI safe for humanity may turn out to be the same as making our society safe for humanity.",
+   "publication_date": "2016-03-21",
+   "date_precision": "day",
+   "source_title": "Exploring the Risks of Artificial Intelligence (TechCrunch, Daniel Faggella)",
+   "source_url": "https://techcrunch.com/2016/03/21/exploring-the-risks-of-artificial-intelligence",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Frames AI risk as continuous with existing societal risks (labor economy, pollution, resource exhaustion); not dismissive, but not an existential-takeover framing. Search snippets also state he does not see AI as a high risk on its own.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Quote taken from survey response to the author; secondary outlet directly quoting him."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search found nothing dated 2017."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Only a Singularity Weblog interview (2018-11-14) surfaced; page fetched and contains no AI-risk statements."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No evidence retrieved (search error). Bach was on Lex Fridman in 2019 but no text seen. (search returned too_many_requests error)"
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated 2020 AI-risk evidence found."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No evidence retrieved (search error). (search returned too_many_requests error)"
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Intel (July 2022) and Singularity Weblog (2022-06-15) interviews surfaced but AI-risk content not seen; not verified."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "even the outcome that AGI is going to obliterate humanity in an adversarial act is possible, but it's not super likely.",
+   "publication_date": "2023-09-06",
+   "date_precision": "day",
+   "source_title": "Joscha Bach on how to stop worrying and love AI (The Inside View)",
+   "source_url": "http://theinsideview.ai/joscha",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Acknowledges AGI-caused extinction as possible but unlikely; says he doesn't know why he should fear AGI; concern is more about transitional/societal risks.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Page page_checked (first 100k of 182k chars). Page dated 2023-09-06 per fetch. Also a June 2023 MLST debate with Connor Leahy exists but was not opened."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No evidence retrieved (search failed). (search failed: usage limit)"
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "A Benzinga piece (June 2025) and hvg.hu interview (2025-10-17) surfaced. Benzinga page returned 403; only a search-tool paraphrase (delaying AI is the bigger existential threat) was seen, no verbatim quote. hvg.hu page had no AI-risk statements. Left missing rather than score from a paraphrase."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No evidence retrieved (search budget exhausted). (search not performed: budget exhausted)"
+  }
+ ]
+}

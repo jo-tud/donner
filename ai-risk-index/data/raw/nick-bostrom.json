@@ -1,0 +1,239 @@
+{
+ "name": "Nick Bostrom",
+ "slug": "nick-bostrom",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Nick Bostrom\" AI risk 2016 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2017,
+   "query": "\"Nick Bostrom\" AI risk 2017 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2018,
+   "query": "\"Nick Bostrom\" AI risk 2018 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2019,
+   "query": "\"Nick Bostrom\" AI risk 2019 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2020,
+   "query": "\"Nick Bostrom\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Nick Bostrom\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Nick Bostrom\" AI risk 2022 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2023,
+   "query": "\"Nick Bostrom\" AI risk 2023 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2024,
+   "query": "\"Nick Bostrom\" AI risk 2024 interview (FAILED: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Nick Bostrom\" AI risk 2025 interview (FAILED: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Nick Bostrom\" AI risk 2026 interview (FAILED: usage limit)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Found only paraphrased coverage (Metis Strategy interview 2016-06-27; FT 2016-07-14 describing AI as greatest opportunity and threat) with no direct quote seen in snippets; not scored. Needs follow-up page fetch."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "Biotech, synthetic biology and AI I think are near the top.",
+   "publication_date": "2017-07-20",
+   "date_precision": "day",
+   "source_title": "PBS NewsHour: Invest in future of humanity (Paul Solman interview)",
+   "source_url": "https://www.pbs.org/newshour/economy/invest-future-humanity-swedish-philosopher-nick-bostrom-explains",
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Names machine superintelligence among top sources of catastrophic risk; consistent with existential-risk framing.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Quote as appeared in search summary text, not page-verified; exact wording/context uncertain."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "TWIML podcast ep.181 (2018-09-17) and Real Vision (2018-01-22) exist on AGI/superintelligence risk but no quote seen in snippets."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "a lot to expect",
+   "publication_date": "2019-04-30",
+   "date_precision": "day",
+   "source_title": "Business Insider: AI a greater threat to human existence than climate change",
+   "source_url": "https://businessinsider.in/ai-is-a-greater-threat-to-human-existence-than-climate-change-says-the-oxford-professor-endorsed-by-bill-gates/amp_articleshow/69113219.cms",
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "Reported as saying AI is a bigger threat to human existence than climate change.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Only fragment 'a lot to expect' (about big tech devising ethical frameworks) was quoted; headline claim is paraphrase."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated 2020/2021 statement found in search results."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated 2020/2021 statement found in search results."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Only a Spectator Australia piece (2022-07-09) on machine consciousness; no AI-risk statement seen."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "The concept of existential risk refers to ways that the human story could end prematurely.",
+   "publication_date": "2023-11-10",
+   "date_precision": "day",
+   "source_title": "UnHerd: Nick Bostrom: how AI will lead to tyranny",
+   "source_url": "https://unherd.com/2023/11/nick-bostrom-will-ai-lead-to-tyranny/",
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Discusses existential risk, surveillance/tyranny; a Daily Beast piece says he feared alarmism could be a 'wrecking ball' and that concern was still too low.",
+   "confidence": "medium",
+   "contradictions": "Daily Beast (secondary): worried alarmist rhetoric could damage the future.",
+   "notes": "Definitional quote, not a direct risk-level statement; score editorial."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No usable dated explicit statement obtained.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+  }
+ ]
+}

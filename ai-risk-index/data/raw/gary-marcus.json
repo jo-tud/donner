@@ -1,0 +1,239 @@
+{
+ "name": "Gary Marcus",
+ "slug": "gary-marcus",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Gary Marcus\" AI risk 2016 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Gary Marcus\" AI risk 2017 existential superintelligence",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Gary Marcus\" AI risk 2018 danger",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Gary Marcus\" AI risk 2019 Rebooting AI trust",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Gary Marcus\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Gary Marcus\" AI risk 2021 harms",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Gary Marcus\" AI risk 2022 deep learning wall misinformation",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Gary Marcus\" AI risk 2023 Senate testimony",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Gary Marcus\" AI risk 2024 interview catastrophe",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Gary Marcus\" AI risk 2025 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Gary Marcus\" AI risk 2026",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search run; no 2016 statement on AI risk surfaced."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 35,
+   "quote": "it's not really about how intelligent the machines are; it's about how much power they have ... There's some risk even if they're not that intelligent.",
+   "publication_date": "2017-04-10",
+   "date_precision": "day",
+   "source_title": "Technical.ly Brooklyn: NYU's Gary Marcus, artificial intelligence contrarian",
+   "source_url": "https://technical.ly/brooklyn/2017/04/10/nyu-gary-marcus-artificial-intelligence-contrarian/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Acknowledges real risk from over-empowered machines (control, infrastructure) but not superintelligence/existential framing; moderate-low concern.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Interview quoting Marcus directly; risk type is control/power, not existential."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search + MIT Tech Review page (2018-01-03) checked: Marcus's 2018 output was deep-learning hype critique; 'fresh risk for seriously dashed expectations' concerns an AI winter, not danger to humanity. No on-topic evidence."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned only secondary summaries of Rebooting AI (says unreliable AI 'will put people's health and safety at risk'), not Marcus's own words; not usable as quote."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "Is AI going to kill us all? I don't know, and you don't either ... But it's not 0%. Many, many people could die; civilization could be utterly disrupted.",
+   "publication_date": "2023-03-28",
+   "date_precision": "day",
+   "source_title": "Gary Marcus Substack: AI risk ≠ AGI risk",
+   "source_url": "https://garymarcus.substack.com/p/ai-risk-agi-risk",
+   "verification": "page_checked",
+   "source_type": "primary",
+   "justification": "Says catastrophic outcomes are non-zero and serious, focuses on control and unreliable widely deployed AI ('MAI risk') rather than AGI takeover. Emphasis on near-term misuse; this year found via fetch of a URL surfaced in a 2017 query, not a 2023 query.",
+   "confidence": "medium",
+   "contradictions": "Says 'I am not worried, immediately, about AGI risk.' Also April 2023 TED talk (ted.com) warns of untrustworthy tech integrated 'at such dangerously high speeds' (TED summary, not verbatim quote).",
+   "notes": "Date taken from fetched page. The 2023 search query itself was blocked by quota."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence obtained for this year.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "WebSearch quota exhausted before this year's query could run (error 'usage limit' / budget used up); not back-filled from other years."
+  }
+ ]
+}

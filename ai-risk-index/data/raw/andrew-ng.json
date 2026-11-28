@@ -1,0 +1,239 @@
+{
+ "name": "Andrew Ng",
+ "slug": "andrew-ng",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Andrew Ng\" AI risk 2016 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2017,
+   "query": "\"Andrew Ng\" AI danger 2017 killer robots overpopulation on Mars",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2018,
+   "query": "\"Andrew Ng\" AI risk 2018 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2019,
+   "query": "\"Andrew Ng\" AI risk 2019 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Andrew Ng\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Andrew Ng\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Andrew Ng\" AI risk 2022 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Andrew Ng\" AI extinction risk 2023 (FAILED: usage limit; evidence came from results of other-year searches + WebFetch)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Andrew Ng\" AI risk 2024 regulation extinction (FAILED: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Andrew Ng\" AI risk 2025 interview (FAILED: usage limit; evidence from a result surfaced by an earlier search)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Andrew Ng\" AI risk 2026 (FAILED: usage limit)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 10,
+   "quote": "Worrying about killer robots today is like worrying about overpopulation on Mars.",
+   "publication_date": "2016-03-09",
+   "date_precision": "day",
+   "source_title": "Fortune: Baidu robots AI (Structure Data 2016)",
+   "source_url": "https://fortune.com/2016/03/09/baidu-robots-ai",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicitly dismisses killer-robot/existential concerns as premature; concern shifted to job loss. Consistent with his 2015 line, so no change of opinion.",
+   "confidence": "high",
+   "contradictions": "Foresees AI/robotics taking jobs (near-term societal harm, not humanity-level).",
+   "notes": "Fortune report quoting Ng."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 10,
+   "quote": "I think that the conversation is distracting governments and society from the real ethical issues facing AI... we shouldn't whitewash these issues by talking about things that could be hundreds of years away.",
+   "publication_date": "2017-01-11",
+   "date_precision": "day",
+   "source_title": "TIME: Andrew Ng artificial intelligence 2017",
+   "source_url": "https://time.com/4631730/andrew-ng-artificial-intelligence-2017/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Treats long-term AI threats as a distraction from near-term issues (jobs, honesty). Same stance as 2016.",
+   "confidence": "high",
+   "contradictions": "Names real near-term ethical issues as important.",
+   "notes": "Quote joins two fragments from the page; ellipsis marks the gap. Snippets also show Stanford GSB (Mar 2017) and TechCrunch (Oct 2017) repeating the Mars line, not opened."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "found",
+   "score": 20,
+   "quote": "AI tends to concentrate power in hands of fewer individuals.",
+   "publication_date": "2018-05-29",
+   "date_precision": "day",
+   "source_title": "Synced: Andrew Ng warns of centralized AI power",
+   "source_url": "https://syncedreview.com/2018/05/29/andrew-ng-warns-of-centralized-ai-power/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Low-to-modest concern focused on power concentration and bias, not existential threat; slight emphasis shift, not an opinion change.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Does not address extinction directly. Fortune Oct 2018 Q&A fetched: only job displacement, no risk quote."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search for this year returned no dated Ng statement on AI risk from this year; not back-filled from other years."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 5,
+   "quote": "they're creating fear of AI leading to human extinction.",
+   "publication_date": "2023-10-31",
+   "date_precision": "day",
+   "source_title": "SiliconANGLE: Google Brain founder Andrew Ng says threat of AI causing human extinction is overblown",
+   "source_url": "https://siliconangle.com/2023/10/31/google-brain-founder-andrew-ng-says-threat-ai-causing-human-extinction-overblown/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicitly dismisses extinction risk and accuses big tech of stoking fear; consistent with earlier dismissiveness, now more forceful.",
+   "confidence": "high",
+   "contradictions": "Snippets say he accepts AI is not risk-free (bias, jobs, concentration of power).",
+   "notes": "Snippets (not opened): Bloomberg 'much more science fiction than science'; Senate forum statement says no plausible path to extinction. The 2023 search itself failed (usage limit); source came from other searches."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search failed (usage limit); no evidence gathered."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "found",
+   "score": 15,
+   "quote": "the benefit is so much greater than the harm.",
+   "publication_date": "2025-12-27",
+   "date_precision": "day",
+   "source_title": "NBC News: An AI pioneer says the technology is 'limited' and won't replace humans anytime soon",
+   "source_url": "https://www.nbcnews.com/tech/innovation/andrew-ng-says-ai-limited-wont-replace-humans-anytime-soon-rcna246074",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Low concern; stresses AI limits and benefits exceeding harms. Not explicitly about catastrophic risk.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Quote is about many AI models generally; thin on existential topic. Year-specific search failed (usage limit)."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search failed (usage limit); no evidence gathered."
+  }
+ ]
+}

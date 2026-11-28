@@ -1,0 +1,244 @@
+{
+ "name": "Dario Amodei",
+ "slug": "dario-amodei",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Dario Amodei\" AI risk 2016",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2017,
+   "query": "\"Dario Amodei\" AI safety 2017 interview",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2018,
+   "query": "\"Dario Amodei\" AI risk 2018",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Dario Amodei\" AI risk 2019 OpenAI safety",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Dario Amodei\" AI risk 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Dario Amodei\" AI risk 2021 Anthropic interview (search failed: rate limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Dario Amodei\" AI risk 2022 (search failed: rate limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Dario Amodei\" AI risk 2023 Senate testimony (search failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Dario Amodei\" AI risk 2024 Machines of Loving Grace (search failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Dario Amodei\" AI risk 2025 interview (search failed: usage limit)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Dario Amodei\" AI risk 2026 (search failed: usage limit)",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Dario Amodei\" 2018 OpenAI AI safety statement (search failed: budget exhausted)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "having systems that fail unpredictably is not a good thing... If it does something that is not what we intended for it to do, that can be very harmful.",
+   "publication_date": "2016-08-31",
+   "date_precision": "day",
+   "source_title": "Concrete Problems in AI Safety: Dario Amodei & Seth Baum (FLI transcript)",
+   "source_url": "https://futureoflife.org/2016/08/31/transcript-concrete-problems-ai-safety-dario-amodei-seth-baum/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Concern framed as accident/engineering safety problems, not existential threat; serious enough to write a paper on.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Two quotes joined with ellipsis from the same page."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 40,
+   "quote": "it might be easy for a large amount of harm to be done relatively quickly.",
+   "publication_date": "2017-07",
+   "date_precision": "month",
+   "source_title": "80,000 Hours Podcast #3: Dario Amodei on OpenAI and how AI will change the world for good and ill",
+   "source_url": "https://80000hours.org/podcast/episodes/the-world-needs-ai-researchers-heres-how-to-become-one/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Treats AGI as plausible and safety work as important, with serious harm possible; still measured tone. Jeff Kaufman conversation (2017-07-04) adds 'the sooner you think we might have AGI, the more important this work is.'",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Date inferred from upload path (/uploads/2017/07/) and search snippet saying July 2017; page itself shows no date. Second source: https://www.jefftk.com/p/conversation-with-dario-amodei (page_checked)."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "I think the extreme end of that is concerns about existential risk.",
+   "publication_date": "2023-07-10",
+   "date_precision": "day",
+   "source_title": "Fortune: Anthropic CEO Dario Amodei on AI risks short, medium, long term",
+   "source_url": "https://fortune.com/2023/07/10/anthropic-ceo-dario-amodei-ai-risks-short-medium-long-term/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicitly names existential risk as the end of the autonomy risk spectrum while leading a safety-focused lab. Search snippets (unverified, undated) also cite a '10% or 20%' chance things go wrong.",
+   "confidence": "medium",
+   "contradictions": "Says 'my guess is that things will go really well' (snippet only).",
+   "notes": "Senate testimony (July 2023) could not be read: PDF unreadable."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "Many of the implications of powerful AI are adversarial or dangerous",
+   "publication_date": "2024-10",
+   "date_precision": "month",
+   "source_title": "Machines of Loving Grace (Dario Amodei essay)",
+   "source_url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Essay is deliberately optimistic about benefits while acknowledging dangers; emphasis shift from 2023, not clear opinion change.",
+   "confidence": "medium",
+   "contradictions": "Whole essay emphasizes upside of powerful AI.",
+   "notes": "Only a short quote retrieved via WebFetch summary."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Missing evidence.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "is both plausible and a recipe for existential danger",
+   "publication_date": "2026-01",
+   "date_precision": "month",
+   "source_title": "The Adolescence of Technology (Dario Amodei essay)",
+   "source_url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Essay on autonomy risks calling a scenario a 'recipe for existential danger'; snippets (unverified) quote 'considerably closer to real danger in 2026 than we were in 2023'.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Quote fragment lacks its subject (from WebFetch summary); context not fully seen. Month from fetch summary. A CBS interview (updated 2026-09-14) also quotes him that the industry 'lied' about risks."
+  }
+ ]
+}

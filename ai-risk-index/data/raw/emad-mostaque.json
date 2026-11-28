@@ -1,0 +1,239 @@
+{
+ "name": "Emad Mostaque",
+ "slug": "emad-mostaque",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Emad Mostaque\" AI risk 2016",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Emad Mostaque\" AI risk 2017",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Emad Mostaque\" AI risk 2018 (rate-limited, no results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Emad Mostaque\" AI risk 2019 (rate-limited, no results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Emad Mostaque\" AI risk 2020",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Emad Mostaque\" AI risk 2021",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Emad Mostaque\" AI risk 2022 interview (rate-limited, no results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Emad Mostaque\" AI risk 2023 interview",
+   "n_results_useful": 4
+  },
+  {
+   "year": 2024,
+   "query": "\"Emad Mostaque\" AI risk 2024 interview (usage limit, not run)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Emad Mostaque\" AI risk 2025 interview (usage limit, not run)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Emad Mostaque\" AI risk 2026 (usage limit, not run)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned no 2016 statements by Mostaque on AI risk."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search returned no 2017 statements by Mostaque on AI risk."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search failed (too_many_requests); no evidence obtained."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search failed (too_many_requests); no evidence obtained."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search found no 2020 statement; only the Stability AI founding (late 2020) context."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search found no 2021 statement on AI risk."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search failed (too_many_requests); no evidence obtained. Needs rerun."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "Worst-case scenario is that it proliferates and basically it controls humanity.",
+   "publication_date": "2023-05-14",
+   "date_precision": "day",
+   "source_title": "AI controls humanity in worst case scenario but will probably find us boring, says Stability AI CEO Emad Mostaque",
+   "source_url": "https://fortune.com/2023/05/14/ai-controls-humanity-in-worst-case-scenario-but-will-probably-find-us-boring-says-stability-ai-ceo-emad-mostaque/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Says the labs themselves call AI an existential threat, signed the March 2023 pause letter and CAIS statement (per search summaries), and describes a worst case where AI controls humanity. Catastrophic outcomes credible but he hedges.",
+   "confidence": "medium",
+   "contradictions": "Argues open-source AI is safer and says AI would probably find humans 'boring' rather than destroy them.",
+   "notes": "Quote verified on Fortune page. Other 2023 items (Sky News, PetaPixel, signing of letters) were seen only in search snippets."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not performed: usage limit / per-turn web search budget exhausted. Earlier results hinted at later material (p(doom) 50 Substack, Peter McCormack transcript) but dates and quotes were not seen, so not used. Needs rerun."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not performed: usage limit / budget exhausted. Earlier results hinted at 2025 interviews ('900 days left', Real Vision) but dates and quotes not verified. Needs rerun."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "secondary_quoting",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not performed: usage limit / budget exhausted. Needs rerun."
+  }
+ ]
+}

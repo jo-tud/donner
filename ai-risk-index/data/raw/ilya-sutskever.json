@@ -1,0 +1,239 @@
+{
+ "name": "Ilya Sutskever",
+ "slug": "ilya-sutskever",
+ "searches": [
+  {
+   "year": 2016,
+   "query": "\"Ilya Sutskever\" AI risk safety 2016 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Ilya Sutskever\" AI danger 2017 interview",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Ilya Sutskever\" AI safety 2018 OpenAI",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Ilya Sutskever\" AI risk 2019 interview AGI",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Ilya Sutskever\" AI safety 2020 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Ilya Sutskever\" AI risk 2021 interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Ilya Sutskever\" AI risk 2022 tweet conscious interview",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Ilya Sutskever\" superintelligence alignment 2023 quote (search FAILED: usage limit; evidence came from WebFetch of MIT Tech Review URL seen in other results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Ilya Sutskever\" safe superintelligence 2024 interview (search FAILED: usage limit; evidence from WebFetch of TechCrunch URL seen in other results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Ilya Sutskever\" 2025 AI risk interview (search FAILED: usage limit; evidence from WebFetch of Dwarkesh URL seen in other results)",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Ilya Sutskever\" 2026 AI risk (NOT PERFORMED: search budget exhausted)",
+   "n_results_useful": 0
+  }
+ ],
+ "records": [
+  {
+   "year": 2016,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Talking Machines interview (Jan 2016, long-term safety remarks ~28min) was surfaced, but snippets/fetch gave no actual statement text; not scored."
+  },
+  {
+   "year": 2017,
+   "evidence_status": "found",
+   "score": 60,
+   "quote": "Protecting Against AI's Existential Threat",
+   "publication_date": "2017-10-18",
+   "date_precision": "day",
+   "source_title": "Protecting Against AI's Existential Threat (WSJ op-ed with Dario Amodei)",
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Co-authored op-ed title frames AI as an existential threat; body text not seen, so score is tentative.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Only the title and date were seen in search results (geneticsandsociety.org listing); WSJ fetch blocked. URL omitted because exact WSJ URL not seen."
+  },
+  {
+   "year": 2018,
+   "evidence_status": "found",
+   "score": 50,
+   "quote": "With continued growth in computing power, near-term AGI should be considered a serious possibility and risks should be proactively addressed.",
+   "publication_date": "2018-11-09",
+   "date_precision": "day",
+   "source_title": "Ilya Sutskever at AI Frontiers: Progress towards the OpenAI mission (slides)",
+   "source_url": "https://es.slideshare.net/AIFrontiers/ilya-sutskever-at-ai-frontiers-progress-towards-the-openai-mission",
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "Moderate concern: near-term AGI plausible and risks need proactive handling; no catastrophic language seen.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Quote from search-tool summary of the slide deck; direct fetch failed."
+  },
+  {
+   "year": 2019,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searches returned only undated or later-year material; not back-filled."
+  },
+  {
+   "year": 2020,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searches returned only undated or later-year material; not back-filled."
+  },
+  {
+   "year": 2021,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Searches returned only undated or later-year material; not back-filled."
+  },
+  {
+   "year": 2022,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Feb 9 2022 tweet 'it may be that today's large neural networks are slightly conscious' found, but it is not a statement of danger to humanity; no explicit 2022 risk evidence."
+  },
+  {
+   "year": 2023,
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "It's obviously important that any superintelligence anyone builds does not go rogue. Obviously.",
+   "publication_date": "2023-10-26",
+   "date_precision": "day",
+   "source_title": "Exclusive: Ilya Sutskever, OpenAI's chief scientist, on his hopes and fears for the future of AI",
+   "source_url": "https://www.technologyreview.com/2023/10/26/1082398/exclusive-ilya-sutskever-openais-chief-scientist-on-his-hopes-and-fears-for-the-future-of-ai/",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Co-led Superalignment; says rogue superintelligence is a central concern. Catastrophic outcomes treated as credible.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Quote via WebFetch summary of the interview page; other 2023 material (Superalignment launch, 'AGI will treat us like animals' reports) seen only as titles."
+  },
+  {
+   "year": 2024,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "It's not a bad end result if you have AIs and all they want is to co-exist with us and just to have rights.",
+   "publication_date": "2024-12-13",
+   "date_precision": "day",
+   "source_title": "OpenAI co-founder Ilya Sutskever believes superintelligent AI will be 'unpredictable'",
+   "source_url": "https://techcrunch.com/2024/12/13/openai-co-founder-ilya-sutskever-believes-superintelligent-ai-will-be-unpredictable",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Founded Safe Superintelligence (June 2024) and says superintelligence will be unpredictable and agentic; tone more neutral than alarmist.",
+   "confidence": "medium",
+   "contradictions": "Same article quote frames coexistence with AI as an acceptable outcome.",
+   "notes": "Quote from WebFetch summary; SSI founding seen only in snippets."
+  },
+  {
+   "year": 2025,
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "The whole problem is the power.",
+   "publication_date": "2025-11-25",
+   "date_precision": "day",
+   "source_title": "Ilya Sutskever interview, Dwarkesh Podcast",
+   "source_url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+   "source_type": "primary",
+   "verification": "page_checked",
+   "justification": "Argues superintelligent power is the core problem and wants it capped; high concern, emphasis on power rather than extinction.",
+   "confidence": "medium",
+   "contradictions": null,
+   "notes": "Quotes via WebFetch summary; not read in full context."
+  },
+  {
+   "year": 2026,
+   "evidence_status": "missing",
+   "score": null,
+   "quote": null,
+   "publication_date": null,
+   "date_precision": "year",
+   "source_title": null,
+   "source_url": null,
+   "source_type": "primary",
+   "verification": "snippet_only",
+   "justification": "No dated, explicit same-year evidence found.",
+   "confidence": "low",
+   "contradictions": null,
+   "notes": "Search not performed (web search budget exhausted)."
+  }
+ ]
+}
