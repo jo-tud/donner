@@ -56,6 +56,60 @@
    "year": 2026,
    "query": "\"Joscha Bach\" AI risk 2026",
    "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Joscha Bach\" artificial intelligence danger risk 2017",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Joscha Bach\" AGI danger humanity 2018 talk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Joscha Bach\" 2019 Lex Fridman podcast AI existential risk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Joscha Bach\" 2020 AI safety superintelligence risk interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Joscha Bach\" 2021 AI alignment danger interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2022,
+   "query": "\"Joscha Bach\" 2022 AI risk AGI interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Joscha Bach\" 2024 AI risk doom regulation talk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Joscha Bach\" 2025 AI existential risk \"we don't build AI\" quote",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Joscha Bach\" 2026 AI risk interview",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -77,19 +131,19 @@
   },
   {
    "year": 2017,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
+   "evidence_status": "found",
+   "score": 40,
+   "quote": "already sufficient to lead to irrevocable changes in labor markets, economy, warfare and governance",
+   "publication_date": "2017",
    "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated explicit evidence obtained for this year.",
+   "source_title": "Joscha Bach - Strong AI: Why we should be concerned about something nobody knows how to build (talk at AGI17-adjacent event, Melbourne; Lifeboat Foundation synopsis)",
+   "source_url": "https://lifeboat.com/blog/2022/09/joscha-bach-strong-ai-why-we-should-be-concerned",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Talk title and synopsis frame strong AI as a serious concern (disruption now, humans possibly no longer most intelligent later), though no extinction claim seen.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search found nothing dated 2017."
+   "notes": "Evidence is a talk synopsis on a 2022 Lifeboat repost, not a transcript; year of talk is 2017, exact date unknown; wording may be the event abstract rather than Bach's own speech."
   },
   {
    "year": 2018,
@@ -105,7 +159,7 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Only a Singularity Weblog interview (2018-11-14) surfaced; page fetched and contains no AI-risk statements."
+   "notes": "Re-run search ran OK; found nothing dated 2018 (only the 2017 AGI17-era talk)."
   },
   {
    "year": 2019,
@@ -121,7 +175,7 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No evidence retrieved (search error). Bach was on Lex Fridman in 2019 but no text seen. (search returned too_many_requests error)"
+   "notes": "Re-run search ran OK; nothing dated 2019 found. Lex Fridman #101 appears to be June 2020, not 2019."
   },
   {
    "year": 2020,
@@ -137,23 +191,23 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated 2020 AI-risk evidence found."
+   "notes": "Re-run search ran OK; Lex Fridman #101 (Jun 2020) surfaced but transcript pages were unreadable (403 / wrong page), so no AI-risk text verified."
   },
   {
    "year": 2021,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "If you teach the rocks how to think are the interests of the rocks aligned with ours? ... It's a big danger.",
+   "publication_date": "2021-04-01",
    "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "source_title": "Joscha Bach and Anthony Aguirre on Digital Physics and Moving Towards Beneficial Futures (Future of Life Institute)",
+   "source_url": "https://futureoflife.org/podcast/joscha-bach-and-anthony-aguirre-on-digital-physics-and-moving-towards-beneficial-futures/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated explicit evidence obtained for this year.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Calls misaligned smarter-than-human AI a big danger and says it may not be alignable afterward; also discusses a single unchecked planetary AGI. Not framed as imminent doom.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "No evidence retrieved (search error). (search returned too_many_requests error)"
+   "notes": "Page checked (first 100k of 112k chars). Quote fragments joined with ellipsis."
   },
   {
    "year": 2022,
@@ -169,7 +223,7 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Intel (July 2022) and Singularity Weblog (2022-06-15) interviews surfaced but AI-risk content not seen; not verified."
+   "notes": "Re-run search ran OK; only Intel (consciousness) and Singularity Weblog interviews surfaced, no AI-risk statements seen."
   },
   {
    "year": 2023,
@@ -201,7 +255,7 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No evidence retrieved (search failed). (search failed: usage limit)"
+   "notes": "Re-run search ran OK; nothing dated 2024 found."
   },
   {
    "year": 2025,
@@ -217,23 +271,23 @@
    "justification": "No dated explicit evidence obtained for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "A Benzinga piece (June 2025) and hvg.hu interview (2025-10-17) surfaced. Benzinga page returned 403; only a search-tool paraphrase (delaying AI is the bigger existential threat) was seen, no verbatim quote. hvg.hu page had no AI-risk statements. Left missing rather than score from a paraphrase."
+   "notes": "Re-run search ran OK; only the June 2025 Benzinga paraphrase (page 403, no verbatim quote) and hvg.hu (no risk statements). Left missing."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
+   "evidence_status": "found",
+   "score": 20,
+   "quote": "on the ground, I think AI is a lot safer and more equitable than I thought it would be.",
+   "publication_date": "2026-06-08",
    "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "source_title": "Digital Disruption with Geoff Nielson, Episode #68: Joscha Bach on AGI, consciousness and the evolution of intelligence (Info-Tech)",
+   "source_url": "https://www.infotech.com/digital-disruption/joscha-bach-agi-consciousness-and-the-evolution-of-intelligence",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated explicit evidence obtained for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "No evidence retrieved (search budget exhausted). (search not performed: budget exhausted)"
+   "verification": "page_checked",
+   "justification": "Pushes back on the view that AI is destined to kill everyone, says the story is more complicated and attributes doom narratives partly to incentives.",
+   "confidence": "medium",
+   "contradictions": "Also says 'We are a large ape that is breeding its own successor species', a long-run framing rather than near-term alarm.",
+   "notes": "Date inferred from page label 'Episode #68 06.08.26' (assumed month.day.year)."
   }
  ]
 }
