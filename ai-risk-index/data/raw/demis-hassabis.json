@@ -61,6 +61,48 @@
    "year": 2024,
    "query": "\"Demis Hassabis\" AI risk 2024",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "\"Demis Hassabis\" AI dangers safety 2016",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Demis Hassabis\" AI risk 2017 interview superintelligence",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Demis Hassabis\" AI risk 2019 talk safety",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Demis Hassabis\" AI risk 2020 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Demis Hassabis\" AI risk 2021 DeepMind ethics safety",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Demis Hassabis\" AI risk 2022 AGI warning",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Demis Hassabis\" AI risk 2024 interview",
+   "status": "ok",
+   "n_results_useful": 0
   }
  ],
  "records": [
@@ -78,7 +120,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only undated or other-year items; not back-filled."
+   "notes": "Search returned only undated or other-year items; not back-filled. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2017,
@@ -94,7 +136,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only undated or other-year items; not back-filled."
+   "notes": "Search returned only undated or other-year items; not back-filled. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2018,
@@ -126,7 +168,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only undated or other-year items; not back-filled."
+   "notes": "Search returned only undated or other-year items; not back-filled. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2020,
@@ -142,7 +184,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only undated or other-year items; not back-filled."
+   "notes": "Search returned only undated or other-year items; not back-filled. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2021,
@@ -158,7 +200,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only undated or other-year items; not back-filled."
+   "notes": "Search returned only undated or other-year items; not back-filled. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2022,
@@ -174,7 +216,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "A Time interview reportedly conducted Nov 2022 was published 2023-01-12; counted under 2023, not back-filled to 2022. No 2022-dated statement found."
+   "notes": "A Time interview reportedly conducted Nov 2022 was published 2023-01-12; counted under 2023, not back-filled to 2022. No 2022-dated statement found. Rerun: fresh year-specific search ran OK and found nothing usable."
   },
   {
    "year": 2023,
@@ -206,7 +248,7 @@
    "justification": "No dated, explicit evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch quota exhausted before a 2024 query could run; not researched."
+   "notes": "Rerun search ran OK. Only 2024 hit was Axios 2024-10-21 interview (axios.com/2024/10/21/ai-deepmind-ceo-demis-hassabis), but fetch returned 403 and no explicit risk quote was seen; not used."
   },
   {
    "year": 2025,

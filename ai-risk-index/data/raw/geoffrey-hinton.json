@@ -61,6 +61,54 @@
    "query": "\"Geoffrey Hinton\" AI risk 2026 interview",
    "n_results_useful": 0,
    "error": "WebSearch budget exhausted; not performed"
+  },
+  {
+   "year": 2016,
+   "query": "\"Geoffrey Hinton\" AI dangers humanity 2016",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Geoffrey Hinton\" 2017 interview artificial intelligence dangers weapons",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Geoffrey Hinton\" 2018 AI risk worry robots take over",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Geoffrey Hinton\" 2019 interview superintelligence risk humans",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Geoffrey Hinton\" 2020 interview AI risks concern",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Geoffrey Hinton\" 2021 interview AI dangers humanity",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Geoffrey Hinton\" 2022 interview AI risk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Geoffrey Hinton\" 2026 AI warning interview",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -78,23 +126,23 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search snippet only: FLI interview with Hinton (2016-03-08) title seen, content unverified; a secondary article says in 2016 Maclean's/TVO interviews he urged caution but expected problems far off - no quote seen. Not scored."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing. Earlier snippet-only leads: Search snippet only: FLI interview with Hinton (2016-03-08) title seen, content unverified; a secondary article says in 2016 Maclean's/TVO interviews he urged caution but expected problems far off - no quote seen. Not scored."
   },
   {
    "year": 2017,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 30,
+   "quote": "It would be awful to have someone like Hitler in charge of big fleets of small autonomous drones.",
+   "publication_date": "2017-01-30",
+   "date_precision": "day",
+   "source_title": "Geoff Hinton: \"I'm more concerned about autonomous weapons than about intelligent machines\" (BBVA)",
+   "source_url": "https://bbva.com/en/innovation/geoff-hinton-im-concerned-autonomous-weapons-intelligent-machines",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated explicit evidence found.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Searched; no 2017 risk statement surfaced."
+   "verification": "page_checked",
+   "justification": "Calls autonomous weapons a real danger needing Geneva-style limits, but says worry about machines smarter than us is a long way off; concern about misuse, not existential takeover.",
+   "confidence": "medium",
+   "contradictions": "Says it will be a long time before we need to worry about machines more intelligent than us; much more important things to worry about in the short term.",
+   "notes": "Page shows 'Updated: 30 Jan 2017'; original publication date not shown, so date is the update date. Interview (BBVA), page opened via WebFetch."
   },
   {
    "year": 2018,
@@ -110,7 +158,7 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searched; no 2018 risk statement surfaced (only Turing Award mention)."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing."
   },
   {
    "year": 2019,
@@ -126,7 +174,7 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searched; no 2019 risk statement surfaced."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing."
   },
   {
    "year": 2020,
@@ -142,7 +190,7 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searched; no 2020 evidence surfaced."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing."
   },
   {
    "year": 2021,
@@ -158,7 +206,7 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Searched; no 2021 evidence surfaced."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing."
   },
   {
    "year": 2022,
@@ -174,7 +222,7 @@
    "justification": "No dated explicit evidence found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Year-specific WebSearch could not run (usage limit). Not back-filled from later opinions."
+   "notes": "Year-specific WebSearch re-run (rerun addendum); no dated, explicit same-year statement found (results were 2023+ coverage). Remains missing."
   },
   {
    "year": 2023,
@@ -226,19 +274,19 @@
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated explicit evidence found.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "Even if it's not a bad actor, it may derive subgoals that cause it to want to get rid of people.",
+   "publication_date": "2026-09-26",
+   "date_precision": "day",
+   "source_title": "'Godfather of AI' explains how humanity could end (Fortune, on Atlantic podcast interview)",
+   "source_url": "https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Explicitly describes AI subgoals leading it to want to eliminate people; continued high existential concern, consistent with 2023-2025.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "WebSearch budget exhausted; no 2026 search performed."
+   "notes": "Fortune article dated 2026-09-26 reporting Atlantic podcast interview of 2026-09-24; page opened via WebFetch."
   }
  ]
 }
