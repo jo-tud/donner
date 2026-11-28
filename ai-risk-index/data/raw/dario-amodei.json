@@ -61,6 +61,60 @@
    "year": 2018,
    "query": "\"Dario Amodei\" 2018 OpenAI AI safety statement (search failed: budget exhausted)",
    "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "\"Dario Amodei\" 2018 AI safety OpenAI \"AI and Compute\" OR \"AI safety via debate\"",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2019,
+   "query": "\"Dario Amodei\" 2019 interview AI safety GPT-2 release risk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Dario Amodei\" 2019 OpenAI \"Release Strategies and the Social Impacts of Language Models\" OR podcast OR talk",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Dario Amodei\" 2020 interview OpenAI AI safety scaling risks",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Dario Amodei\" 2021 Anthropic launch AI safety statement",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "Dario Amodei said 2021 podcast OR talk \"Anthropic\" risks of large language models Amodei quoted",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Dario Amodei\" 2022 AI risk Anthropic interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2023,
+   "query": "Dario Amodei written testimony Senate Judiciary July 25 2023 \"Oversight of A.I.\" full text",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2025,
+   "query": "\"Dario Amodei\" 2025 AI risk warning interview \"Anthropic\" CEO",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -98,19 +152,19 @@
   },
   {
    "year": 2018,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 45,
+   "quote": "as systems do more and more of the high-level tasks that humans do, I think the danger will just go up... the amount of damage to society could... eventually be very high.",
+   "publication_date": "2018-06-04",
+   "date_precision": "day",
+   "source_title": "Software Engineering Daily #600: OpenAI: Compute and Safety with Dario Amodei (transcript PDF)",
+   "source_url": "https://softwareengineeringdaily.com/wp-content/uploads/2018/06/SED600-AI-and-Compute.pdf",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "Missing evidence.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Substantial concern about accidents and malicious use, with potential for very high societal damage if systems are not aligned with human values; also says AI could advance very fast. No existential framing.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "notes": "Transcript PDF downloaded and read. Quote is two passages joined with ellipsis; the 'damage to society' sentence is from a separate passage about misaligned automated systems. Episode page: https://softwareengineeringdaily.com/2018/06/04/openai-compute-and-safety-with-dario-amodei"
   },
   {
    "year": 2019,
@@ -126,7 +180,7 @@
    "justification": "Missing evidence.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "notes": "Fresh year-specific search(es) run in re-run; no dated, explicit, usable statement from this year found. Not back-filled from other years. Results were only later retrospectives and disputed secondary claims about GPT-2 (not verifiable)."
   },
   {
    "year": 2020,
@@ -142,7 +196,7 @@
    "justification": "Missing evidence.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "notes": "Fresh year-specific search(es) run in re-run; no dated, explicit, usable statement from this year found. Not back-filled from other years. Results were only later retrospectives."
   },
   {
    "year": 2021,
@@ -158,39 +212,39 @@
    "justification": "Missing evidence.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "notes": "Fresh year-specific search(es) run in re-run; no dated, explicit, usable statement from this year found. Not back-filled from other years. Anthropic launch coverage (TechCrunch 2021-05-28) quotes the company/Daniela Amodei, not a risk statement by Dario."
   },
   {
    "year": 2022,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 60,
+   "quote": "this could be some kind of threat to humanity. So I mean, that's an argument with many steps, but it's one that... seems at least potentially legitimate",
+   "publication_date": "2022-03-04",
+   "date_precision": "day",
+   "source_title": "Daniela and Dario Amodei on Anthropic (FLI Podcast, transcript)",
+   "source_url": "https://futureoflife.org/podcast/daniela-and-dario-amodei-on-anthropic/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "Missing evidence.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Treats existential threat as a legitimate if multi-step argument motivating Anthropic's work; also calls smooth scaling plus unpredictability 'a little disquieting'. Hedged, so below 2023-era statements.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "notes": "Quote verified in page text (ellipsis elides a clause break). Preceding sentence about agency/'really scary' is his paraphrase of the common concern. Podcast recorded in early 2022 (says company founded 'about a year ago')."
   },
   {
    "year": 2023,
    "evidence_status": "found",
    "score": 65,
-   "quote": "I think the extreme end of that is concerns about existential risk.",
-   "publication_date": "2023-07-10",
+   "quote": "what I believe to be extraordinarily grave threats to US national security over the next 2 to 3 years",
+   "publication_date": "2023-07-25",
    "date_precision": "day",
-   "source_title": "Fortune: Anthropic CEO Dario Amodei on AI risks short, medium, long term",
-   "source_url": "https://fortune.com/2023/07/10/anthropic-ceo-dario-amodei-ai-risks-short-medium-long-term/",
-   "source_type": "secondary_quoting",
+   "source_title": "Written Testimony of Dario Amodei, Senate Judiciary Subcommittee on Privacy, Technology, and the Law (July 25, 2023)",
+   "source_url": "https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf",
+   "source_type": "primary",
    "verification": "page_checked",
-   "justification": "Explicitly names existential risk as the end of the autonomy risk spectrum while leading a safety-focused lab. Search snippets (unverified, undated) also cite a '10% or 20%' chance things go wrong.",
-   "confidence": "medium",
+   "justification": "In primary testimony he says most of it covers AI risks, including extraordinarily grave national security threats within 2-3 years (bio misuse), and names existential risk ('a threat to humanity as a whole') as the extreme end of long-term autonomy risk.",
+   "confidence": "high",
    "contradictions": "Says 'my guess is that things will go really well' (snippet only).",
-   "notes": "Senate testimony (July 2023) could not be read: PDF unreadable."
+   "notes": "Upgraded from Fortune secondary quote to primary Senate testimony PDF (downloaded and read; PDF was readable this time). Existential-risk sentence: 'at the extreme end of which is concerns about whether a sufficiently powerful AI, without appropriate safeguards, could be a threat to humanity as a whole – referred to as existential risk.' Previous Fortune URL: https://fortune.com/2023/07/10/anthropic-ceo-dario-amodei-ai-risks-short-medium-long-term/. Score left at 65."
   },
   {
    "year": 2024,
@@ -210,19 +264,19 @@
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
+   "evidence_status": "found",
+   "score": 70,
+   "quote": "There's a 25% chance that things go really, really badly",
+   "publication_date": "2025-09-17",
+   "date_precision": "day",
+   "source_title": "Axios: Amodei on AI: \"There's a 25% chance that things go really, really badly\"",
+   "source_url": "https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent",
+   "source_type": "secondary_quoting",
    "verification": "snippet_only",
-   "justification": "Missing evidence.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "No dated, explicit, verified evidence found; web search budget was exhausted before follow-up queries could be run. Not back-filled from other years."
+   "justification": "Gives a ~25% chance of a very bad outcome at an Axios event, while saying he dislikes the p(doom) framing; high concern but still expects things probably go well.",
+   "confidence": "medium",
+   "contradictions": "Also says he expects a good outcome most likely (75%); dislikes 'p(doom)' term (search summary, unverified).",
+   "notes": "Only the headline/title and search summary seen; Axios page returned 403 and TechRadar/WindowsCentral fetches were truncated. Date from URL path. Also seen: CNN interview takeaways (WRAL, 2025-05-30) quoting 'We have to act now. We can't just sleepwalk into it' (mostly jobs)."
   },
   {
    "year": 2026,

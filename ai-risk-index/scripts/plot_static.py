@@ -37,7 +37,7 @@ for ax, (name, pts) in zip(axs.flat, data):
 fig.suptitle('Publicly expressed concern about AI risk to humanity, 2016–2026', x=.02, ha='left', fontsize=15, fontweight='bold', color=INK, y=.985)
 fig.text(.02, .955, 'Editorial score 0–100 (0 dismisses serious threats · 50 moderate · 100 extreme/urgent). One dated quote per person-year; gaps = no evidence found, never interpolated.',
          fontsize=9.5, color=MUT, ha='left')
-fig.text(.02, .012, f'Filled dot = medium/high confidence; hollow = low confidence or snippet-only. Lines join only consecutive years. {n} of 220 person-years have evidence (PROVISIONAL: research still in progress). Sorted by latest score.',
+fig.text(.02, .012, f'Filled dot = medium/high confidence; hollow = low confidence or snippet-only. Lines join only consecutive years. {n} of 220 person-years have evidence (all 20 research passes complete). Sorted by latest score.',
          fontsize=8.5, color=MUT, ha='left')
 fig.tight_layout(rect=(0, .03, 1, .945))
 fig.savefig(out, dpi=160, facecolor=BG)
