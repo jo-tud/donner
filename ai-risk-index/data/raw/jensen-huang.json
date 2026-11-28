@@ -56,6 +56,66 @@
    "year": 2026,
    "query": "\"Jensen Huang\" AI doomers fear 2026",
    "n_results_useful": 1
+  },
+  {
+   "year": 2016,
+   "query": "\"Jensen Huang\" artificial intelligence dangers 2016 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Jensen Huang\" AI Musk Hawking fear existential 2017",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2018,
+   "query": "Nvidia Jensen Huang 2018 AI ethics safety comments GTC",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2019,
+   "query": "\"Jensen Huang\" 2019 AI \"Terminator\" OR \"killer robots\" OR \"existential\" worry",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "Jensen Huang 2020 interview AI risks responsible AI humanity",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "Jensen Huang 2021 AI risks safety interview Nvidia GTC 2021",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "Jensen Huang 2022 AI risks safety interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "Jensen Huang 2023 ChatGPT AI dangers \"iPhone moment\" safety guardrails interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "Jensen Huang 2024 AI safety risks \"doomers\" OR \"existential\" interview 2024",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "Jensen Huang 2025 AI doomers \"doom\" damage interview Davos OR Rogan OR podcast 2025",
+   "status": "ok",
+   "n_results_useful": 0
   }
  ],
  "records": [
@@ -73,7 +133,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran but returned only 2026 articles; no dated evidence from this year."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2017,
@@ -89,7 +149,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search ran but returned only 2026 articles; no dated evidence from this year."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2018,
@@ -105,7 +165,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found. 2018 results only covered Uber self-driving crash/AV safety, not AI risk to humanity."
   },
   {
    "year": 2019,
@@ -121,7 +181,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2020,
@@ -137,7 +197,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2021,
@@ -153,7 +213,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2022,
@@ -169,7 +229,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2023,
@@ -185,7 +245,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2024,
@@ -201,7 +261,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found."
   },
   {
    "year": 2025,
@@ -217,7 +277,7 @@
    "justification": "No dated evidence found for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search could not be completed (rate limit / usage budget exhausted); no evidence gathered."
+   "notes": "Re-run search executed OK; returned only 2026 articles (plus off-topic items); no dated, explicit same-year statement on AI risk to humanity found. A possible Dec 2025/Jan 2026 No Priors remark was seen but its date was unclear, so not used."
   },
   {
    "year": 2026,
