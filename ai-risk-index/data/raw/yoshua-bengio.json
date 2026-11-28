@@ -25,17 +25,20 @@
   {
    "year": 2020,
    "query": "\"Yoshua Bengio\" AI risk 2020 interview",
-   "n_results_useful": 0
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2021,
-   "query": "\"Yoshua Bengio\" AI risk 2021 interview (failed: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Yoshua Bengio\" AI risk 2021 interview",
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2022,
-   "query": "\"Yoshua Bengio\" AI risk 2022 interview (failed: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Yoshua Bengio\" AI risk 2022 interview",
+   "n_results_useful": 0,
+   "status": "ok"
   },
   {
    "year": 2023,
@@ -44,18 +47,21 @@
   },
   {
    "year": 2024,
-   "query": "\"Yoshua Bengio\" AI risk 2024 interview (failed: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Yoshua Bengio\" AI risk 2024 interview",
+   "n_results_useful": 1,
+   "status": "ok"
   },
   {
    "year": 2025,
-   "query": "\"Yoshua Bengio\" AI risk 2025 LawZero (not performed: budget)",
-   "n_results_useful": 0
+   "query": "\"Yoshua Bengio\" AI risk 2025 LawZero",
+   "n_results_useful": 1,
+   "status": "ok"
   },
   {
    "year": 2026,
-   "query": "\"Yoshua Bengio\" AI risk 2026 (not performed: budget)",
-   "n_results_useful": 0
+   "query": "\"Yoshua Bengio\" AI risk 2026",
+   "n_results_useful": 1,
+   "status": "ok"
   }
  ],
  "records": [
@@ -137,7 +143,7 @@
    "justification": "No dated, explicit evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search run for 2020 returned only 2019 and 2023+ material; no dated 2020 statement found."
+   "notes": "Year-specific WebSearch ran OK (rerun) and returned only 2019 and 2023+ material; no dated 2020 statement found."
   },
   {
    "year": 2021,
@@ -153,7 +159,7 @@
    "justification": "No dated, explicit evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+   "notes": "Year-specific WebSearch ran OK (rerun) and returned only 2019 and 2023+ material; no dated 2021 statement found."
   },
   {
    "year": 2022,
@@ -169,7 +175,7 @@
    "justification": "No dated, explicit evidence collected for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+   "notes": "Year-specific WebSearch ran OK (rerun) and returned only 2019 and 2023+ material; no dated 2022 statement found."
   },
   {
    "year": 2023,
@@ -189,51 +195,51 @@
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence collected for this year.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "large-scale social harms, malicious uses, and an irreversible loss of human control over autonomous AI systems",
+   "publication_date": "2024-09-05",
+   "date_precision": "day",
+   "source_title": "TIME100 AI 2024: Yoshua Bengio (TIME)",
+   "source_url": "https://time.com/7012890/yoshua-bengio-2/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Profile describes his deep concern about catastrophic harms incl. irreversible loss of control; consistent with 2023 level.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+   "notes": "Rerun search OK; page fetched. Quote is the article's paraphrase of his research, not a direct spoken quote."
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence collected for this year.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "deeply concerned by the behaviors that unrestrained agentic AI systems are already beginning to exhibit",
+   "publication_date": "2025-06-03",
+   "date_precision": "day",
+   "source_title": "Yoshua Bengio launches LawZero / warns on dangerous AI behaviors (Fortune)",
+   "source_url": "https://fortune.com/2025/06/03/yoshua-bengio-ai-models-dangerous-behaviors-deception-cheating-lying/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Launched LawZero over deception/self-preservation concerns; other 2025 coverage reports extinction-within-decade warnings (not page-checked).",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+   "notes": "Rerun search OK; page fetched."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence collected for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "WebSearch budget exhausted before a search for this year could run (query returned 'usage limit'/'budget used up'); no evidence gathered. Needs re-run."
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "Not now, but it could become. Intelligence gives power, and power can be weaponised.",
+   "publication_date": "2026-01-19",
+   "date_precision": "day",
+   "source_title": "Davos 2026: Godfather of AI Yoshua Bengio warns that AI 'could become' a weapon of mass destruction (Business Today)",
+   "source_url": "https://www.businesstoday.in/technology/news/story/davos-2026-godfather-of-ai-yoshua-bengio-warns-that-ai-could-become-a-weapon-of-mass-destruction-511577-2026-01-19",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Still high concern (WMD framing, loss of control warnings), though Jan 2026 Fortune reports he is more optimistic about technical fixes: change of emphasis, not of concern.",
+   "confidence": "medium",
+   "contradictions": "Fortune 2026-01-15: says new research shifted his outlook on AI safety 'by a big margin' and is more optimistic (snippet only).",
+   "notes": "Rerun search OK; page fetched."
   }
  ]
 }

@@ -5,57 +5,110 @@
   {
    "year": 2016,
    "query": "\"Nick Bostrom\" AI risk 2016 interview",
-   "n_results_useful": 2
+   "n_results_useful": 2,
+   "status": "ok"
+  },
+  {
+   "year": 2016,
+   "query": "\"Nick Bostrom\" superintelligence risk 2016 said",
+   "status": "ok",
+   "n_results_useful": 1
   },
   {
    "year": 2017,
    "query": "\"Nick Bostrom\" AI risk 2017 interview",
-   "n_results_useful": 2
+   "n_results_useful": 2,
+   "status": "ok"
   },
   {
    "year": 2018,
    "query": "\"Nick Bostrom\" AI risk 2018 interview",
+   "n_results_useful": 2,
+   "status": "ok"
+  },
+  {
+   "year": 2018,
+   "query": "\"Nick Bostrom\" AI existential risk 2018 said",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2018,
+   "query": "Bostrom World Government Summit Dubai 2018 superintelligence \"one shot\"",
+   "status": "ok",
    "n_results_useful": 2
   },
   {
    "year": 2019,
    "query": "\"Nick Bostrom\" AI risk 2019 interview",
-   "n_results_useful": 1
+   "n_results_useful": 1,
+   "status": "ok"
   },
   {
    "year": 2020,
    "query": "\"Nick Bostrom\" AI risk 2020 interview",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2020,
+   "query": "\"Nick Bostrom\" AI risk 2020 podcast OR talk OR paper existential",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "Nick Bostrom 2020 AI existential risk \"2020\" Future of Humanity Institute interview superintelligence",
+   "status": "ok",
    "n_results_useful": 0
   },
   {
    "year": 2021,
    "query": "\"Nick Bostrom\" AI risk 2021 interview",
+   "n_results_useful": 0,
+   "status": "ok"
+  },
+  {
+   "year": 2021,
+   "query": "\"Nick Bostrom\" artificial intelligence 2021 interview risk",
+   "status": "ok",
    "n_results_useful": 0
   },
   {
    "year": 2022,
    "query": "\"Nick Bostrom\" AI risk 2022 interview",
+   "n_results_useful": 1,
+   "status": "ok"
+  },
+  {
+   "year": 2022,
+   "query": "\"Nick Bostrom\" 2022 AI superintelligence existential risk said",
+   "status": "ok",
    "n_results_useful": 1
   },
   {
    "year": 2023,
    "query": "\"Nick Bostrom\" AI risk 2023 interview",
-   "n_results_useful": 2
+   "n_results_useful": 2,
+   "status": "ok"
   },
   {
    "year": 2024,
-   "query": "\"Nick Bostrom\" AI risk 2024 interview (FAILED: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Nick Bostrom\" AI risk 2024 interview Deep Utopia",
+   "status": "ok",
+   "n_results_useful": 1
   },
   {
    "year": 2025,
-   "query": "\"Nick Bostrom\" AI risk 2025 interview (FAILED: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Nick Bostrom\" AI risk 2025 interview superintelligence",
+   "status": "ok",
+   "n_results_useful": 2
   },
   {
    "year": 2026,
-   "query": "\"Nick Bostrom\" AI risk 2026 interview (FAILED: usage limit)",
-   "n_results_useful": 0
+   "query": "\"Nick Bostrom\" AI risk 2026 interview",
+   "status": "ok",
+   "n_results_useful": 2
   }
  ],
  "records": [
@@ -73,39 +126,39 @@
    "justification": "No usable dated explicit statement obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Found only paraphrased coverage (Metis Strategy interview 2016-06-27; FT 2016-07-14 describing AI as greatest opportunity and threat) with no direct quote seen in snippets; not scored. Needs follow-up page fetch."
+   "notes": "Search 'superintelligence risk 2016 said' re-run: only paraphrases (FT 2016-07 'greatest opportunity and greatest threat'); FHI-hosted FT PDF could not be fetched (host blocked). Not scored."
   },
   {
    "year": 2017,
    "evidence_status": "found",
    "score": 70,
-   "quote": "Biotech, synthetic biology and AI I think are near the top.",
+   "quote": "Biotech, synthetic biology and AI I think are near the top. I would also add the unknown.",
    "publication_date": "2017-07-20",
    "date_precision": "day",
    "source_title": "PBS NewsHour: Invest in future of humanity (Paul Solman interview)",
    "source_url": "https://www.pbs.org/newshour/economy/invest-future-humanity-swedish-philosopher-nick-bostrom-explains",
    "source_type": "primary",
-   "verification": "snippet_only",
+   "verification": "page_checked",
    "justification": "Names machine superintelligence among top sources of catastrophic risk; consistent with existential-risk framing.",
-   "confidence": "low",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Quote as appeared in search summary text, not page-verified; exact wording/context uncertain."
+   "notes": "Page fetched; quote and date 2017-07-20 verified."
   },
   {
    "year": 2018,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No usable dated explicit statement obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "TWIML podcast ep.181 (2018-09-17) and Real Vision (2018-01-22) exist on AGI/superintelligence risk but no quote seen in snippets."
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "We might only get one shot at getting it right.",
+   "publication_date": "2018-02",
+   "date_precision": "month",
+   "source_title": "WGS 2018: The future of superintelligence is far from clear, says futurist (Zawya)",
+   "source_url": "https://www.zawya.com/en/press-release/wgs-2018-the-future-of-superintelligence-is-far-from-clear-says-futurist-h51fry4w",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Warns of a one-shot stakes problem for superintelligence; secondary coverage says it could extinguish humanity.",
+   "confidence": "medium",
+   "contradictions": "Same page: 'too early for governments to get involved in a big way' (regulation timing, not risk dismissal).",
+   "notes": "Page checked; page undated, event was World Government Summit Feb 11-13 2018. Press release summarising a talk, quote verbatim on page."
   },
   {
    "year": 2019,
@@ -121,7 +174,7 @@
    "justification": "Reported as saying AI is a bigger threat to human existence than climate change.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Only fragment 'a lot to expect' (about big tech devising ethical frameworks) was quoted; headline claim is paraphrase."
+   "notes": "Only fragment 'a lot to expect' (about big tech devising ethical frameworks) was quoted; headline claim is paraphrase. Re-verification attempted; businessinsider.in host blocked, remains snippet_only."
   },
   {
    "year": 2020,
@@ -137,7 +190,7 @@
    "justification": "No usable dated explicit statement obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated 2020/2021 statement found in search results."
+   "notes": "Two year-specific searches run (2026 rerun); nothing dated 2020 found."
   },
   {
    "year": 2021,
@@ -153,87 +206,87 @@
    "justification": "No usable dated explicit statement obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "No dated 2020/2021 statement found in search results."
+   "notes": "Year-specific search run (rerun); nothing dated 2021 found."
   },
   {
    "year": 2022,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "it just could turn out to be the case that we one day do discover something that will destroy us.",
+   "publication_date": "2022-07-09",
+   "date_precision": "day",
+   "source_title": "Spectator Australia: Philosopher Nick Bostrom on the AI threat",
+   "source_url": "https://www.spectator.com.au/?p=10734213",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No usable dated explicit statement obtained.",
-   "confidence": "low",
+   "verification": "page_checked",
+   "justification": "Says AI safety labs should possibly take risks even more seriously; approaching a technological phase transition.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Only a Spectator Australia piece (2022-07-09) on machine consciousness; no AI-risk statement seen."
+   "notes": "Page checked. Quote in the page is about surveillance trade-offs/unknown destructive discoveries; AI-specific quote is 'Possibly they should take them even more seriously.'"
   },
   {
    "year": 2023,
    "evidence_status": "found",
    "score": 65,
-   "quote": "The concept of existential risk refers to ways that the human story could end prematurely.",
-   "publication_date": "2023-11-10",
+   "quote": "I still think we need to have a greater level of concern than we currently have.",
+   "publication_date": "2023-11-12",
    "date_precision": "day",
    "source_title": "UnHerd: Nick Bostrom: how AI will lead to tyranny",
    "source_url": "https://unherd.com/2023/11/nick-bostrom-will-ai-lead-to-tyranny/",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "Discusses existential risk, surveillance/tyranny; a Daily Beast piece says he feared alarmism could be a 'wrecking ball' and that concern was still too low.",
-   "confidence": "medium",
+   "verification": "page_checked",
+   "justification": "Says AI is more dangerous than most realise and concern should be greater than currently; worries about overshooting.",
+   "confidence": "high",
    "contradictions": "Daily Beast (secondary): worried alarmist rhetoric could damage the future.",
-   "notes": "Definitional quote, not a direct risk-level statement; score editorial."
+   "notes": "UnHerd page fetched; date shown as 12 Nov 2023 (previously 2023-11-10). Also: optimal concern 'slightly greater than what we currently have', starting to worry about overshooting."
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "significant risks, including existential risk",
+   "publication_date": "2024-12-27",
+   "date_precision": "day",
+   "source_title": "Life in an AI utopia: Quick Q&A with Nick Bostrom (Faster, Please!)",
+   "source_url": "https://fasterplease.substack.com/p/life-in-an-ai-utopia-a-quick-q-and",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No usable dated explicit statement obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+   "verification": "page_checked",
+   "justification": "Transition to machine intelligence brings significant existential risk; no reliable scalable-alignment solution; both very good and very bad outcomes possible. Emphasis shifted toward utopia (Deep Utopia) not lower concern.",
+   "confidence": "medium",
+   "contradictions": "Book Deep Utopia focuses on positive outcomes.",
+   "notes": "Page checked. Published 2024-12-27; interview conducted June 2024."
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "I think ultimately this transition to the superintelligence era is one we should do.",
+   "publication_date": "2025-03-25",
+   "date_precision": "day",
+   "source_title": "Nick Bostrom: Failure to Develop Superintelligence Would Be a Catastrophe (SciFuture)",
+   "source_url": "https://www.scifuture.org/?p=7595",
    "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No usable dated explicit statement obtained.",
+   "verification": "page_checked",
+   "justification": "Pro-development stance, but page says he acknowledges significant existential risks (paraphrase); also says failing to develop superintelligence would itself be existential catastrophe.",
    "confidence": "low",
-   "contradictions": null,
-   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+   "contradictions": "Argues forgoing superintelligence would be an existential catastrophe.",
+   "notes": "Page checked; direct risk-level quote absent, risk acknowledgement only paraphrased. Interviewer's blog summary."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No usable dated explicit statement obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search NOT completed: WebSearch usage/budget limit hit. Needs re-run."
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "If we don't build superintelligent AI, it's not as if then the risk of existential catastrophe is zero,",
+   "publication_date": "2026-09-23",
+   "date_precision": "day",
+   "source_title": "Even at 97% extinction risk, philosopher says AI could be worth it (azfamily)",
+   "source_url": "https://azfamily.com/2026/09/24/even-97-extinction-risk-philosopher-says-ai-could-be-worth-it",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Treats extinction risk as serious ('If it's 30%, it's quite high'; lab >10% estimates 'might even be higher') but argues building AI may still be worth it.",
+   "confidence": "medium",
+   "contradictions": "Argues AI could be worth building even at very high risk.",
+   "notes": "Page checked. News coverage quoting him; the 97% is a break-even in his model, not his probability."
   }
  ]
 }

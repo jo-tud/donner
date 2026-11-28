@@ -56,24 +56,72 @@
    "year": 2026,
    "query": "\"Yann LeCun\" AI risk 2026",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "\"Yann LeCun\" AI risk 2016 superintelligence fear Facebook post",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2018,
+   "query": "\"Yann LeCun\" 2018 AI threat humanity interview says",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Yann LeCun\" 2020 AI safety risk humanity statement",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "\"Yann LeCun\" 2021 AI dangers interview podcast",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Yann LeCun\" 2022 AI risk existential Twitter debate",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Yann LeCun\" 2025 AI risk doomers quote",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"LeCun\" AI \"not dangerous\" OR \"doom\" 2025 Meta chief AI scientist says humans remain in control",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "re-check via WebFetch of Fortune 2026-10-01 page for verbatim quote",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
   {
    "year": 2016,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence from this year was found.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search returned no dated 2016 statement by LeCun (a Muehlhauser reply to a Feb 2016 LeCun Facebook post was mentioned in a snippet but the page could not be read, so no quote was verified)."
+   "evidence_status": "found",
+   "score": 10,
+   "quote": "There are absolutely no reason that intelligent machines will even want to dominate the world and/or threaten humanity.",
+   "publication_date": "2016-07-31",
+   "date_precision": "day",
+   "source_title": "Phew! Facebook's AI chief says intelligent machines are not a threat to humanity (City AM)",
+   "source_url": "https://www.cityam.com/?p=294790",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "States he does not think AI will become an existential threat; concedes not impossible but 'we would have to be very stupid to let that happen'. Low concern.",
+   "confidence": "medium",
+   "contradictions": "Says it is 'not impossible', but only if we were very stupid.",
+   "notes": "Quote as printed by City AM (grammar as in source). Page date 31 July 2016 from fetched page."
   },
   {
    "year": 2017,
@@ -105,7 +153,7 @@
    "justification": "No dated, explicit evidence from this year was found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search found no dated 2018 statement; AV Club piece found was dated 2017-10-29 so not used here."
+   "notes": "Re-run search ran; found nothing usable dated 2018 (Axios 'robots won't seek world domination' and Yahoo 'No, the machines are not coming to kill us' undated/unfetchable: 403/redirect, so not used)."
   },
   {
    "year": 2019,
@@ -137,7 +185,7 @@
    "justification": "No dated, explicit evidence from this year was found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search returned only 2023-2026 coverage."
+   "notes": "Re-run search ran; only 2023-2026 coverage returned. Nothing usable."
   },
   {
    "year": 2021,
@@ -153,7 +201,7 @@
    "justification": "No dated, explicit evidence from this year was found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years."
+   "notes": "Re-run search ran; only a 2021-04-07 Robot Brains podcast about Facebook AI (not risk) and later-year coverage. Nothing usable."
   },
   {
    "year": 2022,
@@ -169,7 +217,7 @@
    "justification": "No dated, explicit evidence from this year was found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years."
+   "notes": "Re-run search ran; only 2019/2023 coverage returned. Nothing usable."
   },
   {
    "year": 2023,
@@ -217,13 +265,13 @@
    "justification": "No dated, explicit evidence from this year was found.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search budget exhausted / rate-limited; no search returned results for this year. Not back-filled from other years. A snippet in a 2017 search mentioned a March 2025 Nvidia GTC remark ('we're going to be their boss') but it was not verified."
+   "notes": "Re-run: two searches ran; Newsweek interview ('That's completely false' on existential risk) has no stated date (image path suggests Aug 2025, unconfirmed) so not used; TechCrunch 2025-01-23 had no risk quotes. Nothing usable dated."
   },
   {
    "year": 2026,
    "evidence_status": "found",
    "score": 5,
-   "quote": "zero concerns",
+   "quote": "saying, 'AI can kill us all' is incredibly destructive for everybody, including for the public who's scared shitless",
    "publication_date": "2026-10-01",
    "date_precision": "day",
    "source_title": "AI godfather Yann LeCun has zero concerns about human extinction, says Anthropic CEO Dario Amodei is deluded (Fortune)",
@@ -231,9 +279,9 @@
    "source_type": "secondary_quoting",
    "verification": "page_checked",
    "justification": "Fortune reports he is not worried 'at all' about extinction and that doom warnings harm the public; unchanged stance.",
-   "confidence": "medium",
+   "confidence": "high",
    "contradictions": null,
-   "notes": "The quote is the headline paraphrase, not a verbatim direct quote; fetched page gave only paraphrase. The 2026 query itself errored (usage limit); the page was found via other queries."
+   "notes": "Upgraded from headline paraphrase to verbatim direct quote as reported by Fortune (secondary quoting); page fetched 2026 re-run. Fortune also reports he is not worried 'at all' about extinction."
   }
  ]
 }
