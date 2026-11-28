@@ -56,24 +56,84 @@
    "year": 2026,
    "query": "\"Elon Musk\" AI risk 2026 (budget exhausted)",
    "n_results_useful": 0
+  },
+  {
+   "year": 2016,
+   "query": "\"Elon Musk\" AI risk 2016 interview",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2019,
+   "query": "\"Elon Musk\" AI risk 2019 Jack Ma debate",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2020,
+   "query": "\"Elon Musk\" AI risk 2020 NYT interview smarter than humans",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2021,
+   "query": "\"Elon Musk\" AI risk 2021 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2021,
+   "query": "Elon Musk 2021 artificial intelligence \"dangerous\" Axel Springer OR Clubhouse OR \"Tesla AI Day\" warns",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Elon Musk\" AI risk 2022 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2023,
+   "query": "\"Elon Musk\" AI risk 2023 Tucker Carlson civilization destruction",
+   "status": "ok",
+   "n_results_useful": 1
+  },
+  {
+   "year": 2024,
+   "query": "\"Elon Musk\" AI risk 2024 probability annihilation 20% Abundance Summit",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2025,
+   "query": "\"Elon Musk\" AI risk 2025 interview",
+   "status": "ok",
+   "n_results_useful": 2
+  },
+  {
+   "year": 2026,
+   "query": "\"Elon Musk\" AI risk 2026 Economist interview humanity",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
   {
    "year": 2016,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "the biggest risk is not that the AI will develop a will of its own, but rather that it will follow the will of people that establish its utility function",
+   "publication_date": "2016-08-17",
+   "date_precision": "day",
+   "source_title": "Fortune: Elon Musk AI fear (Werner Herzog 'Lo and Behold' clip)",
+   "source_url": "https://fortune.com/2016/08/17/elon-musk-ai-fear-werner-herzog/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Warns poorly specified AI utility functions could give 'quite a bad outcome'; moderate-to-significant concern, framed as misuse/misalignment rather than extinction.",
+   "confidence": "medium",
    "contradictions": null,
-   "notes": "Search surfaced only a Fortune Aug 2016 Herzog 'Lo and Behold' teaser (https://fortune.com/2016/08/17/elon-musk-ai-fear-werner-herzog/) with no exact quote seen; left missing. Needs re-check."
+   "notes": "Quote from Fortune page (opened). Musk said 'If it is not well thought out... it could have quite a bad outcome.'"
   },
   {
    "year": 2017,
@@ -109,35 +169,35 @@
   },
   {
    "year": 2019,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "evidence_status": "found",
+   "score": 60,
+   "quote": "I don't know, man, that's like 'famous last words.'",
+   "publication_date": "2019-08-29",
+   "date_precision": "day",
+   "source_title": "Jack Ma and Elon Musk debate good and evil of AI (GeekWire)",
+   "source_url": "https://www.geekwire.com/2019/billionaires-jack-ma-elon-musk-debate-good-evil-ai-conference-china/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "At WAIC Shanghai, rebutted Ma's dismissal of AI threat, said AI will be 'vastly smarter' and 'I hope they're nice'; concern real but tone less urgent than 2017-18.",
+   "confidence": "medium",
+   "contradictions": "Framed Neuralink merger ('If you can't beat 'em, join 'em') as a path forward; also said AI could be great.",
+   "notes": "Also CNBC (page checked): 'We will be far, far surpassed in every single way. I guarantee it.'"
   },
   {
    "year": 2020,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
+   "evidence_status": "found",
+   "score": 60,
+   "quote": "We are headed toward a situation where AI is vastly smarter than humans.",
+   "publication_date": "2020-07-29",
+   "date_precision": "day",
+   "source_title": "AI could pose existential threat to humanity unless developed to connect brains to computers: Musk (ETV Bharat)",
+   "source_url": "https://etvbharat.com/english/science-and-technology/science-news/ai-could-pose-existential-threat-to-humanity-unless-developed-to-connect-brains-to-computers-musk/na20200729114123278",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "July 2020 NYT interview coverage: AI vastly smarter than humans within <5 years, 'things get unstable or weird'; concern about superintelligence but explicit catastrophe language limited.",
    "confidence": "low",
-   "contradictions": null,
-   "notes": "Secondary reports of July 2020 NYT interview (AI smarter than humans in <5 years) seen, but no explicit risk quote or confirmed URL; left missing. Needs re-check."
+   "contradictions": "Said it does not mean 'everything goes to hell in five years'.",
+   "notes": "Publication date is the ETV Bharat article date; original NYT (Maureen Dowd) article not opened. 'Existential threat' appears only in headline, not attributed to Musk in body."
   },
   {
    "year": 2021,
@@ -153,7 +213,7 @@
    "justification": "No dated, explicit evidence verified for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "notes": "Year-specific WebSearch(es) ran in re-run (status ok) and found no dated, explicit 2021 statement; results were all from other years. Nothing back-filled."
   },
   {
    "year": 2022,
@@ -169,71 +229,71 @@
    "justification": "No dated, explicit evidence verified for this year.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "notes": "Year-specific WebSearch ran in re-run (status ok) and found no dated, explicit 2022 statement; results were all from other years. Nothing back-filled."
   },
   {
    "year": 2023,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "evidence_status": "found",
+   "score": 80,
+   "quote": "has the potential of civilizational destruction",
+   "publication_date": "2023-04-17",
+   "date_precision": "day",
+   "source_title": "Elon Musk sits down exclusively with Tucker Carlson to discuss dangers of AI (Fox News)",
+   "source_url": "https://www.foxnews.com/media/elon-musk-develop-truthgpt-warns-civilizational-destruction-ai",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "April 2023 Carlson interview after signing pause letter: AI could cause civilizational destruction, called for regulation before disaster.",
+   "confidence": "high",
+   "contradictions": "Simultaneously announced plans for own AI (TruthGPT/xAI).",
+   "notes": "Fox page opened; only a short phrase confirmed verbatim."
   },
   {
    "year": 2024,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "evidence_status": "found",
+   "score": 75,
+   "quote": "I probably agree with Geoff Hinton that it's about 10 per cent or 20 per cent or something like that.",
+   "publication_date": "2024-04-01",
+   "date_precision": "day",
+   "source_title": "Elon Musk warns of 10-20% chance of AI threat to humanity: Abundance Summit (Hans India)",
+   "source_url": "https://www.thehansindia.com/tech/elon-musk-warns-of-10-20-chance-of-ai-threat-to-humanity-insights-from-abundance-summit-869303",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Gave 10-20% chance AI ends humanity (Abundance Summit, remarks made 2024-03-19) while arguing to proceed; catastrophic outcomes credible.",
+   "confidence": "high",
+   "contradictions": "Argued benefits are likely and development should continue; also raising money for xAI.",
+   "notes": "Publication date is article date; remarks made March 19, 2024. Similar 10-20% statement at Cannes Lions June 2024 seen in snippet only."
   },
   {
    "year": 2025,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "evidence_status": "found",
+   "score": 65,
+   "quote": "AI nightmares many days in a row",
+   "publication_date": "2025-12-17",
+   "date_precision": "day",
+   "source_title": "Elon Musk's 'AI Nightmares': A Future He Can't Slow Down (eWeek)",
+   "source_url": "https://www.eweek.com/news/elon-musk-ai-nightmares/",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Katie Miller podcast: 'If I could, I would certainly slow down AI and robotics, but I can't'; real worry but resigned, accelerationist posture.",
+   "confidence": "medium",
+   "contradictions": "July 2025 (Fortune): AI will 'most likely' be good for humanity; 'in some ways a little terrifying'.",
+   "notes": "Podcast date not given in article; date is eWeek publication date."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit evidence verified for this year.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Search budget/usage limit exhausted or search failed; no evidence verified, nothing back-filled."
+   "evidence_status": "found",
+   "score": 55,
+   "quote": "perhaps even if there was a stop button, we probably shouldn't press it, because the most likely outcome is incredible abundance for all",
+   "publication_date": "2026-07-27",
+   "date_precision": "day",
+   "source_title": "Elon Musk: Humans Will Lose Control of AI Within a Decade (Decrypt)",
+   "source_url": "https://decrypt.co/374488/elon-musk-humans-lose-control-ai-decade",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "July 2026 Economist interview (via Decrypt): acknowledges existential risk, expects AI to exceed human intelligence in ~5 years, but sees momentum as unstoppable and outcome likely abundance; emphasis shift to optimism/acceptance rather than reduced belief in risk.",
+   "confidence": "medium",
+   "contradictions": "Said AI can take him from 'exhilaration to terror' (The Nightly); secondary snippets mention 10-20% annihilation figure, not confirmed on opened pages.",
+   "notes": "Economist interview dated 2026-07-23; Decrypt article 2026-07-27."
   }
  ]
 }
