@@ -56,6 +56,42 @@
    "year": 2026,
    "query": "\"Paul Christiano\" AI risk 2026",
    "n_results_useful": 0
+  },
+  {
+   "year": 2017,
+   "query": "\"Paul Christiano\" AI alignment 2017 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2020,
+   "query": "\"Paul Christiano\" AI risk 2020 podcast OR interview OR \"what failure looks like\"",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2022,
+   "query": "\"Paul Christiano\" AI risk 2022 probability takeover",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2024,
+   "query": "\"Paul Christiano\" AI risk 2024",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2025,
+   "query": "\"Paul Christiano\" AI risk 2025 interview",
+   "status": "ok",
+   "n_results_useful": 0
+  },
+  {
+   "year": 2026,
+   "query": "\"Paul Christiano\" AI takeover 2026 Hinton Lectures",
+   "status": "ok",
+   "n_results_useful": 1
   }
  ],
  "records": [
@@ -89,7 +125,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search found no dated 2017 statement by him on AI risk (only 2017 FLI landscape acknowledgement and undated summaries)."
+   "notes": "Re-run search ran OK (2026-11-28) and found nothing usable: no dated, explicit same-year statement. Not back-filled."
   },
   {
    "year": 2018,
@@ -137,7 +173,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years."
+   "notes": "Re-run search ran OK (2026-11-28) and found nothing usable: no dated, explicit same-year statement. Not back-filled."
   },
   {
    "year": 2021,
@@ -169,7 +205,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search surfaced only undated or 2023 estimates; no confirmed 2022 dated statement. Not back-filled."
+   "notes": "Re-run search ran OK (2026-11-28) and found nothing usable: no dated, explicit same-year statement. Not back-filled."
   },
   {
    "year": 2023,
@@ -201,7 +237,7 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years. (Search usage limit reached.)"
+   "notes": "Re-run search ran OK (2026-11-28) and found nothing usable: no dated, explicit same-year statement. Not back-filled."
   },
   {
    "year": 2025,
@@ -217,23 +253,23 @@
    "justification": "No dated, explicit same-year evidence obtained.",
    "confidence": "low",
    "contradictions": null,
-   "notes": "Search tool hit usage/rate limit or returned an error for this year's query; no evidence gathered. Not back-filled from other years. (Search usage limit reached.)"
+   "notes": "Re-run search ran OK (2026-11-28) and found nothing usable: no dated, explicit same-year statement. Not back-filled."
   },
   {
    "year": 2026,
-   "evidence_status": "missing",
-   "score": null,
-   "quote": null,
-   "publication_date": null,
-   "date_precision": "year",
-   "source_title": null,
-   "source_url": null,
-   "source_type": "primary",
-   "verification": "snippet_only",
-   "justification": "No dated, explicit same-year evidence obtained.",
-   "confidence": "low",
-   "contradictions": null,
-   "notes": "Web search budget exhausted; no search performed for 2026."
+   "evidence_status": "found",
+   "score": 85,
+   "quote": "I would say we are looking more like a 10% risk than a 1% risk over the next year",
+   "publication_date": "2026-11-16",
+   "date_precision": "day",
+   "source_title": "OpenAI board member puts the risk of an AI takeover next year at about 10% (The Next Web, quoting Dwarkesh Podcast and Hinton Lectures)",
+   "source_url": "https://thenextweb.com/news/paul-christiano-ai-takeover-hinton-lectures-openai-board",
+   "source_type": "secondary_quoting",
+   "verification": "page_checked",
+   "justification": "Says 'high risk' of AI takeover within three years (Hinton Lectures, 2026-11-09) and ~10% takeover risk in the next year; 'coin flip' if AI built as fast as possible. Catastrophic outcomes credible and near-term; higher urgency than 2023.",
+   "confidence": "medium",
+   "contradictions": "Acknowledged no reliable quantitative model for takeover probability; 'coin flip' is conditional on maximally fast development.",
+   "notes": "Secondary article (fetched) quoting him; Dwarkesh podcast page itself not fetched. Sources conflict on his current role (OpenAI Foundation board vs private citizen)."
   }
  ]
 }
