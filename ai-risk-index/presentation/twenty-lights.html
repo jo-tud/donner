@@ -820,14 +820,18 @@ let toastT=0;function toast(m){let t=$('toast');if(!t){t=document.createElement(
 const tip=$('tip');let pinned=null;
 function toV(e){const r=stage.getBoundingClientRect();return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H]}
 function hitAt(x,y){if(trans)return null;let best=null,bd=28*28;for(const p of HITS){const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=p}}return best}
-function showTip(p){const r=p.r;tip.innerHTML=`<p class="who">${esc(r.n)} · ${fdate(r.d)} <span class="score" style="color:${hcss(r.s)}">${r.s}</span></p><p class="q">“${esc(r.q)}”</p><p class="cite"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a>${r.weak?' · <span class="warn">'+(r.v==='snippet_only'?'snippet only':'low confidence')+'</span>':''}</p>${r.j?`<p class="why">${esc(r.j)}</p>`:''}`;
+let tipRec=null,overTip=false,hideT=0;
+function showTip(p){clearTimeout(hideT);const r=p.r;if(tipRec===r&&tip.classList.contains('show'))return;tipRec=r;tip.innerHTML=`<p class="who">${esc(r.n)} · ${fdate(r.d)} <span class="score" style="color:${hcss(r.s)}">${r.s}</span></p><p class="q">“${esc(r.q)}”</p><p class="cite"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a>${r.weak?' · <span class="warn">'+(r.v==='snippet_only'?'snippet only':'low confidence')+'</span>':''}</p>${r.j?`<p class="why">${esc(r.j)}</p>`:''}`;
   tip.classList.add('show');const tw=560,th=tip.offsetHeight||260;let x=p.x+26,y=p.y-th/2;if(x+tw>W-30)x=p.x-26-tw;y=clamp(y,24,H-th-24);tip.style.left=x+'px';tip.style.top=y+'px'}
-function hideTip(){pinned=null;tip.classList.remove('show')}
+function hideTip(){pinned=null;tipRec=null;clearTimeout(hideT);tip.classList.remove('show')}
+function softHide(){clearTimeout(hideT);hideT=setTimeout(()=>{if(!pinned&&!overTip){tipRec=null;tip.classList.remove('show')}},450)}
+tip.addEventListener('pointerenter',()=>{overTip=true;clearTimeout(hideT)});
+tip.addEventListener('pointerleave',()=>{overTip=false;softHide()});
 let drag=false;
 function youHit(x,y){return SCENES[cur].id==='now'&&S[cur].beat>=2&&!trans&&Math.abs(x-YOUX)<70&&Math.abs(y-sy(youS))<70}
 function setYou(y){youS=clamp(Math.round((HZ-y)/SY),0,100);try{localStorage.setItem('twentylights-you',String(youS))}catch(e){}nearYou()}
 function nearYou(){const L=PEOPLE.map(n=>[n,LATEST[n].s]).sort((a,b)=>Math.abs(a[1]-youS)-Math.abs(b[1]-youS)||a[0].localeCompare(b[0]));$('you-near').textContent=`You: ${youS}. Closest to you: ${L[0][0]} (${L[0][1]}) and ${L[1][0]} (${L[1][1]}).`}
-stage.addEventListener('pointermove',e=>{const[x,y]=toV(e);if(drag){setYou(y);return}if(pinned)return;const p=hitAt(x,y);if(p)showTip(p);else tip.classList.remove('show');stage.style.cursor=p||youHit(x,y)?'pointer':''});
+stage.addEventListener('pointermove',e=>{const[x,y]=toV(e);if(drag){setYou(y);return}if(pinned||e.target.closest('#tip'))return;const p=hitAt(x,y);if(p)showTip(p);else if(tip.classList.contains('show'))softHide();stage.style.cursor=p||youHit(x,y)?'pointer':''});
 let pd=null;
 stage.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,#tip'))return;const[x,y]=toV(e);if(youHit(x,y)){drag=true;stage.setPointerCapture(e.pointerId);setYou(y);e.preventDefault();return}pd={x:e.clientX,y:e.clientY,vx:x,vy:y}});
 stage.addEventListener('pointerup',e=>{if(drag){drag=false;return}if(!pd)return;const dx=e.clientX-pd.x,dy=e.clientY-pd.y;const p0=pd;pd=null;
